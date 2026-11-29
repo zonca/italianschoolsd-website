@@ -16,7 +16,7 @@ The 76th edition runs from today **Tuesday February 24th to Saturday February 28
 
 If you missed a night, RAI posts recordings of previous nights at:
 
-* [Festival di Sanremo — Previous nights on Raiplay](https://www.raiplay.it/programmi/festivaldisanremo/le-serate/puntate)
+* Festival di Sanremo, previous nights on RaiPlay
 
 Just for Sanremo the Italian television removes geographical restrictions, so you **do not need** a VPN.
 
