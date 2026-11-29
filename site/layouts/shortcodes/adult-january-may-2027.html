@@ -36,7 +36,7 @@
         {{- else if eq .day "Wednesday" }} March 31.
         {{- else if eq .day "Thursday" }} April 1.
         {{- else if eq .day "Friday" }} February 12 and April 2.
-        {{- else }} April 3 (spring break).
+        {{- else }} April 3.
         {{- end -}}
       </p><ul>{{ range .dates }}<li>{{ time.Format "January 2, 2006" . }}</li>{{ end }}</ul></details>
   </section>

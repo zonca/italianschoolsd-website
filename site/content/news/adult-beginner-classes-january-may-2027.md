@@ -15,7 +15,7 @@ No prior Italian needed. Choose Thursday evenings in Kearny Mesa, or Friday even
 
 {{< adult-january-may-2027-facts >}}
 
-{{< adult-january-may-2027-rates group="beginner" >}} Pay in full, or in five monthly payments that include a 10% administrative fee. The textbook is *The New Italian Project 1a*; in-person students can add it to their enrollment and pick it up in class.
+{{< adult-january-may-2027-rates group="beginner" >}} Pay in full, or in five monthly payments that include a 10% administrative fee.
 
 <p class="session-billing-note"><strong>Billing starts January 2.</strong> Enroll before then and your card is charged on January 2; from January 2 on, you are charged when you enroll. <a href='{{< relref "news/adult-beginner-classes-january-may-2027.md" >}}#payment-timing'>Payment details</a></p>
 

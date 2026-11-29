@@ -12,7 +12,7 @@ class_descriptions:
   Intermediate: >-
     For students comfortable with the basics who want to speak and read with more ease, expand their vocabulary and grammar, and use Italian in real conversation.
   Intermediate-Advanced: >-
-    For students who have completed intermediate Italian and want to work on complex grammar, nuanced vocabulary, and more fluent expression.
+    For students finishing the intermediate level who are ready to take on complex grammar, broaden their vocabulary, and speak more fluently.
 ---
 
 Keep building your Italian at the level that fits you: beginner-intermediate, intermediate, or intermediate-advanced, in Kearny Mesa, Encinitas, or online.

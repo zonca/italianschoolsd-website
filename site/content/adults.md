@@ -100,7 +100,7 @@ Between lessons, we encourage about 20 minutes of daily review. Teachers aim to 
   </details>
   <details>
     <summary id="payment-plans">Payment plans</summary>
-    <p>Monthly payment plans include a 10% administrative fee and commit you to every payment for the selected course. The number of payments varies by section; see each class page for the exact amount and schedule.</p>
+    <p>Monthly payment plans include a 10% administrative fee and commit you to every payment for the course. See each class page for the amounts and dates.</p>
   </details>
   <details>
     <summary id="cancellation">Cancellation and refunds</summary>
