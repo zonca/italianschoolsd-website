@@ -2,6 +2,7 @@
 title: Adult intermediate classes January-May 2027
 date: 2026-11-22
 layout: adult-session
+hide_from_home: true
 session_group: intermediate
 display_title: Intermediate Italian
 weight: 2

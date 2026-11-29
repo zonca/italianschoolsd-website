@@ -1,4 +1,5 @@
-{{ $news := where .Site.RegularPages.ByPublishDate.Reverse "Section" "news" }}
+{{/* Pages with hide_from_home (for example the level pages of a session, already linked from its overview page) stay out of the homepage list. */}}
+{{ $news := where (where .Site.RegularPages.ByPublishDate.Reverse "Section" "news") "Params.hide_from_home" "!=" true }}
 {{ if gt (len $news) 0 }}
 {{ $featured := index $news 0 }}
 

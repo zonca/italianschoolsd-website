@@ -2,6 +2,7 @@
 title: Adult advanced classes January-May 2027
 date: 2026-11-22
 layout: adult-session
+hide_from_home: true
 session_group: advanced
 display_title: Advanced Italian
 weight: 3

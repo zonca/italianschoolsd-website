@@ -2,6 +2,7 @@
 title: Adult beginner classes January-May 2027
 date: 2026-11-22
 layout: adult-session
+hide_from_home: true
 session_group: beginner
 display_title: Beginner Italian
 weight: 1
