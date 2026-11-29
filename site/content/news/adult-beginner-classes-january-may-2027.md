@@ -8,16 +8,16 @@ weight: 1
 description: Beginner adult Italian class schedules, tuition, and full or monthly enrollment for January-May 2027.
 class_descriptions:
   Beginner: >-
-    Start Italian from the beginning, with no prior experience required. Build practical conversation skills, everyday vocabulary, pronunciation, and core grammar in a supportive, interactive class.
+    Build practical conversation skills for everyday situations, along with vocabulary, pronunciation, and core grammar, in a supportive and interactive class.
 ---
 
-Start Italian with no prior experience required. Choose Thursday evening in Kearny Mesa or Friday evening in Encinitas or online.
+No prior Italian needed. Choose Thursday evenings in Kearny Mesa, or Friday evenings in Encinitas or online.
 
 {{< adult-january-may-2027-facts >}}
 
-{{< adult-january-may-2027-rates group="beginner" >}} Choose full payment or five monthly payments, including a 10% administrative fee. Beginner classes use The New Italian Project 1a. In-person classes offer it as an optional enrollment add-on with classroom pickup.
+{{< adult-january-may-2027-rates group="beginner" >}} Pay in full, or in five monthly payments that include a 10% administrative fee. The textbook is *The New Italian Project 1a*; in-person students can add it to their enrollment and pick it up in class.
 
-<p class="session-billing-note"><strong>Billing starts January 2.</strong> Enroll earlier to save your card now; enroll on or after January 2 for an immediate charge. <a href='{{< relref "news/adult-beginner-classes-january-may-2027.md" >}}#payment-timing'>Payment details</a></p>
+<p class="session-billing-note"><strong>Billing starts January 2.</strong> Enroll before then and your card is charged on January 2; from January 2 on, you are charged when you enroll. <a href='{{< relref "news/adult-beginner-classes-january-may-2027.md" >}}#payment-timing'>Payment details</a></p>
 
 <h2 class="sr-only" id="schedule">Schedule and enrollment</h2>
 
@@ -31,4 +31,4 @@ Start Italian with no prior experience required. Choose Thursday evening in Kear
 
 In-person classes meet at our [Kearny Mesa location]({{< relref "location.md" >}}) or [Encinitas location]({{< relref "italian-classes-encinitas.md" >}}#location). Online classes meet via Zoom.
 
-See our [adult-class policies, refunds, and family discounts]({{< relref "adults.md" >}}#policies). For full payment in the same class, additional students from the same family receive 10% off. Monthly enrollment is for one student at a time and commits to all five payments.
+Additional students from the same family enrolling in the same class receive 10% off when paying in full. Monthly plans are for one student at a time and commit you to all five payments. See our [adult class policies]({{< relref "adults.md" >}}#policies) for refunds and enrollment details.

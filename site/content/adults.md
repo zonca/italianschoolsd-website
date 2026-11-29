@@ -26,7 +26,7 @@ Weekly Italian classes in **Kearny Mesa**, **Encinitas**, and **online via Zoom*
 
 {{< adult-january-may-2027-levels >}}
 
-Not sure which level fits? [Tell us about your experience and availability](https://forms.gle/LHR7Htpeb3mQzV838), and we can help you choose.
+Not sure which level fits? [Tell us about your experience and availability](https://forms.gle/LHR7Htpeb3mQzV838), and we will help you choose.
 
 {{< adult-january-may-2027-rates >}} Full-session and monthly payment options are listed with each class.
 
@@ -113,7 +113,7 @@ Between lessons, we encourage about 20 minutes of daily review. Teachers aim to 
   </details>
   <details>
     <summary id="family-discount">Family discount</summary>
-    <p>Additional family members enrolling together receive a 10% discount, applied automatically at checkout.</p>
+    <p>Additional students from the same family enrolling in the same class receive 10% off when paying in full. The discount is applied automatically at checkout.</p>
   </details>
 </div>
 

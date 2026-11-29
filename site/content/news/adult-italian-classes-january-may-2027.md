@@ -6,12 +6,12 @@ display_title: Find your Italian class
 description: Choose your level for January-May 2027 adult Italian classes in Kearny Mesa, Encinitas, and online.
 ---
 
-Weekly, 90-minute Italian classes begin the week of **January 11, 2027** and finish the week of **May 17**. Choose your level for schedules, tuition, and full or monthly enrollment.
+Our weekly 90-minute group classes run from the week of **January 11, 2027** to the week of **May 17**. Pick your level to see days, times, tuition, and enrollment.
 
 ## Choose your level {#course-levels}
 
 {{< adult-january-may-2027-levels >}}
 
-Choose Kearny Mesa, Encinitas, or online classes. All lessons last 90 minutes.
+Classes meet in Kearny Mesa, in Encinitas, and online via Zoom. Not sure which level fits? [Tell us about your experience and availability](https://forms.gle/LHR7Htpeb3mQzV838), and we will help you choose.
 
-See our [adult classes overview]({{< relref "adults.md" >}}) for locations and policies.
+See the [adult classes overview]({{< relref "adults.md" >}}) for the full weekly schedule, locations, and policies.

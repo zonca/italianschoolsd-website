@@ -21,7 +21,7 @@
       {{ $book := index site.Data.enrollment_books . }}
       <div class="session-book">
         <img src="{{ $book.imagePath }}" width="56" height="76" alt="{{ $book.name }} cover" loading="lazy">
-        <p><strong>{{ $book.name }}</strong><br>Optional book add-on, with classroom pickup. Books and sales tax are charged once with your full payment or first installment.</p>
+        <p><strong>{{ $book.name }}</strong><br>Optional: add the book to your enrollment and pick it up in class. The book and its sales tax are charged once, with your full payment or first monthly payment.</p>
       </div>
     {{ else }}
       {{ if and (eq .level "Beginner") (eq .format "Online") }}

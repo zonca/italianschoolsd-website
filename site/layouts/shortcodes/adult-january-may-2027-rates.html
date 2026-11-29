@@ -5,4 +5,4 @@
   {{- $classes = where $classes "level" "in" $page.levels -}}
 {{- end -}}
 {{- $formats := slice -}}{{- range $classes -}}{{- $formats = $formats | append .format -}}{{- end -}}
-Tuition is {{ if in $formats "Online" }}<strong>{{ printf "$%.2f" (div (float $session.rates.online) 100.0) }} per online class</strong>{{ if in $formats "In person" }} or {{ end }}{{ end }}{{ if in $formats "In person" }}<strong>{{ printf "$%.2f" (div (float $session.rates.in_person) 100.0) }} per in-person class</strong>{{ end }}.
+Tuition is {{ if in $formats "Online" }}<strong>{{ printf "$%d" (int (div $session.rates.online 100)) }} per online class</strong>{{ if in $formats "In person" }} or {{ end }}{{ end }}{{ if in $formats "In person" }}<strong>{{ printf "$%d" (int (div $session.rates.in_person 100)) }} per in-person class</strong>{{ end }}.

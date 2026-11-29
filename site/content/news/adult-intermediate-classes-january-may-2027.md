@@ -10,18 +10,18 @@ class_descriptions:
   Beginner-Intermediate: >-
     For students who have studied basic Italian and are ready to build vocabulary, strengthen core grammar, and become more confident in conversation.
   Intermediate: >-
-    Build your intermediate speaking and reading skills, deepen your vocabulary and grammar, and practice using Italian in conversation.
+    For students comfortable with the basics who want to speak and read with more ease, expand their vocabulary and grammar, and use Italian in real conversation.
   Intermediate-Advanced: >-
     For students who have completed intermediate Italian and want to work on complex grammar, nuanced vocabulary, and more fluent expression.
 ---
 
-Continue your Italian with beginner-intermediate, intermediate, and intermediate-advanced groups in Kearny Mesa, Encinitas, and online.
+Keep building your Italian at the level that fits you: beginner-intermediate, intermediate, or intermediate-advanced, in Kearny Mesa, Encinitas, or online.
 
 {{< adult-january-may-2027-facts >}}
 
-{{< adult-january-may-2027-rates group="intermediate" >}} Choose full payment or five monthly payments, including a 10% administrative fee.
+{{< adult-january-may-2027-rates group="intermediate" >}} Pay in full, or in five monthly payments that include a 10% administrative fee.
 
-<p class="session-billing-note"><strong>Billing starts January 2.</strong> Enroll earlier to save your card now; enroll on or after January 2 for an immediate charge. <a href='{{< relref "news/adult-intermediate-classes-january-may-2027.md" >}}#payment-timing'>Payment details</a></p>
+<p class="session-billing-note"><strong>Billing starts January 2.</strong> Enroll before then and your card is charged on January 2; from January 2 on, you are charged when you enroll. <a href='{{< relref "news/adult-intermediate-classes-january-may-2027.md" >}}#payment-timing'>Payment details</a></p>
 
 <h2 class="sr-only" id="schedule">Schedule and enrollment</h2>
 
@@ -35,4 +35,4 @@ Continue your Italian with beginner-intermediate, intermediate, and intermediate
 
 In-person classes meet at our [Kearny Mesa location]({{< relref "location.md" >}}) or [Encinitas location]({{< relref "italian-classes-encinitas.md" >}}#location). Online classes meet via Zoom.
 
-See our [adult-class policies, refunds, and family discounts]({{< relref "adults.md" >}}#policies). For full payment in the same class, additional students from the same family receive 10% off. Monthly enrollment is for one student at a time and commits to all five payments.
+Additional students from the same family enrolling in the same class receive 10% off when paying in full. Monthly plans are for one student at a time and commit you to all five payments. See our [adult class policies]({{< relref "adults.md" >}}#policies) for refunds and enrollment details.
