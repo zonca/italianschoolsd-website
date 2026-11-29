@@ -14,6 +14,7 @@ Weekly Italian classes in **Kearny Mesa**, **Encinitas**, and **online via Zoom*
 <nav class="adult-jump-links" aria-label="Adult classes page sections">
   <a href='{{< relref "adults.md" >}}#course-levels'>Choose your level</a>
   <a href='{{< relref "adults.md" >}}#weekly-schedule'>Weekly schedule</a>
+  <a href='{{< relref "adults.md" >}}#german-spanish'>German and Spanish</a>
   <a href='{{< relref "adults.md" >}}#private-custom'>Private lessons</a>
   <a href='{{< relref "adults.md" >}}#policies'>Policies</a>
 </nav>
@@ -51,6 +52,26 @@ Grammar is introduced in manageable steps, generally one new concept at a time, 
 Teachers encourage participation and treat mistakes as a normal part of learning. Beginners receive more English support; Italian becomes a larger part of the lesson as students advance.
 
 Between lessons, we encourage about 20 minutes of daily review. Teachers aim to email a recap within a couple of days, with the material covered, suggested exercises, and videos or readings for further practice. Recaps also help students who missed a class keep up.
+
+## German and Spanish classes {#german-spanish}
+
+Our [World Languages program]({{< relref "world-languages.md" >}}) also offers beginner German and Spanish for adults, in person in Kearny Mesa. Both classes meet on Tuesday evenings starting January 19, 2027.
+
+<div class="adult-option-grid">
+  <article class="adult-option-card">
+    <p class="adult-card-kicker">World Languages · Kearny Mesa</p>
+    <h3 id="german">Beginner German</h3>
+    <p>For adults with little or no German, taught by a native speaker with a curriculum developed with German Pacific School San Diego.</p>
+    <a href='{{< relref "news/adult-beginner-german-classes-san-diego-january-2027.md" >}}#german-beg' class="adult-text-link">German schedule and enrollment <span aria-hidden="true">→</span></a>
+  </article>
+
+  <article class="adult-option-card">
+    <p class="adult-card-kicker">World Languages · Kearny Mesa</p>
+    <h3 id="spanish">Beginner Spanish</h3>
+    <p>For adults with little or no Spanish, taught mostly in English with more Spanish as the course progresses.</p>
+    <a href='{{< relref "news/adult-beginner-spanish-classes-san-diego-january-2027.md" >}}#spanish-beg' class="adult-text-link">Spanish schedule and enrollment <span aria-hidden="true">→</span></a>
+  </article>
+</div>
 
 ## Private and custom classes {#private-custom}
 

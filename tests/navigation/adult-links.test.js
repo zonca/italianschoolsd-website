@@ -13,7 +13,7 @@ test('adult section links stay on their page when the document has a site-root b
     const document = new JSDOM(html, { url: `https://www.italianschoolsd.com${route}` }).window.document;
     assert.equal(new URL(document.baseURI).pathname, '/');
     const links = document.querySelectorAll('.adult-jump-links a, .session-billing-note a');
-    assert.equal(links.length, route === '/adults/' ? 4 : 1);
+    assert.equal(links.length, route === '/adults/' ? 5 : 1);
     for (const link of links) {
       // Use the browser's resolved href, which accounts for <base>, rather
       // than resolving getAttribute('href') against the current page by hand.
@@ -23,7 +23,7 @@ test('adult section links stay on their page when the document has a site-root b
       checked += 1;
     }
   }
-  assert.equal(checked, 7);
+  assert.equal(checked, 8);
 });
 
 test('every internal link on the adult enrollment pages has a built destination and anchor', () => {
