@@ -10,7 +10,7 @@ class_descriptions:
   Beginner-Intermediate: >-
     For students who have studied basic Italian and are ready to build vocabulary, strengthen core grammar, and become more confident in conversation.
   Intermediate: >-
-    Build your intermediate speaking and reading skills, deepen your vocabulary and grammar, and practise using Italian in conversation.
+    Build your intermediate speaking and reading skills, deepen your vocabulary and grammar, and practice using Italian in conversation.
   Intermediate-Advanced: >-
     For students who have completed intermediate Italian and want to work on complex grammar, nuanced vocabulary, and more fluent expression.
 ---

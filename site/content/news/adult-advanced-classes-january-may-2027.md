@@ -3,12 +3,12 @@ title: Adult advanced classes January-May 2027
 date: 2026-11-22
 layout: adult-session
 session_group: advanced
-display_title: Advanced Italian and Conversation
+display_title: Advanced Italian and conversation
 weight: 3
 description: Advanced and conversation adult Italian class schedules, tuition, and full or monthly enrollment for January-May 2027.
 class_descriptions:
   Advanced: >-
-    For students who have completed intermediate Italian and want to develop more fluent expression, richer vocabulary, and a deeper understanding of complex grammar. Practise speaking and reading through Italian culture, literature, and current topics.
+    For students who have completed intermediate Italian and want to develop more fluent expression, richer vocabulary, and a deeper understanding of complex grammar. Practice speaking and reading through Italian culture, literature, and current topics.
   Conversation: >-
     A conversation-only class for students who can already hold a conversation in Italian. Discuss articles, blog posts, literature, and current topics, with grammar addressed when it helps the conversation. No written exercises; Ilana provides the materials.
 ---

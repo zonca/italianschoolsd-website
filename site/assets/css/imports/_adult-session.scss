@@ -233,6 +233,10 @@
   padding: 0.35rem 0.5rem;
 }
 
+.adult-session .adult-level-grid {
+  margin-bottom: 1.25rem;
+}
+
 .adult-session .adult-level-grid .btn {
   align-items: center;
   display: flex;
@@ -292,4 +296,5 @@
   .session-facts div:last-child { display: none; }
   .session-level-nav { gap: 0 1rem; }
   .session-level-nav a { font-size: 0.82rem; }
+  .session-nav-extra { display: none; }
 }
