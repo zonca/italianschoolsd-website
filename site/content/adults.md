@@ -122,7 +122,7 @@ Between lessons, we encourage about 20 minutes of daily review. Teachers aim to 
 <div class="adult-archive-links">
   <a href='{{< relref "news/adult-beginner-classes-fall-2026.md" >}}'>Fall 2026: Beginner</a>
   <a href='{{< relref "news/adult-intermediate-classes-fall-2026.md" >}}'>Fall 2026: Intermediate</a>
-  <a href='{{< relref "news/adult-advanced-classes-fall-2026.md" >}}'>Fall 2026: Conversation</a>
+  <a href='{{< relref "news/adult-advanced-classes-fall-2026.md" >}}'>Fall 2026: Advanced</a>
   <a href='{{< relref "news/adult-beginner-classes-summer-2026.md" >}}'>Summer 2026</a>
   <a href='{{< relref "news/adult-beginner-classes-january-may-2026.md" >}}'>January-May 2026</a>
   <a href='{{< relref "news/italian-adult-classes-fall-2025.md" >}}'>Fall 2025</a>

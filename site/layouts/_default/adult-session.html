@@ -9,7 +9,7 @@
       <nav class="session-level-nav" aria-label="Class levels">
         {{ range slice "beginner" "intermediate" "advanced" }}
           {{ $page := index site.Data.adult_january_may_2027.pages . }}
-          <a href="{{ relref $ $page.contentPath }}" aria-label="{{ $page.label }}"{{ if eq . $.Params.session_group }} aria-current="page"{{ end }}>{{ replaceRE "^(.+?)( and .+)$" "$1<span class=\"session-nav-extra\">$2</span>" $page.label | safeHTML }}</a>
+          <a href="{{ relref $ $page.contentPath }}"{{ if eq . $.Params.session_group }} aria-current="page"{{ end }}>{{ $page.label }}</a>
         {{ end }}
       </nav>
       {{ end }}

@@ -4,7 +4,7 @@
   <article class="adult-option-card">
     <p class="adult-card-kicker">{{ if eq . "beginner" }}Start here{{ else if eq . "intermediate" }}Keep progressing{{ else }}Build fluency{{ end }}</p>
     <h3 id="january-{{ . }}-classes">{{ $page.label }}</h3>
-    <p>{{ if eq . "beginner" }}No prior Italian needed. Classes in person and online.{{ else if eq . "intermediate" }}Three levels, from beginner-intermediate to intermediate-advanced.{{ else }}An advanced course and a conversation-only class.{{ end }}</p>
+    <p>{{ if eq . "beginner" }}No prior Italian needed. Classes in person and online.{{ else if eq . "intermediate" }}Three levels, from beginner-intermediate to intermediate-advanced.{{ else }}An advanced course, plus the discussion-only Conversation class.{{ end }}</p>
     <a href="{{ relref $.Page $page.contentPath }}" class="btn btn-cta" aria-label="View {{ lower $page.label }} classes">View classes</a>
   </article>
 {{ end }}

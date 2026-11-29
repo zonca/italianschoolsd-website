@@ -3,17 +3,17 @@ title: Adult advanced classes January-May 2027
 date: 2026-11-22
 layout: adult-session
 session_group: advanced
-display_title: Advanced Italian and conversation
+display_title: Advanced Italian
 weight: 3
-description: Advanced and conversation adult Italian class schedules, tuition, and full or monthly enrollment for January-May 2027.
+description: Advanced adult Italian class schedules, tuition, and full or monthly enrollment for January-May 2027.
 class_descriptions:
   Advanced: >-
     For students who are comfortable in Italian and want to refine their fluency, vocabulary, and command of complex grammar. Speaking and reading practice draws on Italian culture, literature, and current events.
   Conversation: >-
-    A conversation-only class for students who can already hold a conversation in Italian. Discuss articles, blog posts, literature, and current topics, with grammar covered as it comes up. No written exercises; Ilana provides the materials.
+    For students who can already hold a conversation in Italian. Lessons are entirely discussion, based on articles, blog posts, literature, and current topics, with grammar covered as it comes up. No written exercises; Ilana provides the materials.
 ---
 
-Two Kearny Mesa classes for confident speakers: Daniela's advanced course on Mondays and Ilana's conversation class on Thursdays.
+Two Kearny Mesa classes for confident speakers: Daniela's advanced course on Mondays and Ilana's Conversation class on Thursdays.
 
 {{< adult-january-may-2027-facts >}}
 

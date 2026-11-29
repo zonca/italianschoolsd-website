@@ -166,7 +166,7 @@ This class runs only if it reaches a minimum number of enrolled students. If we 
 
 ## Italian classes for adults in Encinitas {#adults}
 
-**January-May 2027:** One **beginner** section with Daniela and one **beginner-intermediate** section with Laura are planned on Fridays, **6:00-7:30 PM**, January 15-May 21 (17 classes). See the [beginner schedule and enrollment]({{< relref "news/adult-beginner-classes-january-may-2027.md" >}}#fri-beg-int-encinitas-daniela) or [beginner-intermediate schedule and enrollment]({{< relref "news/adult-intermediate-classes-january-may-2027.md" >}}#fri-beg-int-encinitas-laura).
+**January-May 2027:** a **beginner** class with Daniela and a **beginner-intermediate** class with Laura, both on Fridays, **6:00-7:30 PM**, January 15-May 21 (17 lessons). See the [beginner class]({{< relref "news/adult-beginner-classes-january-may-2027.md" >}}#fri-beg-int-encinitas-daniela) or the [beginner-intermediate class]({{< relref "news/adult-intermediate-classes-january-may-2027.md" >}}#fri-beg-int-encinitas-laura) for dates, tuition, and enrollment.
 
 Adults looking for other days, levels, or online options will find the full program on our [adult classes page]({{< relref "adults.md" >}}).
 
