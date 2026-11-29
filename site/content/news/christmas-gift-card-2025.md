@@ -26,7 +26,7 @@ Printable certificate: [Download the PDF gift card](/pdf/italianschoolsd-gift-ce
 
 We will reach out to gather student details before the start of the chosen quarter. There are no additional enrollment fees.
 
-For any question [contact us](/contact), and Buon Natale! (Happy Christmas!)
+For any question [contact us](/contact/), and Buon Natale! (Happy Christmas!)
 
 ### Refunds, transfers, and credits
 

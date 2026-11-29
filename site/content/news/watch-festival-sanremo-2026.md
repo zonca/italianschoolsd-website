@@ -31,4 +31,4 @@ Buon ascolto!
 
 ## Want to enjoy it even more next year?
 
-Learn Italian with us! Check out our [New Tuesday evening Beginner class]({{< relref "news/new-tuesday-beginner-italian-class-march-may-2026.md" >}}), our [Italian for Travelers sessions]({{< relref "news/italian-for-travelers-march-april-may-2026.md" >}}), our [Adults program](/adults), and our [Children program](/classes) for more information.
+Learn Italian with us! Check out our [New Tuesday evening Beginner class]({{< relref "news/new-tuesday-beginner-italian-class-march-may-2026.md" >}}), our [Italian for Travelers sessions]({{< relref "news/italian-for-travelers-march-april-may-2026.md" >}}), our [Adults program](/adults/), and our [Children program](/classes/) for more information.

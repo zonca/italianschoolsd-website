@@ -49,5 +49,5 @@ Our team supports San Diego and California businesses across various sectors, in
 To discuss how we can support your business relations with Italy, please contact us with details about your importing operations, the frequency of assistance required, and your industry.
 
 <div class="tc">
-<a href="/contact" class="btn btn-cta">Request Business Support</a>
+<a href="/contact/" class="btn btn-cta">Request Business Support</a>
 </div>

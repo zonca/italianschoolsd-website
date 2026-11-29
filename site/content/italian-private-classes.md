@@ -38,7 +38,7 @@ For private lessons with children, employees assigned to teach or supervise mino
 
 Private lessons are on our approved list of services for both [Pacific Coast Academy](https://pacificcoastacademy.org/) and [SoCal Scholars Academy](https://socalscholarsacademy.net/), for TK through 12th grade, so charter funds can cover them: online, at either of our locations, or at your own home.
 
-Fill out the interest form, name your charter, and then submit an order through your charter's catalog. If your child attends a different charter, [contact us](/contact) and we can apply to become vendors.
+Fill out the interest form, name your charter, and then submit an order through your charter's catalog. If your child attends a different charter, [contact us](/contact/) and we can apply to become vendors.
 
 ---
 
@@ -71,4 +71,4 @@ Fill out our interest form and we'll get back to you within a couple of days to 
 <a href="https://forms.gle/LHR7Htpeb3mQzV838" class="btn raise">Request private Italian lessons</a>
 </div>
 
-Have questions? [Contact us](/contact) — we're happy to help.
+Have questions? [Contact us](/contact/) — we're happy to help.

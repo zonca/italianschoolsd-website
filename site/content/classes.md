@@ -1,10 +1,12 @@
 ---
 title: Italian Classes in San Diego
+description: "Weekly in-person Italian classes for children from TK to 6th grade in Kearny Mesa and Encinitas, for beginners and Italian speakers, in small groups with native Italian instructors."
+seo_title: "Italian classes for kids in San Diego"
 image: /img/isola_bella.jpg
 subtitle: "Children Classes 2026-2027"
 ---
 
-This page is for students in TK-6th grade. For teens, see our [high school credit classes](/high-school-credit-classes).
+This page is for students in TK-6th grade. For teens, see our [high school credit classes](/high-school-credit-classes/).
 
 > **NEW for 2026-2027:** we are opening a second in-person location in North County. [Italian classes for kids in Encinitas](/italian-classes-encinitas/): TK-2nd grade Mondays 4:00-5:00 PM (one hour), and grades 3-5 Mondays 4:00-6:00 PM.
 
@@ -15,7 +17,7 @@ This page is for students in TK-6th grade. For teens, see our [high school credi
 > *"L'italiano è più di una lingua: è una porta aperta sulla bellezza, la cultura e l'arte di vivere."*  
 > (Italian is more than a language: it is an open door to beauty, culture, and the art of living.)
 
-Our core afternoon classes meet once a week for two hours at our [Kearny Mesa location](/location). Classes are kept small (5-10 students) and are taught by native Italian instructors. These programs prepare students for our [high school credit classes](/high-school-credit-classes), which typically begin in 6th or 7th grade.
+Our core afternoon classes meet once a week for two hours at our [Kearny Mesa location](/location/). Classes are kept small (5-10 students) and are taught by native Italian instructors. These programs prepare students for our [high school credit classes](/high-school-credit-classes/), which typically begin in 6th or 7th grade.
 
 We organize our program into two distinct pathways based on actual language proficiency:
 * **ITA — Italian for Italian Speakers:** For children who already speak Italian, regardless of how they acquired it (home exposure, living or attending school in Italy, immersion, etc.).
@@ -38,7 +40,7 @@ Designed for students who are learning Italian as a new language. Instruction be
 * **Calendar:** August 26, 2026-May 19, 2027 (33 weeks of instruction).
 * **Confirmed Classes:** 4 in-person elementary classes running from TK through 6th grade, grouped by age and level.
 
-*See the [Italian School of San Diego calendar](/calendar) for our full Google Calendar schedule.*
+*See the [Italian School of San Diego calendar](/calendar/) for our full Google Calendar schedule.*
 
 ## Specialty Programs {#specialty}
 
@@ -59,11 +61,11 @@ These classes are for children who already speak Spanish and want to learn Itali
 
 Instruction is provided in both English and Spanish, helping students use their Spanish knowledge to learn Italian. The focus is on building vocabulary, improving pronunciation, and developing conversational skills.
 
-We do not plan to offer this program in 2026-2027. However, if you are interested, please [contact us](/contact) to express your interest. We may be able to arrange private or semi-private classes based on demand.
+We do not plan to offer this program in 2026-2027. However, if you are interested, please [contact us](/contact/) to express your interest. We may be able to arrange private or semi-private classes based on demand.
 
 ## Location {#location}
 
-Our main location is [4550 Kearny Villa Rd, Suite 202](/location). Kids' in-person classes are held there unless a specific class listing says otherwise.
+Our main location is [4550 Kearny Villa Rd, Suite 202](/location/). Kids' in-person classes are held there unless a specific class listing says otherwise.
 
 ### North County: Encinitas {#north-county}
 
@@ -76,5 +78,5 @@ For 2026-2027 we also teach in Encinitas, at San Dieguito United Methodist Churc
 ## Pre-Enrollment for All Programs {#pre-enrollment}
 
 <div class="tc">
-<a href="/enroll" class="btn raise">Tuition and pre-enrollment information</a>
+<a href="/enroll/" class="btn raise">Tuition and pre-enrollment information</a>
 </div>

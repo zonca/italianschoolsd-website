@@ -38,4 +38,4 @@ We will confirm your enrollment as soon as we receive copy of the order from PCA
 
 ## Private Italian classes
 
-We also offer private Italian classes online or in-person, at our school or at your location of choice, for single students or small groups. The class will be tailored to your level, from absolute beginners to advanced. Moreover, we can organize classes tailored to your interests, from tourism, to art, music or literature. Please [contact us](/contact) for more information.
+We also offer private Italian classes online or in-person, at our school or at your location of choice, for single students or small groups. The class will be tailored to your level, from absolute beginners to advanced. Moreover, we can organize classes tailored to your interests, from tourism, to art, music or literature. Please [contact us](/contact/) for more information.

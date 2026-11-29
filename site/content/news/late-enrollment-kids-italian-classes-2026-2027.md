@@ -26,19 +26,19 @@ The programs below are offered for 2026-2027. Contact us to check current space 
 
 Classes have **5-10 students** and are grouped by age and level, so your child will be placed with peers at the same stage. All our teachers are native Italian speakers.
 
-For students in 7th grade and above, see our [high school credit classes for teens](/high-school-credit-classes).
+For students in 7th grade and above, see our [high school credit classes for teens](/high-school-credit-classes/).
 
 ## Where {#location}
 
-[4550 Kearny Villa Rd, Suite 202](/location), Kearny Mesa, San Diego (Building 4550, 2nd floor). Easy to reach from Clairemont, University City, Tierrasanta, Scripps Ranch, and Mission Valley.
+[4550 Kearny Villa Rd, Suite 202](/location/), Kearny Mesa, San Diego (Building 4550, 2nd floor). Easy to reach from Clairemont, University City, Tierrasanta, Scripps Ranch, and Mission Valley.
 
 ## Late enrollment tuition {#tuition}
 
 Tuition is prorated for the remaining classes. See the [current late-enrollment rates and applicable fees]({{< relref "enroll.md#tuition" >}}) and [proration calculation]({{< relref "tuition-payment.md#late-enrollments" >}}).
 
-An **8-payment plan** and a **sibling discount** are available. See [payment details and cancellation policy](/tuition-payment).
+An **8-payment plan** and a **sibling discount** are available. See [payment details and cancellation policy](/tuition-payment/).
 
-The morning homeschool program is priced per 16-class session. We are an approved vendor for [Pacific Coast Academy](https://pacificcoastacademy.org/) and [SoCal Scholars Academy](https://socalscholarsacademy.net/), so charter funds can be used for our classes. If your child attends another charter, [contact us](/contact) and we can apply to become vendors.
+The morning homeschool program is priced per 16-class session. We are an approved vendor for [Pacific Coast Academy](https://pacificcoastacademy.org/) and [SoCal Scholars Academy](https://socalscholarsacademy.net/), so charter funds can be used for our classes. If your child attends another charter, [contact us](/contact/) and we can apply to become vendors.
 
 ## How to enroll {#enroll}
 
@@ -48,13 +48,13 @@ The morning homeschool program is priced per 16-class session. We are an approve
 
 Pre-enrollment is not binding, and we will help you choose the right level before you commit.
 
-Afternoon classes began the week of **August 26, 2026**, and the morning program began **September 2, 2026**. Students may still join a suitable class during the academic year, pending availability. [Contact us](/contact) to check placement and prorated tuition.
+Afternoon classes began the week of **August 26, 2026**, and the morning program began **September 2, 2026**. Students may still join a suitable class during the academic year, pending availability. [Contact us](/contact/) to check placement and prorated tuition.
 
 <div class="tc">
-<a href="/enroll" class="btn raise">Pre-Enroll Kids (TK-6)</a>
-<a href="/contact" class="btn raise" style="margin-left: 0.5rem;">Ask us a question</a>
+<a href="/enroll/" class="btn raise">Pre-Enroll Kids (TK-6)</a>
+<a href="/contact/" class="btn raise" style="margin-left: 0.5rem;">Ask us a question</a>
 </div>
 
 ## Questions? {#questions}
 
-Not sure which class fits your child, or whether they are ready to start? [Contact us](/contact) or call **(619) 800-0797**. We are happy to help you find the right level.
+Not sure which class fits your child, or whether they are ready to start? [Contact us](/contact/) or call **(619) 800-0797**. We are happy to help you find the right level.

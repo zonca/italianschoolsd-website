@@ -14,6 +14,6 @@ Our Italian morning program for homeschoolers continues with a new 16-week sessi
 
 Join us for fun, conversational Italian classes with games and activities. No previous Italian experience is required.
 
-For full schedule, tuition information, and to enroll, please visit our [Homeschool Program page](/homeschool).
+For full schedule, tuition information, and to enroll, please visit our [Homeschool Program page](/news/2026/06/italian-morning-program-for-homeschoolers-2026-2027/).
 
 ![Homeschool Flyer](/flyers/italianschoolsd-flyer-homeschool-jan-may-2026.png)

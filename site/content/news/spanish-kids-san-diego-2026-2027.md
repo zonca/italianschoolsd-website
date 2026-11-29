@@ -54,7 +54,7 @@ Payment is accepted via Zelle (to `pay@italianschoolsd.com`), check, or credit c
 Spaces in this small-group class are limited to maintain high individual participation:
 
 <div class="tc">
-<a href="/enroll" class="btn raise">Pre-enroll your child</a>
+<a href="/enroll/" class="btn raise">Pre-enroll your child</a>
 </div>
 
 ## Looking for Private Spanish or Adult Classes? {#other-classes}
@@ -64,4 +64,4 @@ Spaces in this small-group class are limited to maintain high individual partici
 
 ## Questions? {#contact}
 
-If you have questions about whether this 3rd-year level is the right fit for your child, please [contact us](/contact) or call us at **(619) 800-0797**.
+If you have questions about whether this 3rd-year level is the right fit for your child, please [contact us](/contact/) or call us at **(619) 800-0797**.

@@ -22,7 +22,7 @@ Italian class targeted at beginners, no previous experience with Italian is requ
 
 ### Beginner-intermediate level
 
-Italian class targeted at students that have had already at least 1 year of classes or equivalent self-study, please [contact us](/contact) if you are not sure about your level, we can schedule a free Italian level evaluation:
+Italian class targeted at students that have had already at least 1 year of classes or equivalent self-study, please [contact us](/contact/) if you are not sure about your level, we can schedule a free Italian level evaluation:
 
 * [Monday 6pm-7:30pm - in person - first class April 8th, last class May 27th, 8 classes, $248 (+ 3.6% credit card processing fees)](#)
 * [Tuesday 6:30pm-8pm - ONLINE - first class April 9th, last class May 28th, 8 classes, $248 (+ 3.6% credit card processing fees)](#)

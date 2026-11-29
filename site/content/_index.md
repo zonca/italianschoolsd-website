@@ -1,5 +1,7 @@
 ---
 title: "Italian school of San Diego"
+description: "In-person Italian classes for kids, teens and adults in Kearny Mesa and Encinitas, plus online options. Native Italian instructors, high school credit, AP Italian preparation and certified translations."
+seo_title: "Italian school of San Diego | Italian classes for kids, teens and adults"
 subtitle: Italian classes for kids and adults in San Diego
 image: /img/colosseum.jpg
 blurb:
@@ -12,20 +14,20 @@ products:
     - image: /flyers/italianschoolsd-flyer-italian-2026-2027-kids.png
       title: "Italian for TK to 6th Graders"
       text: "Weekly, in-person classes for both beginners and fluent Italian speakers, grouped by age. A conversation-first approach with native Italian instructors, plus reading and writing as students progress."
-      link: /classes
+      link: /classes/
     - image: img/italian-adult-classes.svg
       title: "Italian for adults"
       text: "Group and private Italian classes in person and online, from beginner to advanced. In group classes, conversation and listening lead, with practical grammar, regular review, and authentic Italian materials."
-      link: /adults
+      link: /adults/
 products2:
     - image: /flyers/italianschoolsd-flyer-italian-2026-2027-teens.png
       title: "Italian for Teens: High School Credit & College Admission"
       text: "Classes for middle and high school students that earn high school credit, recognized for graduation requirements and college admission. Online or in-person, from beginner to fluent, including AP preparation."
-      link: /high-school-credit-classes
+      link: /high-school-credit-classes/
     - image: /img/isola_bella.jpg
       title: "Italian Morning Program for Homeschoolers"
       text: "Weekday morning Italian classes for homeschooled children and preschoolers, ages 4 and older. Charter-funded through Pacific Coast Academy and SoCal Scholars Academy. Learning through play, songs, reading, and projects."
-      link: /classes#home-schooled
+      link: /classes/#home-schooled
     - image: /flyers/italianschoolsd-flyer-encinitas-2026-2027.png
       title: "Italian in Encinitas, North County"
       text: "New for 2026-2027. In-person classes in Encinitas: NEW one-hour TK-2nd class Mondays 4-5pm, grades 3-5 Mondays 4-6pm, and adult classes Fridays 6-7:30pm. Beginners welcome."

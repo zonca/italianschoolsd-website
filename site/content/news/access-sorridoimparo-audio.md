@@ -19,7 +19,7 @@ Usually 1 QR code covers 2 or 3 chapters, then at the beginning of the following
 
 At the moment a few clips are still missing, they are probably still in the process of uploading them.
 
-Trouble? [Email us](/contact)
+Trouble? [Email us](/contact/)
 
 ## Access the book in digital form
 

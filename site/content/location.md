@@ -1,5 +1,7 @@
 ---
 title: Our school
+description: "Our school is at 4550 Kearny Villa Rd, Suite 202, in Kearny Mesa, San Diego, and we also teach in Encinitas at San Dieguito United Methodist Church. Directions, parking and photos."
+seo_title: "Our locations in Kearny Mesa and Encinitas"
 image: /img/milan.jpg
 subtitle: At 4550 Kearny Villa Rd
 ---
@@ -35,4 +37,4 @@ We have Wi-Fi with a fiber internet connection available on site.
 
 ## Organize your events at Italian school {#organize-events}
 
-We are interested in partnerships with other schools, other businesses or individuals to organize classes, meetings, parties in our space, please [contact us!](/contact). We can provide a music system, microphone, projector, very fast wifi and more.
+We are interested in partnerships with other schools, other businesses or individuals to organize classes, meetings, parties in our space, please [contact us!](/contact/). We can provide a music system, microphone, projector, very fast wifi and more.

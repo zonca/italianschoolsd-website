@@ -10,4 +10,4 @@ Our Winter 2024 classes from January to March are accepting enrollment:
 
 ![Italian classes Adults 2024 flyer](/img/italianschoolsd-adults-2024-flyer.png)
 
-[Check this link the full schedule!](/adults)
+[Check this link the full schedule!](/adults/)

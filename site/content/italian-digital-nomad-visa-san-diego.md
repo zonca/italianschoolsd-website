@@ -38,5 +38,5 @@ However, navigating the consular application requirements and the subsequent loc
 To discuss your plans and assess your visa options, please contact us with details about your current remote work arrangement, your timeline, and your target destination in Italy.
 
 <div class="tc">
-<a href="/contact" class="btn btn-cta">Request Nomad Visa Consulting</a>
+<a href="/contact/" class="btn btn-cta">Request Nomad Visa Consulting</a>
 </div>

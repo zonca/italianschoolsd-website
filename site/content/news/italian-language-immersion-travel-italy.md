@@ -22,4 +22,4 @@ During this immersive Italian language experience in medieval Cefalù, famous fo
 
 ## Other destinations
 
-Check the ["Travel"](/travel-to-italy) section of our website for all the other tours they are proposing!
+Check the ["Travel"](/travel-to-italy/) section of our website for all the other tours they are proposing!

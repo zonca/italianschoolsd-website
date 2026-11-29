@@ -17,7 +17,7 @@ Looking for a more comprehensive beginner class? See our [Summer Beginner classe
 
 ## Schedule
 
-All sessions meet **in person** on **Wednesdays, 6:00pm–7:30pm** at our school: [4550 Kearny Villa Rd Suite 202, San Diego, CA](/location).
+All sessions meet **in person** on **Wednesdays, 6:00pm–7:30pm** at our school: [4550 Kearny Villa Rd Suite 202, San Diego, CA](/location/).
 
 ### June Session
 - **Dates:** June 10, 17, 24, July 1
@@ -37,4 +37,4 @@ All sessions meet **in person** on **Wednesdays, 6:00pm–7:30pm** at our school
 **Family Discount:** When you add more than one adult to your cart, the additional family member discount (25% off) will be applied automatically at checkout.
 
 ### Cancellation policy
-Full refund 1 week before the first class of the session, just [contact us](/contact), no refunds afterwards.
+Full refund 1 week before the first class of the session, just [contact us](/contact/), no refunds afterwards.

@@ -1,5 +1,7 @@
 ---
 title: Preparation for AP Italian in San Diego
+description: "Prepare for the AP Italian Language and Culture exam in San Diego with in-person group sessions or private one-on-one preparation, even if your high school does not offer AP Italian."
+seo_title: "AP Italian exam preparation in San Diego"
 image: /img/milan.jpg
 subtitle: Take AP Italian during High School for College credit
 ---
@@ -20,7 +22,7 @@ if the High School doesn't offer an AP Italian class.
 
 Most Colleges give credits for AP tests, for example [University of California grants 8 quarters for AP Italian](https://admission.universityofcalifornia.edu/admission-requirements/ap-exam-credits/ap-credits/) passed with a score of 3 or higher.
 
-Italian school of San Diego students which have reached year 4 of the [high school credit classes](/high-school-credit-classes) will have a wide knowledge of Italian that will allow them to take the exam with confidence.
+Italian school of San Diego students which have reached year 4 of the [high school credit classes](/high-school-credit-classes/) will have a wide knowledge of Italian that will allow them to take the exam with confidence.
 
 It is important to stress that it is the cumulative instructions from the 4 levels
 of Italian classes that prepare the students for the AP test, many topics useful

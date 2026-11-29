@@ -31,7 +31,18 @@ name = "Italian school of San Diego"
       unsafe = true
 
 [outputs]
-  home = ["HTML", "RSS", "Algolia"]
+  home = ["HTML", "RSS", "Algolia", "Redirects"]
+
+# Netlify _redirects file: every Hugo alias becomes a real 301 redirect
+# instead of a meta-refresh page that search engines may index separately.
+[mediaTypes."text/netlify"]
+  delimiter = ""
+
+[outputFormats.Redirects]
+  mediaType = "text/netlify"
+  baseName = "_redirects"
+  isPlainText = true
+  notAlternative = true
 
 [outputFormats.Algolia]
   baseName = "search"

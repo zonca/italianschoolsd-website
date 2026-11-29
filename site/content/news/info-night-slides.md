@@ -9,4 +9,4 @@ here the slides we presented on August 23rd:
 
 [PDF Slides](/pdf/info_night_2021.pdf)
 
-For any question don't hesitate to [contact us](/contact)
+For any question don't hesitate to [contact us](/contact/)

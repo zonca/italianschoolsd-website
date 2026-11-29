@@ -15,7 +15,7 @@ Wednesdays, 2:30–4:00pm. First class: September 3rd. Last class: May 20th. The
 
 ## Location
 
-* All kids' classes are held at our main 1,500 sq ft location: 4550 Kearny Villa Rd, Suite 202. See our [dedicated page about our school](/location).
+* All kids' classes are held at our main 1,500 sq ft location: 4550 Kearny Villa Rd, Suite 202. See our [dedicated page about our school](/location/).
 
 ## Tuition
 
@@ -31,7 +31,7 @@ Students also enrolled in our Italian program receive a 10% discount:
 
 There is an additional $150 materials fee for all students joining in-person classes. This covers office and craft supplies for the year.
 
-See [the dedicated page for details on payment methods, cancellation policy, the 8-payment option, and sibling discount](/tuition-payment).
+See [the dedicated page for details on payment methods, cancellation policy, the 8-payment option, and sibling discount](/tuition-payment/).
 
 <div class="tc">
 <a href="https://docs.google.com/forms/d/e/1FAIpQLSd4sac0Y2wdTd9gm2AF1Y9uuVPPyJzHfHEphJPA1iYPkrP43g/viewform?usp=sf_link" class="btn raise">Fill out the universal pre-enrollment form</a>

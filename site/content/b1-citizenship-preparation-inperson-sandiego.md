@@ -74,4 +74,4 @@ Tell us about your background, timeline, and goals, and we will help you find th
 <a href="https://forms.gle/LHR7Htpeb3mQzV838" class="btn raise">Complete the adult interest form</a>
 </div>
 
-Have questions about the pathway? [Contact us](/contact) - we are happy to assist.
+Have questions about the pathway? [Contact us](/contact/) - we are happy to assist.

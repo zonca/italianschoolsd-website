@@ -54,7 +54,7 @@ For adult learners, one-on-one sessions offer complete flexibility and practical
 
 Prefer learning in a group setting? We also offer:
 
-- **Kids Spanish (3rd year students):** An in-person small group class for elementary students with prior Spanish experience on Wednesday afternoons. [Read class details and schedule](/news/2026/09/spanish-kids-san-diego-2026-2027/).
+- **Kids Spanish (3rd year students):** An in-person small group class for elementary students with prior Spanish experience on Wednesday afternoons. [Read class details and schedule](/news/2026/09/in-person-spanish-class-for-kids-3rd-year-students-2026-2027/).
 - **Adult Beginner Spanish:** In-person evening classes in Kearny Mesa focused on practical conversation. [View adult Spanish classes](/spanish-classes-san-diego/).
 
 ---
@@ -74,4 +74,4 @@ Get in touch and tell us about your goals, current Spanish level, and scheduling
 <a href="/contact/" class="btn raise">Contact us to request private Spanish lessons</a>
 </div>
 
-Have questions first? [Contact us](/contact) or call us at **(619) 800-0797** and we will be happy to help.
+Have questions first? [Contact us](/contact/) or call us at **(619) 800-0797** and we will be happy to help.

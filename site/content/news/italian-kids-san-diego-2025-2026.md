@@ -20,9 +20,9 @@ We welcome pre-enrollment for all students from TK through 12th grade, for both 
 
 ## Learn more and pre-enroll
 
-- [Italian classes for kids TK–6th grade](/classes)
-- [Italian classes for high school credit, teens 6th–12th grade](/high-school-credit-classes)
-- [Beginner Spanish classes](/spanish)
+- [Italian classes for kids TK–6th grade](/classes/)
+- [Italian classes for high school credit, teens 6th–12th grade](/high-school-credit-classes/)
+- [Beginner Spanish classes](/spanish-classes-san-diego/)
 
 For detailed class schedules, curriculum, and location information, visit the links above. Our programs are designed for all levels, from beginners to advanced heritage speakers, and are taught by experienced native instructors.
 
@@ -37,7 +37,7 @@ For detailed class schedules, curriculum, and location information, visit the li
 - **Tuition payment deadline for discount:** August 7th, 2025
 - **Final tuition payment deadline:** August 20th, 2025
 
-See the [Italian School of San Diego calendar](/calendar) for the full schedule and holidays.
+See the [Italian School of San Diego calendar](/calendar/) for the full schedule and holidays.
 
 ---
 
@@ -81,4 +81,4 @@ Help us spread the word about our Italian language programs:
 
 ---
 
-For questions or to discuss which class is best for your child, [contact us](/contact) or see our [FAQ](/faq).
+For questions or to discuss which class is best for your child, [contact us](/contact/).

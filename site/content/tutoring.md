@@ -7,7 +7,7 @@ subtitle: TK-12 grade
 
 ## After-school group tutoring, homework and reading help {#group-tutoring}
 
-Come to [our school](/location) in Kearny Mesa twice a week for help from our expert tutors on Math, English, Spanish, Science (and more) homework, studying for a test, improve reading skills.
+Come to [our school](/location/) in Kearny Mesa twice a week for help from our expert tutors on Math, English, Spanish, Science (and more) homework, studying for a test, improve reading skills.
 
 We accept kids aged 2nd to 12th grade, divided by age in different classrooms at our location, we strive to keep a student to tutor ratio between 5:1 for older kids and 3:1 for younger kids.
 
@@ -28,4 +28,4 @@ We offer private tutoring in-person or online for students TK to 12th grade. Our
 
 Our tutors are available for one-on-one or small group sessions at our location in Kearny Mesa or online via Zoom.
 
-The pricing for private tutoring online is $300 for 6 hours, in-person is $460 for 6 hours. Minimum duration of a class is 1 hour. Please [contact us](/contact) for pricing for small group sessions.
+The pricing for private tutoring online is $300 for 6 hours, in-person is $460 for 6 hours. Minimum duration of a class is 1 hour. Please [contact us](/contact/) for pricing for small group sessions.

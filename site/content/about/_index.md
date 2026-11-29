@@ -1,5 +1,7 @@
 ---
 title: "About"
+description: "Italian school of San Diego LLC teaches Italian language and culture to kids and adults. Meet our founders and learn about our roots in the Italian American Academy of San Diego."
+seo_title: "About us"
 image: /img/firenze.jpg
 values:
   - heading: "About"
@@ -11,11 +13,11 @@ values:
 
 ## The legacy of IAASD {#legacy}
 
-[Learn more about the history of IAASD](/about/legacy-iaasd)
+[Learn more about the history of IAASD](/about/legacy-iaasd/)
 
 ## Our location {#location}
 
-[See the dedicated space about the space that hosts our school](/location)
+[See the dedicated space about the space that hosts our school](/location/)
 
 ## Our founders {#founders}
 
@@ -137,6 +139,6 @@ In 2022, Luisa relocated to San Diego with her husband. She enjoys cooking, espe
 
 ![Iris Zonca](/img/iris_zonca.jpg)
 
-Iris, Maura and Andrea's daughter, is Italian-English bilingual, she attended Italian classes at the Italian American Academy of San Diego and attended 4th grade in Italy. She also took [Advanced Placement Italian](/ap-italian-san-diego) in May 2023 and passed it with a grade of 5/5.
+Iris, Maura and Andrea's daughter, is Italian-English bilingual, she attended Italian classes at the Italian American Academy of San Diego and attended 4th grade in Italy. She also took [Advanced Placement Italian](/ap-italian-san-diego/) in May 2023 and passed it with a grade of 5/5.
 
 She gained experience on Instagram during the pandemic growing her audience organically to 3000 followers. Iris manages the Twitter, Instagram and Facebook accounts for the Italian school of San Diego.

@@ -72,7 +72,7 @@ For students with 3+ years of Italian, able to understand most spoken Italian an
 
 **Thursday 6:30pm–8:00pm (In person)**  
 August 28 – December 11 (15 classes)  
-Class taught by Ilana. Please [contact us](/contact) if you are interested in monthly payments.
+Class taught by Ilana. Please [contact us](/contact/) if you are interested in monthly payments.
 *No class on Thanksgiving (Nov 27)*
 <div class="tc"><a href="https://link.waveapps.com/92wajv-dna4dr" class="btn raise">Pay and enroll (Advanced, In person, $480)</a></div>
 

@@ -7,7 +7,7 @@ description: Created classes, sent invoices
 We created all the classes, assigned teachers and delivered invoices.
 Please pay the invoice by August 29th to complete enrollment.
 
-If you pre-enrolled and haven’t received either an invoice or an email explaining why we couldn’t find a class suitable for you, something went wrong, please [contact us](/contact).
+If you pre-enrolled and haven’t received either an invoice or an email explaining why we couldn’t find a class suitable for you, something went wrong, please [contact us](/contact/).
 
 We are still working on 4 Italian-learners classes:
 

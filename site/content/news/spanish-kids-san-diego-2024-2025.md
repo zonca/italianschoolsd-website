@@ -15,7 +15,7 @@ Wednesdays 2:30pm-4pm, first class September 4th, last class May 21th for a tota
 
 ## Location
 
-* Our main location is our 1500 sqft school at 4550 Kearny Villa Rd Suite 202, this is where all kids classes are held, see our [dedicated page about our school](/location)
+* Our main location is our 1500 sqft school at 4550 Kearny Villa Rd Suite 202, this is where all kids classes are held, see our [dedicated page about our school](/location/)
 
 ## Tuition
 
@@ -31,7 +31,7 @@ Students also enrolled in our Italian program have a 10% discount:
 
 We are charging an additional $100 material fee for all kids joining in-person classes, this covers office and craft supplies we purchase during the year.
 
-Check [the dedicated page for details on payment methods, cancellation policy, the 8-payments option and sibling discount](/tuition-payment)
+Check [the dedicated page for details on payment methods, cancellation policy, the 8-payments option and sibling discount](/tuition-payment/)
 
 <div class="tc">
 <a href="https://docs.google.com/forms/d/e/1FAIpQLSd4sac0Y2wdTd9gm2AF1Y9uuVPPyJzHfHEphJPA1iYPkrP43g/viewform?usp=sf_link" class="btn raise">Fill the universal pre-enrollment form</a>
@@ -42,4 +42,4 @@ Check [the dedicated page for details on payment methods, cancellation policy, t
 We are also offering a Spanish class with a Spanish native speaker for adults at the same time and location of the class for kids. Click on the paragraph below to enroll.
 
 [Beginner Spanish - in-person - first class on September 4th, 16 classes, this covers the first semester until January, we will launch another class for the rest of the year. $496 + credit card processing fees](https://link.waveapps.com/9twdc8-bu2wun).
-[Contact us](/contact) if you have other family members at Italian school so we can apply the family discount by issuing a partial refund.
+[Contact us](/contact/) if you have other family members at Italian school so we can apply the family discount by issuing a partial refund.

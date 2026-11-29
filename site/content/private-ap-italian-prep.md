@@ -17,7 +17,7 @@ Starting in the **2026-2027 school year**, the College Board has introduced a **
 
 ## Our Private Preparation Program {#program}
 
-We offer **private, one-on-one sessions** customized entirely to the student's background, strengths, and schedule. Sessions can be held **online via Zoom** or **in person** at our [San Diego location](/location) in Kearny Mesa.
+We offer **private, one-on-one sessions** customized entirely to the student's background, strengths, and schedule. Sessions can be held **online via Zoom** or **in person** at our [San Diego location](/location/) in Kearny Mesa.
 
 ### Instruction by our School Director {#instructor}
 
@@ -45,7 +45,7 @@ Looking for small-group classroom preparation instead? We also offer a 30-hour i
 Because each student's starting level and target goals are unique, private tutoring packages and schedules are customized individually. Contact us to discuss your goals, timeline, and preferred format.
 
 <div class="tc">
-  <a href="/contact" class="btn raise">Contact us for AP Italian Private Prep</a>
+  <a href="/contact/" class="btn raise">Contact us for AP Italian Private Prep</a>
 </div>
 
 Whether you are seeking to earn college credit, fulfill high school language requirements, or master Italian at an advanced academic level, we provide the expert mentorship to help you excel.

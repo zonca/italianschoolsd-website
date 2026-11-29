@@ -1,5 +1,7 @@
 ---
 title: Calendar
+description: "Academic calendar of the Italian school of San Diego. We generally follow the San Diego Unified calendar, with one extra week of winter break in January for Epifania."
+seo_title: "Academic calendar"
 image: /img/lastsupper.jpg
 subtitle: Academic calendar
 ---

@@ -40,4 +40,4 @@ All sessions meet on **Tuesdays, 5:30pm–7:00pm** at our location in Kearny Mes
 **Family Discount:** When you add more than one adult to your cart, the additional family member discount (25% off) will be applied automatically at checkout.
 
 ### Cancellation policy
-Full refund 1 week before the first class of the session, just [contact us](/contact), no refunds afterwards.
+Full refund 1 week before the first class of the session, just [contact us](/contact/), no refunds afterwards.

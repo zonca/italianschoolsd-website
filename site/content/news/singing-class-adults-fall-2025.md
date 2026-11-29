@@ -34,7 +34,7 @@ All classes are held at our school: **4550 Kearny Villa Rd Suite 202, San Diego*
 Full price: **$540**
 Monthly price (with 10% admin fee): **$118/month for 5 months**
 
-[Contact us](/contact) for more information or to enroll.
+[Contact us](/contact/) for more information or to enroll.
 
 <div class="tc">
 <a href="https://link.waveapps.com/4set2v-tsq3d3" class="btn raise">Pay and enroll (One payment)</a>

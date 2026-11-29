@@ -21,7 +21,7 @@ We will email you at the beginning of January to gather details about the studen
 
 [Download and print instantly the gift card certificate in PDF format](/pdf/italianschoolsd-gift-certificate-2024.pdf), then customize it by completing the "From" and "To" fields.
 
-For any question [contact us](/contact), and Buon Natale! (Happy Christmas!)
+For any question [contact us](/contact/), and Buon Natale! (Happy Christmas!)
 
 ### Help us spread the word
 
