@@ -4,5 +4,11 @@
   {{- $page := index $session.pages . -}}
   {{- $classes = where $classes "level" "in" $page.levels -}}
 {{- end -}}
-{{- $formats := slice -}}{{- range $classes -}}{{- $formats = $formats | append .format -}}{{- end -}}
-Tuition is {{ if in $formats "Online" }}<strong>{{ printf "$%d" (int (div $session.rates.online 100)) }} per online lesson</strong>{{ if in $formats "In person" }} or {{ end }}{{ end }}{{ if in $formats "In person" }}<strong>{{ printf "$%d" (int (div $session.rates.in_person 100)) }} per in-person lesson</strong>{{ end }}.
+{{- $totals := slice -}}
+{{- range $classes -}}
+  {{- $rate := cond (eq .format "Online") $session.rates.online $session.rates.in_person -}}
+  {{- $totals = $totals | append (mul (len .dates) $rate) -}}
+{{- end -}}
+{{- $totals = sort $totals -}}
+{{- $min := index $totals 0 -}}{{- $max := index $totals (sub (len $totals) 1) -}}
+Tuition covers the whole session: <strong>{{ printf "$%d" (int (div $min 100)) }}{{ if ne $min $max }} to {{ printf "$%d" (int (div $max 100)) }}{{ end }}</strong>{{ if ne $min $max }}, depending on the class{{ end }}.
