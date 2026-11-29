@@ -15,10 +15,10 @@ Compared the new enrollment pages with the Fall Beginner, Intermediate, Conversa
 
 - Separate pages for each level, class descriptions before enrollment, online sections last, and links to individual class sections.
 - Andrea confirmed Thursday 6:30-8:00 PM for the in-person Beginner with Silvia on November 26. Its 18 dates now run January 14-May 20, excluding April 1; tuition and enrollment anchors are unchanged.
-- Andrea approved applying Friday 6:00-7:30 PM for the online Beginner with Glenda: 17 lessons January 15-May 21, excluding February 12 and April 2. Shared data, public timetable, lesson dates, and Checkout now use Friday, $578 full tuition or five payments of $127.16. Glenda's availability for Friday still requires confirmation. The full session has 222 dates. Friday evening has no online conflict in the school calendars checked for the full term. The adult-only Zoom regression check does not include children's calendar events.
+- Andrea approved applying Friday 6:00-7:30 PM for the online Beginner with Glenda: 17 lessons January 15-May 21, excluding February 12 and April 2. Shared data, public timetable, lesson dates, and Checkout now use Friday, $578 full tuition or five payments of $127.16. Glenda confirmed Friday availability on November 27. The full session has 222 dates. Friday evening has no online conflict in the school calendars checked for the full term. The adult-only Zoom regression check does not include children's calendar events.
 - Tuition calculations, family discounts, installment counts, required monthly commitment, January first-charge cutoff, immediate later enrollment, and book tax remain covered by the function tests.
 - The existing Fall enrollment forms keep their published prices, book options, family selectors, and required monthly commitment.
-- Silvia is assigned to the Thursday Beginner section. Glenda accepted the online course at the old Wednesday time; her availability for a replacement day remains to be confirmed. The Saturday spring-break assumption remains documented in the planning sheet and PR.
+- Silvia is assigned to the Thursday Beginner section, and Glenda confirmed the Friday online Beginner section on November 27. The Saturday spring-break assumption remains documented in the planning sheet and PR.
 
 ## Validation and limits
 
