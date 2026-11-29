@@ -20,13 +20,13 @@ Our unique approach leverages the linguistic bridge between Italian and English.
 *   **⏰ Time:** 5:30 PM - 7:30 PM (Pacific Time)
 *   **⏳ Duration:** 10 hours of instruction per session.
 *   **💻 Format:** Two intensive, in-person sessions, each running for one week.
-*   **📍 Location:** [4550 Kearny Villa Rd Suite 202, San Diego, CA](/location)
+*   **📍 Location:** [4550 Kearny Villa Rd Suite 202, San Diego, CA](/location/)
 
 **Private Classes: Tailored to Your Needs**
 
 In addition to our intensive group sessions, we also offer private English classes, available both in-person and online. These personalized sessions are perfect for focusing on specific areas, such as improving pronunciation, preparing for exams, or addressing individual learning goals. Our experienced teachers, who are native speakers of both Italian and English, will provide dedicated guidance to help you achieve fluency and confidence.
 
-[Contact us to learn more about private classes](/contact)
+[Contact us to learn more about private classes](/contact/)
 
 **Who is this for?**
 
@@ -44,9 +44,9 @@ Our main goal is to boost your conversational skills and fluency. We'll also div
 <a href="https://link.waveapps.com/ka6p8a-hp5u2m" class="btn raise">Enroll in Session 2 &rarr;</a>
 </div>
 
-**👨‍👩‍👧‍👦 Family Discount:** 10% off for the second member of the same family enrolling. To apply, enroll multiple people and then notify us via the [Contact Us](/contact) page; we will issue a partial refund.
+**👨‍👩‍👧‍👦 Family Discount:** 10% off for the second member of the same family enrolling. To apply, enroll multiple people and then notify us via the [Contact Us](/contact/) page; we will issue a partial refund.
 
 Whether you're aiming for professional advancement, academic success, or simply want to communicate more effectively, our classes provide the perfect environment to accelerate your learning. With small class sizes, you're guaranteed personalized attention and plenty of practice.
 
 Don't miss this chance to transform your English with teachers who truly understand your linguistic background. **Enroll today and start your journey to fluency!**
-[Contact Us for any questions](/contact)
+[Contact Us for any questions](/contact/)

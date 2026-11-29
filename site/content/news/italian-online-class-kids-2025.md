@@ -36,6 +36,6 @@ Please fill out our Universal Pre-Enrollment Form (not binding). On the form, se
 
 After we receive your pre-enrollment, we will confirm the start date and send the enrollment invoice. (No payment is required at the time of pre-enrollment.)
 
-If you have questions about readiness or placement, please [contact us](/contact).
+If you have questions about readiness or placement, please [contact us](/contact/).
 
 We look forward to welcoming your child online this fall!

@@ -19,7 +19,7 @@ Students can start taking one (or two) years of Italian in Middle School so that
 [Learn more about the program](https://www.italianschoolsd.com/high-school-credit-classes/)) or click the button below to check tuition cost and submit non-binding pre-enrollment:
 
 <div class="tc">
-<a href="/enroll-high-school-credit" class="btn raise">Tuition and pre-enrollment information</a>
+<a href="/enroll-high-school-credit/" class="btn raise">Tuition and pre-enrollment information</a>
 </div>
 
 We will decide the schedule of the class to try satisfy the needs of all students.

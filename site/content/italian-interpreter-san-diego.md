@@ -47,5 +47,5 @@ To request an interpreter, please contact us with details about your event, incl
 3. **Number of hours** or days required.
 
 <div class="tc">
-<a href="/contact" class="btn btn-cta">Request an Interpreter</a>
+<a href="/contact/" class="btn btn-cta">Request an Interpreter</a>
 </div>

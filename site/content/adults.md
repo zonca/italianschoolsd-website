@@ -1,5 +1,6 @@
 ---
 title: Adult classes
+seo_title: "Italian classes for adults in San Diego"
 layout: adult-session
 display_title: Adult Italian classes
 aliases:
@@ -108,7 +109,7 @@ Our [World Languages program]({{< relref "world-languages.md" >}}) also offers b
     <p class="adult-card-kicker">Learn together</p>
     <h3 id="custom-group">Custom group classes</h3>
     <p>Create a program for friends, family, or colleagues, online, at our school, or at another location.</p>
-    <a href="/contact" class="adult-text-link">Discuss a custom class <span aria-hidden="true">→</span></a>
+    <a href="/contact/" class="adult-text-link">Discuss a custom class <span aria-hidden="true">→</span></a>
   </article>
 </div>
 

@@ -11,7 +11,7 @@ Also adults without kids are welcome to join the class.
 
 The class will be held in English and will focus on simple popular Italian recipes that kids can help prepare.
 
-Please [contact us](/contact) if you are interested in joining the class, we will keep you updated on the program and schedule. 
+Please [contact us](/contact/) if you are interested in joining the class, we will keep you updated on the program and schedule. 
 
 ## Proposed schedule
 

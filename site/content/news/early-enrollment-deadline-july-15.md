@@ -17,9 +17,9 @@ We decided to keep the same tuition cost of last year for all parents that final
 
 Learn more and pre-enroll:
 
-* [Italian classes for kids TK-6th grade](/classes)
-* [Italian classes for high school credit, teens 6th-12th grade](/high-school-credit-classes)
-* [Beginner Spanish classes](/spanish)
+* [Italian classes for kids TK-6th grade](/classes/)
+* [Italian classes for high school credit, teens 6th-12th grade](/high-school-credit-classes/)
+* [Beginner Spanish classes](/spanish-classes-san-diego/)
 
 ## Please share our flyer
 

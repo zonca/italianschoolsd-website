@@ -42,7 +42,7 @@ Our program will teach the kids the basics of the Italian language through fun a
 
 Middle-schoolers can then enroll in our [high school credit program](/high-school-credit-classes/) that satisfies High School graduation and college admission requirements.
 
-We also have [an adult class for beginners](/adults) at the same time and same location, so that parents can take a separate Italian class.
+We also have [an adult class for beginners](/adults/) at the same time and same location, so that parents can take a separate Italian class.
 
 We propose 2 sessions:
 

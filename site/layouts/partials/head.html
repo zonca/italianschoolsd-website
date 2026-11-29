@@ -1,6 +1,10 @@
 <head>
 
-  <title>{{ .Title }} | {{ $.Site.Title }}</title>
+  {{/* SEO title: optional seo_title front matter overrides the visible page title in search results. */}}
+  {{ $seoTitle := .Params.seo_title | default .Title }}
+  {{ $fullTitle := printf "%s | %s" $seoTitle $.Site.Title }}
+  {{ if .IsHome }}{{ $fullTitle = .Params.seo_title | default $.Site.Title }}{{ end }}
+  <title>{{ $fullTitle }}</title>
 
   {{/* Build CSS via Hugo Pipes (SCSS + PostCSS) to remove Webpack from the build pipeline. */}}
   {{ $scss := resources.Get "css/main.scss" | toCSS (dict "targetPath" "css/main.css") }}
@@ -37,11 +41,6 @@
 	<link rel="manifest" href="/manifest.json">
 	<meta name="theme-color" content="#fff">
 
-	<!-- Open Graph -->
-	<meta property="og:type" content="business.business">
-	<meta property="og:title" content="{{ .Title }}| {{ $.Site.Title }}">
-	<meta property="og:url" content="{{ .Page.Permalink }}">
-	<meta property="og:image" content="/img/italianschoolsd_logo.png">
 
   {{/* SEO: meta description */}}
   {{ $desc := .Description }}
@@ -54,6 +53,77 @@
     {{ end }}
   {{ end }}
   {{ if $desc }}<meta name="description" content="{{ $desc }}">{{ end }}
+
+  {{/* Canonical URL always points at production, also on deploy previews. */}}
+  <link rel="canonical" href="{{ .Permalink }}">
+
+  {{/* Open Graph: used by Facebook, LinkedIn, messaging apps and some search features. */}}
+  {{ $ogImage := "img/italianschoolsd_logo.png" }}
+  {{ with .Params.image }}
+    {{ $img := strings.TrimPrefix "/" . }}
+    {{ if and (fileExists (path.Join "static" $img)) (in (slice ".jpg" ".jpeg" ".png" ".webp") (path.Ext $img)) }}{{ $ogImage = $img }}{{ end }}
+  {{ end }}
+  <meta property="og:site_name" content="{{ $.Site.Title }}">
+  <meta property="og:type" content="{{ if eq .Section "news" }}article{{ else }}website{{ end }}">
+  <meta property="og:title" content="{{ $fullTitle }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:image" content="{{ $ogImage | absURL }}">
+  {{ if $desc }}<meta property="og:description" content="{{ $desc }}">{{ end }}
+  <meta name="twitter:card" content="summary_large_image">
+
+  {{/* Structured data describing the school, homepage only. */}}
+  {{ if .IsHome }}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Italian school of San Diego LLC",
+    "alternateName": "Italian school of San Diego",
+    "url": "https://www.italianschoolsd.com/",
+    "logo": "https://www.italianschoolsd.com/img/italianschoolsd_logo.png",
+    "telephone": "+1-619-800-0797",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "4550 Kearny Villa Rd, Suite 202",
+      "addressLocality": "San Diego",
+      "addressRegion": "CA",
+      "postalCode": "92123",
+      "addressCountry": "US"
+    },
+    "location": [
+      {
+        "@type": "Place",
+        "name": "Italian school of San Diego, Kearny Mesa",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "4550 Kearny Villa Rd, Suite 202",
+          "addressLocality": "San Diego",
+          "addressRegion": "CA",
+          "postalCode": "92123",
+          "addressCountry": "US"
+        }
+      },
+      {
+        "@type": "Place",
+        "name": "San Dieguito United Methodist Church, Encinitas",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "170 Calle Magdalena",
+          "addressLocality": "Encinitas",
+          "addressRegion": "CA",
+          "postalCode": "92024",
+          "addressCountry": "US"
+        }
+      }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/italianschoolsd/",
+      "https://www.facebook.com/italianschoolsd/",
+      "https://www.linkedin.com/company/italian-school-of-san-diego/"
+    ]
+  }
+  </script>
+  {{ end }}
 
   {{ if .IsHome }}
     <!--

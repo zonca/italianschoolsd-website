@@ -36,12 +36,12 @@ Students with prior Italian study may test into a higher level than level 1-2.
 We have openings in every program and age group. Please pre-enroll by **August 25, 2026**. High school students should also notify their school counselor of their intent to take an outside language course so credit can be properly recognized.
 
 <div class="tc">
-<a href="/enroll-high-school-credit" class="btn raise">Tuition and pre-enrollment information</a>
+<a href="/enroll-high-school-credit/" class="btn raise">Tuition and pre-enrollment information</a>
 </div>
 
 ## More Information {#more-information}
 
-See the full [high school credit classes page](/high-school-credit-classes) for course levels, workload, grading, and school district instructions.
+See the full [high school credit classes page](/high-school-credit-classes/) for course levels, workload, grading, and school district instructions.
 
 ## Please help us spread the word! {#share}
 

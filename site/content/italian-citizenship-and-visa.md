@@ -1,5 +1,7 @@
 ---
 title: "Your Italian Passport: A Legacy for Your Family."
+description: "Italian citizenship from San Diego: a legal viability assessment by an external attorney, Italian records and apostilles, B1 language exam preparation, and a final review before your consulate appointment."
+seo_title: "Italian citizenship help in San Diego"
 image: /img/citizenship-flag.jpg
 aliases:
     - /citizenship

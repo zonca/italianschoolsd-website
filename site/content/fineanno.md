@@ -40,4 +40,4 @@ Please signup [on this Google Form](https://docs.google.com/forms/d/e/1FAIpQLSeG
 
 ## Contatto
 
-See our [Contact page](/contact)
+See our [Contact page](/contact/)

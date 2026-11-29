@@ -51,4 +51,4 @@ We work around your team's calendar, not the other way around:
 <a href="https://forms.gle/LHR7Htpeb3mQzV838" class="btn raise">Request corporate Italian training</a>
 </div>
 
-Have questions? [Contact us](/contact) — we'd love to hear about your project.
+Have questions? [Contact us](/contact/) — we'd love to hear about your project.

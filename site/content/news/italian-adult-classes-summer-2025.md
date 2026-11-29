@@ -8,7 +8,7 @@ date: 2025-05-01T00:00:00.000Z
 Our 4-week "Italian for Travelers" program runs monthly. This course is perfect for families—children 8 years and older are welcome to join!
 
 <div class="tc">
-<a href="/travelers" class="btn raise">Learn more and enroll to "Italian for travelers"</a>
+<a href="/news/2026/05/italian-classes-for-travelers-to-italy-june-and-july-2026/" class="btn raise">Learn more and enroll to "Italian for travelers"</a>
 </div>
 
 ## Summer 2025 Group Classes

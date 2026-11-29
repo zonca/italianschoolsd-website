@@ -16,18 +16,18 @@ No previous knowledge of chess is required, the students will be split by level 
 
 Given that classes are at Italian school, it is useful to clarify that chess classes will be held in English.
 
-[Contact us](/contact) if you are interested in private classes.
+[Contact us](/contact/) if you are interested in private classes.
 
 ![/img/chess.webp](/img/chess.webp)
 
 ### Location
 
-Classes will be held at [Italian school of San Diego](/location)
+Classes will be held at [Italian school of San Diego](/location/)
 
 ### Family discount
 
-10% discount for additional siblings or family members (first member of the family pays full price, all other members get 10% discount), please enroll multiple students in the same transaction, we will process the refund and reimburse the discount within a couple of business days. If you enroll siblings in separate transactions, please [contact us](/contact) to apply the discount.
+10% discount for additional siblings or family members (first member of the family pays full price, all other members get 10% discount), please enroll multiple students in the same transaction, we will process the refund and reimburse the discount within a couple of business days. If you enroll siblings in separate transactions, please [contact us](/contact/) to apply the discount.
 
 ### Cancellation policy
 
-Full refund 1 week before the first class, just [contact us](/contact), no refunds afterwards.
+Full refund 1 week before the first class, just [contact us](/contact/), no refunds afterwards.

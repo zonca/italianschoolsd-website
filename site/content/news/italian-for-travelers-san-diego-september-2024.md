@@ -11,7 +11,7 @@ We will be covering basic phrases at the airport, hotel, restaurant, retail stor
 
 We are excited to offer a 4-week "Italian for travelers" program, with a session focused on the entire family, so you can bring your kids (8 years old and above) with you:
 
-* "Italian for family travel" for adults and kids over 8 years old, Thursday **6:15pm-7:45pm**, please [contact us](/contact) if you would like to bring younger siblings, we can organize entertainment for them in our kids room during class
+* "Italian for family travel" for adults and kids over 8 years old, Thursday **6:15pm-7:45pm**, please [contact us](/contact/) if you would like to bring younger siblings, we can organize entertainment for them in our kids room during class
 
 The program runs **September 5th to October 3rd**, no class on September 12th due to the teacher being unavailable.
 
@@ -24,4 +24,4 @@ As you add more adults to your cart in our shop, the additional adults discount 
 
 ### Cancellation policy
 
-Full refund 1 week before the first class, just [contact us](/contact), no refunds afterwards.
+Full refund 1 week before the first class, just [contact us](/contact/), no refunds afterwards.

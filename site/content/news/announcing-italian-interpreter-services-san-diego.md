@@ -16,4 +16,4 @@ By providing clear, accurate, and culturally nuanced communication, we help ensu
 
 For more details on our services, please visit our new [Italian Interpreter Services]({{< ref "italian-interpreter-san-diego.md" >}}) page. For document translation requests (such as legal certificates or transcripts), please refer to our [Italian Translation Services]({{< ref "translate/_index.md" >}}) page.
 
-If you have an upcoming event or tour and would like to request an interpreter, please [contact us](/contact) to discuss your requirements and get a quote.
+If you have an upcoming event or tour and would like to request an interpreter, please [contact us](/contact/) to discuss your requirements and get a quote.

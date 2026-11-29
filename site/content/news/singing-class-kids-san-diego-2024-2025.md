@@ -35,11 +35,11 @@ She has also been a TV presenter and a lead singer for various bands, including 
 * **Friday 5pm-6pm**, first class on **September 6th**, for 33 weeks of instructions and 1 backup
 * Morning program for home-schoolers - **11am-12pm on Tuesday**, first class on **August 20**, last class on May 27th, this program is also offered to students of Pacific Coast Academy and follows [their calendar](https://pacificcoastacademy.org/school-calendar).
 
-Antonella is also available for private classes for kids and adults at any level [contact us](/contact) to know more.
+Antonella is also available for private classes for kids and adults at any level [contact us](/contact/) to know more.
 
 ## Location
 
-* Our main location is our 1500 sqft school at 4550 Kearny Villa Rd Suite 202, this is where all kids classes are held, see our [dedicated page about our school](/location)
+* Our main location is our 1500 sqft school at 4550 Kearny Villa Rd Suite 202, this is where all kids classes are held, see our [dedicated page about our school](/location/)
 
 ## Tuition
 
@@ -47,7 +47,7 @@ Tuition for 9 months of instruction for early enrollment (payment **before July 
 
 **$1089**
 
-Check [the dedicated page for details on payment methods, cancellation policy, the 8-payments option and sibling discount](/tuition-payment)
+Check [the dedicated page for details on payment methods, cancellation policy, the 8-payments option and sibling discount](/tuition-payment/)
 
 <div class="tc">
 <a href="https://docs.google.com/forms/d/e/1FAIpQLSd4sac0Y2wdTd9gm2AF1Y9uuVPPyJzHfHEphJPA1iYPkrP43g/viewform?usp=sf_link" class="btn raise">Fill the universal pre-enrollment form</a>

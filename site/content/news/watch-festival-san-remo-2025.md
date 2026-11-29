@@ -25,4 +25,4 @@ If you own a Chromecast, the easiest option is to install the Raiplay app on you
 
 Buon ascolto!
 
-Also, you might want to learn Italian to enjoy it more next year, see our [Adults program](/adults) (we have classes starting in April), [Italian for travelers classes](/travelers) (March and April-May sessions) and [Children program](/classes) (open for enrollment also during the academic year) for more information.
+Also, you might want to learn Italian to enjoy it more next year, see our [Adults program](/adults/) (we have classes starting in April), [Italian for travelers classes](/news/2026/05/italian-classes-for-travelers-to-italy-june-and-july-2026/) (March and April-May sessions) and [Children program](/classes/) (open for enrollment also during the academic year) for more information.

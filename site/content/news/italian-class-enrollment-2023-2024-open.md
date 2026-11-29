@@ -21,8 +21,8 @@ We decided to keep the same tuition cost of last year for all parents that final
 
 Learn more and pre-enroll:
 
-* [Italian classes TK-6th grade](/classes)
-* [Italian classes for high school credit, 6th-12th grade](/high-school-credit-classes)
+* [Italian classes TK-6th grade](/classes/)
+* [Italian classes for high school credit, 6th-12th grade](/high-school-credit-classes/)
 
 ## Please share our flyer
 

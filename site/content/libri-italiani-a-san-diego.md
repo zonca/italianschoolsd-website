@@ -27,7 +27,7 @@ Si prega di notare che **non offriamo spedizioni**. Tutti i libri devono essere 
 *   **Orario di Ritiro:** Ogni **giovedì, 16:00 – 19:45**.
 *   **Indirizzo della Scuola:** [4550 Kearny Villa Rd, Suite 202, San Diego, CA 92123](https://maps.app.goo.gl/Cg14JWm1TJFK9rsN8)
 
-Se desideri programmare un ritiro in un giorno diverso, ti preghiamo di **[contattarci](/contact)** e faremo il possibile per accontentarti.
+Se desideri programmare un ritiro in un giorno diverso, ti preghiamo di **[contattarci](/contact/)** e faremo il possibile per accontentarti.
 
 ---
 

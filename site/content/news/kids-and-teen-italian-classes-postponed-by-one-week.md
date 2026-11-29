@@ -22,10 +22,10 @@ Flexible-schedule credit classes remain arranged individually with enrolled stud
 Families now have until **August 25, 2026** to pre-enroll. Pre-enrollment is non-binding and requires no payment. [See the finalized schedule announcement]({{< ref "news/academic-year-starts-august-26-finalized-schedule.md" >}}).
 
 <div class="tc">
-<a href="/enroll" class="btn raise">Pre-enroll kids (TK-6)</a>
-<a href="/enroll-high-school-credit" class="btn raise" style="margin-left: 0.5rem;">Pre-enroll teens</a>
+<a href="/enroll/" class="btn raise">Pre-enroll kids (TK-6)</a>
+<a href="/enroll-high-school-credit/" class="btn raise" style="margin-left: 0.5rem;">Pre-enroll teens</a>
 </div>
 
 ## Questions {#questions}
 
-For help choosing the right class, [contact us](/contact) or call **(619) 800-0797**.
+For help choosing the right class, [contact us](/contact/) or call **(619) 800-0797**.

@@ -9,7 +9,7 @@ I'm sure you would like to go prepared, at least with basic phrases that can hel
 
 We will be covering basic phrases at the airport, hotel, restaurant, retail store, emergency room, pharmacy, beach and all details about coffee and pizza that only Italians know. No previous knowledge of Italian necessary, however you are very welcome if you already know some Italian and want to strenghten your travel-related vocabulary.
 
-We are excited to offer a "Italian for travelers" program, focused on the entire family, so you can bring your kids (8 years old and above) with you, please [contact us](/contact) if you would like to bring younger siblings, we can organize entertainment for them in our kids room during class
+We are excited to offer a "Italian for travelers" program, focused on the entire family, so you can bring your kids (8 years old and above) with you, please [contact us](/contact/) if you would like to bring younger siblings, we can organize entertainment for them in our kids room during class
 
 * "Italian for family travel May session", in-person, Thursday **6:15pm-7:45pm**, May 8th to May 29th, 4 classes, the cost is $160 for the first adult signing up, $120 for additional adults in the same family and $80 for kids under 18.
 
@@ -21,4 +21,4 @@ As you add more adults to your cart in our shop, the additional adults discount 
 
 ### Cancellation policy
 
-Full refund 1 week before the first class, just [contact us](/contact), no refunds afterwards.
+Full refund 1 week before the first class, just [contact us](/contact/), no refunds afterwards.

@@ -22,7 +22,7 @@ Italian class targeted at beginners, no previous experience with Italian is requ
 
 ### Beginner-intermediate
 
-Italian class targeted at students that have had already at least 1 year of classes or equivalent self-study, please [contact us!](/contact) if you are not sure about your level, we can schedule a free Italian level evaluation:
+Italian class targeted at students that have had already at least 1 year of classes or equivalent self-study, please [contact us!](/contact/) if you are not sure about your level, we can schedule a free Italian level evaluation:
 
 * In-person: [Monday 6pm-7:30pm 4 March-1st April 5 classes $155](https://link.waveapps.com/f9b664-pbgrkd)
 * In-person: [Thursday 6:15pm-7:45pm 7 March - 4 April, 5 classes, $155](https://link.waveapps.com/efc24z-pattxm)

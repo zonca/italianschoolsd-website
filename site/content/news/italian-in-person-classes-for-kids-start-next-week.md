@@ -11,8 +11,8 @@ tags: ["italian", "language classes", "kids", "san diego", "education"]
 Enrollment is still open for our in‑person Italian language classes in San Diego starting next week. If you haven't registered yet, there's still time to join and secure your spot.
 
 Class placement (find the right program):
-- Elementary (TK–5): see our [Elementary Italian classes](/classes)
-- Middle & High School (Grades 6–12): see [Italian classes for high school credit](/high-school-credit-classes)
+- Elementary (TK–5): see our [Elementary Italian classes](/classes/)
+- Middle & High School (Grades 6–12): see [Italian classes for high school credit](/high-school-credit-classes/)
 
 First week schedule:
 - Wednesday, Aug 27 – Italian as a Foreign Language (all levels) at 4:00 PM
@@ -22,7 +22,7 @@ Both tracks serve TK–12 (students are grouped by age and proficiency so beginn
 
 Already enrolled? A welcome email with the subject line:
 “Benvenuti to Italian School of San Diego – First Class Information”
-was sent to parent/guardian emails on file. If you did not receive it, please check spam/promotions and then [contact us](/contact) so we can resend it.
+was sent to parent/guardian emails on file. If you did not receive it, please check spam/promotions and then [contact us](/contact/) so we can resend it.
 
 Still deciding? Reach out with any questions—we’re happy to help you select the right Italian class and get started next week. You can also start the process directly from the program pages above.
 
@@ -32,7 +32,7 @@ Why Italian with us (quick benefits):
 - Heritage track plus foreign language pathway
 - Experienced native / near-native instructors
 
-[Contact us](/contact) with any enrollment or placement questions.
+[Contact us](/contact/) with any enrollment or placement questions.
 
 Ci vediamo in classe!
 

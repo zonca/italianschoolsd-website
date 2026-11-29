@@ -27,7 +27,7 @@ Please note that **we do not offer shipping**. All books must be picked up in pe
 *   **Pickup Time:** Every **Thursday, 4:00pm – 7:45pm**.
 *   **School Address:** [4550 Kearny Villa Rd, Suite 202, San Diego, CA 92123](https://maps.app.goo.gl/Cg14JWm1TJFK9rsN8)
 
-If you would like to schedule a pickup on a different day, please **[contact us](/contact)** and we will do our best to accommodate you.
+If you would like to schedule a pickup on a different day, please **[contact us](/contact/)** and we will do our best to accommodate you.
 
 ---
 

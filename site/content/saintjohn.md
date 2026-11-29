@@ -14,7 +14,7 @@ No previous experience with Italian is required.
 
 Please fill the enrollment form by January 17th then use the pay tuition button below to finalize the payment by January 20th.
 
-Later enrollments are still accepted if space permits, but please [contact us](/contact) before enrolling.
+Later enrollments are still accepted if space permits, but please [contact us](/contact/) before enrolling.
 
 <div class="tc">
 <a href="https://docs.google.com/forms/d/e/1FAIpQLSd4sac0Y2wdTd9gm2AF1Y9uuVPPyJzHfHEphJPA1iYPkrP43g/viewform?usp=sf_link" class="btn raise">Fill the universal pre-enrollment form</a>

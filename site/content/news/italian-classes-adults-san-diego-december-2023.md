@@ -57,4 +57,4 @@ If you are interested, please fill the "Adult Italian lesson interest form" spec
 
 Do you already have a group of people you like to hangout with interested in learning Italian?
 
-We can offer custom classes, online, in-person at our location or in-person at your house, for groups of 5+ people, customized to your level and to your interests, [contact us!](/contact).
+We can offer custom classes, online, in-person at our location or in-person at your house, for groups of 5+ people, customized to your level and to your interests, [contact us!](/contact/).

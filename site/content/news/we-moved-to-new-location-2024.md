@@ -17,4 +17,4 @@ https://maps.app.goo.gl/p4y8u5j3BgPfeknb9
 
 When you enter the parking lot, find a parking spot just after the first corner of the building, you should see building 4550 (Not 4540), we are at the second floor in suite 202, look for the Italian school logo at the window.  Notice there is 1-way circulation around the building, i.e. you cannot exit where you entered but need to go all around the buildings.
 
-Looking forward to welcoming you to the long-term location of our school! If you have ideas about initiatives that we could organize at the school, please [contact us!](/contact)
+Looking forward to welcoming you to the long-term location of our school! If you have ideas about initiatives that we could organize at the school, please [contact us!](/contact/)

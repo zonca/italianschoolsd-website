@@ -23,7 +23,7 @@ the name of the list (I won't list them here to avoid spam).
 
 ### If you haven't received notice
 
-If there is nothing even in the Spam folder, [please contact us](/contact).
+If there is nothing even in the Spam folder, [please contact us](/contact/).
 
 ### Hotmail.com and Outlook.com users
 

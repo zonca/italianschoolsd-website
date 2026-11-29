@@ -1,5 +1,7 @@
 ---
 title: Jobs
+description: "We are always looking for native and fluent Italian teachers in San Diego to teach kids or adults, in person or online, a few hours per week."
+seo_title: "Italian teacher jobs in San Diego"
 image: /img/taormina.jpg
 subtitle: We are always looking for Italian teachers
 ---
