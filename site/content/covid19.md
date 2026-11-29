@@ -28,7 +28,7 @@ Here are the main points:
 
 ## Detailed Guidelines
 
-[See the California Department of Public Health](https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/COVID-19/K-12-Guidance-2022-23-School-Year.aspx)
+See the California Department of Public Health.
 
 ### Visitor Policy
 
