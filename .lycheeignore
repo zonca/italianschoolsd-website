@@ -7,3 +7,13 @@ whatsapp
 
 # Resume-upload application form requires applicants to sign in to Google.
 ^https://docs\.google\.com/forms/d/e/1FAIpQLSeRK4odhQ0PG6x-6UHt70wRT0AaLRIUdBVZyPmk2a_vR2UhKQ/viewform(?:\?.*)?$
+
+# These Amazon purchase links return HTTP 503 to automated clients (2026-12-09).
+# Keep the links for readers; exclude only these targets, not all Amazon URLs.
+^https://a\.co/d/(?:0hAj20Up|0fGK4Sfo)$
+^https://www\.amazon\.com/gp/product/(?:B06XGSJ94B|B00LMNYFHI)/(?:\S*)?$
+
+# These district reference pages time out from both CI and this machine (2026-12-09).
+# The off-campus course page is still search-indexed; retain the official references.
+# Recheck these two URLs manually when the district site is reachable again.
+^https://www\.sduhsd\.net/Departments/Educational-Services/Specialized-Programs/Off-Campus-Courses/(?:Off-Campus-World-Language-Courses/)?index\.html$
