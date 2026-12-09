@@ -36,7 +36,7 @@ For private lessons with children, employees assigned to teach or supervise mino
 
 ## Charter school families {#charter}
 
-Private lessons are on our approved list of services for both [Pacific Coast Academy](https://pacificcoastacademy.org/) and [SoCal Scholars Academy](https://socalscholarsacademy.net/), for TK through 12th grade, so charter funds can cover them: online, at either of our locations, or at your own home.
+Private lessons are on our approved list of services for both [Pacific Coast Academy](https://pacificcoastacademy.org/) and SoCal Scholars Academy, for TK through 12th grade, so charter funds can cover them: online, at either of our locations, or at your own home.
 
 Fill out the interest form, name your charter, and then submit an order through your charter's catalog. If your child attends a different charter, [contact us](/contact/) and we can apply to become vendors.
 

@@ -146,7 +146,7 @@ We recommend paying by [Zelle]({{< relref "zelle.md" >}}) to avoid credit card f
 
 ### Charter school funds {#charter}
 
-The Italian School is an approved vendor for [Pacific Coast Academy](https://pacificcoastacademy.org/) and [SoCal Scholars Academy](https://socalscholarsacademy.net/), so you can use charter funds to pay for our classes, group or private. If your child is enrolled in another charter school, please [contact us]({{< relref "contact.md" >}}); we can apply to become an approved vendor.
+The Italian School is an approved vendor for [Pacific Coast Academy](https://pacificcoastacademy.org/) and SoCal Scholars Academy, so you can use charter funds to pay for our classes, group or private. If your child is enrolled in another charter school, please [contact us]({{< relref "contact.md" >}}); we can apply to become an approved vendor.
 
 ## How to pre-enroll your child {#enroll}
 

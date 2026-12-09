@@ -48,7 +48,7 @@ Italian school of San Diego in Kearny Mesa: [4550 Kearny Villa Rd Suite 202](htt
 We are an approved vendor for the 2026-2027 school year with both:
 
 * [Pacific Coast Academy](https://pacificcoastacademy.org/)
-* [SoCal Scholars Academy](https://socalscholarsacademy.net/)
+* SoCal Scholars Academy
 
 Both our group classes and our private lessons are on our approved list of services, so charter funds can cover either.
 

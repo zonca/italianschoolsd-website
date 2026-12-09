@@ -4,3 +4,6 @@ sdvoyager\.com
 instagram\.com
 subject=
 whatsapp
+
+# Resume-upload application form requires applicants to sign in to Google.
+^https://docs\.google\.com/forms/d/e/1FAIpQLSeRK4odhQ0PG6x-6UHt70wRT0AaLRIUdBVZyPmk2a_vR2UhKQ/viewform(?:\?.*)?$

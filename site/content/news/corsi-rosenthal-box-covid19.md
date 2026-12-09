@@ -18,7 +18,7 @@ here is the final product:
 
 ## Shopping list
 
-* [5 MERV 13 filter, 2 inch thick from Tex-Air filter, $79 with shipping](https://www.texairfilters.com/5-filter-style-for-box-fan-and-merv-13-filters-air-cleaner/), alternatively you can find filters at Home Depot, Costco or Target, but they are 1-inch thick. I received them in less than 1 week.
+* 5 MERV 13 filters, 2 inch thick from Tex-Air Filters ($79 with shipping when purchased in 2021), alternatively you can find filters at Home Depot, Costco or Target, but they are 1-inch thick. I received them in less than 1 week.
 * [20 inch box fan, $32 on Amazon](https://www.amazon.com/gp/product/B06XGSJ94B/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1)
 * [Gaffer tape (seals better than duct tape), white, $19 on Amazon](https://www.amazon.com/gp/product/B00LMNYFHI/)
 

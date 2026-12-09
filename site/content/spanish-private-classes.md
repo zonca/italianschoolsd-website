@@ -36,7 +36,7 @@ Private instruction is ideal for young learners who thrive with individual atten
 
 ### Charter school families {#charter}
 
-Private Spanish lessons are an approved service for charter school families enrolled with [Pacific Coast Academy](https://pacificcoastacademy.org/) and [SoCal Scholars Academy](https://socalscholarsacademy.net/) across TK through 12th grade. Charter funds can cover lessons in person or online. [Contact us](/contact/) and name your charter school to get started.
+Private Spanish lessons are an approved service for charter school families enrolled with [Pacific Coast Academy](https://pacificcoastacademy.org/) and SoCal Scholars Academy across TK through 12th grade. Charter funds can cover lessons in person or online. [Contact us](/contact/) and name your charter school to get started.
 
 ---
 

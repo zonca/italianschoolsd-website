@@ -44,7 +44,8 @@ jobs:
         uses: lycheeverse/lychee-action@v1
         with:
           # Check all HTML files in the built site
-          args: --verbose --exclude waveapps\.com --no-progress './dist/**/*.html'
+          # Limit concurrent requests to avoid overwhelming external sites.
+          args: --verbose --max-concurrency 8 --max-retries 3 --exclude waveapps\.com --no-progress './dist/**/*.html'
           # Fail entire pipeline on error (i.e. when lychee exit code is not 0)
           fail: true
           # Summary output format (e.g. json)

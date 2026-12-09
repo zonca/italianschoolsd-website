@@ -13,7 +13,7 @@ We are always looking for Italian teachers to expand our programs:
 * teaching to kids or adults
 * the committment is just a few hours per week
 
-please click on the button below to submit your resume.
+Please click on the button below to submit your resume. You will need to sign in to a Google Account to access the application form.
 
 <div class="tc">
 <a href="https://docs.google.com/forms/d/e/1FAIpQLSeRK4odhQ0PG6x-6UHt70wRT0AaLRIUdBVZyPmk2a_vR2UhKQ/viewform?usp=sf_link" class="btn raise">Apply</a>
