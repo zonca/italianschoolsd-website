@@ -42,3 +42,7 @@ Ready to bring Italy home to your family? Start our 60-second intake form to req
 **Service and Legal Disclosure**
 
 The Italian School of San Diego provides language instruction and administrative support for document logistics. All Legal Viability Assessments and legal opinions are provided by an external NY licensed attorney. To maintain professional and ethical separation, legal fees are handled via a separate engagement directly with the attorney.
+
+## Planning to work remotely in Italy? {#remote-work-italy}
+
+If you are exploring relocation through a work visa, start with our [Italy digital nomad and remote worker guides](/digital-nomad-italy/). They explain the questions to resolve about eligibility, tax planning, housing, and arrival paperwork, with introductions to independent professionals for individual advice.

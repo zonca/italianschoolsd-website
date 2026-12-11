@@ -113,6 +113,10 @@ Our [World Languages program]({{< relref "world-languages.md" >}}) also offers b
   </article>
 </div>
 
+## Preparing to move to Italy? {#moving-to-italy}
+
+Combine language learning with practical preparation. Our [Italy digital nomad relocation guides](/digital-nomad-italy/) cover visa preparation, tax questions, housing documents, and arrival logistics. [Private lessons](/italian-private-classes/) can focus on the Italian you expect to use in daily life.
+
 ## Policies, discounts, and payment plans {#policies}
 
 <div class="adult-policy-list">

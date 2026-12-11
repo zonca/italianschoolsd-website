@@ -8,6 +8,16 @@
 
 {{ partial "2-up" .Params }}
 
+{{ with .Params.relocation }}
+<section class="bg-off-white pv4">
+  <div class="ph3 mw8 center">
+    <h2 id="moving-to-italy" class="f2 b lh-title mb2">{{ .heading }}</h2>
+    <p>{{ .text }}</p>
+    <a href="{{ .buttonLink }}" class="btn btn-cta">{{ .buttonText }}</a>
+  </div>
+</section>
+{{ end }}
+
 {{ partial "text-and-image" (dict "heading" .Params.values.heading "text" .Params.values.text "buttonText" "About Italian school" "buttonLink" "/about/") }}
 
 {{ end }}

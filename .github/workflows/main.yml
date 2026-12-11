@@ -28,6 +28,9 @@ jobs:
       - name: Install JS deps (for PostCSS)
         run: yarn install --frozen-lockfile
 
+      - name: Test analytics report error handling
+        run: python3 -m unittest discover -s tests/analytics -v
+
       - name: Test Netlify Functions
         run: yarn test:functions
 

@@ -1,42 +1,30 @@
 ---
-title: Italian Digital Nomad Visa & Relocation Consulting
+title: "Italy digital nomad visa preparation from San Diego"
+seo_title: "Italy digital nomad visa help in San Diego"
+description: "San Diego support for planning remote work in Italy: organize visa questions, relocation documents, and Italian language preparation."
 image: /img/isola_bella.jpg
+lastmod: 2026-12-11
 aliases:
     - /digital-nomad
     - /digital-nomad-visa
     - /italy-digital-nomad
-subtitle: Navigate Italy's digital nomad visa, residency requirements, and local bureaucracy for remote workers in San Diego and across California
+subtitle: "Written coordination and language preparation for your move to Italy"
 ---
 
-Live and work in Italy. With the official launch of Italy's **Digital Nomad Visa**, remote workers, freelance professionals, and self-employed individuals can legally live and work in Italy while maintaining their U.S. employment or business operations. 
+Planning a move from San Diego to Italy while working remotely? Italian school of San Diego LLC helps organize administrative questions and introduces independent professionals for immigration, tax, and housing advice. We also provide Italian language instruction in San Diego and online.
 
-However, navigating the consular application requirements and the subsequent local Italian bureaucracy requires precise document preparation. The Italian School of San Diego provides dedicated consulting and logistics support to help you move from San Diego to Italy.
+## Start with the relocation guides {#services}
 
----
+Our [Digital nomad Italy section](/digital-nomad-italy/) brings together the planning material for your move. Start with [visa and residency preparation](/digital-nomad-italy/visa-and-residency/), then review [tax questions](/digital-nomad-italy/taxes-and-business/) and [registered housing](/digital-nomad-italy/housing-contracts/). Use the [arrival checklist](/digital-nomad-italy/healthcare-logistics/) to connect the application with your first weeks in Italy.
 
-## Our Digital Nomad Support Services {#services}
+## Prepare from San Diego {#why-us}
 
-- **Visa Application Review:** We help audit your eligibility criteria (such as minimum income thresholds, remote work contract requirements, and health insurance) before you submit your file to the Italian Consulate in Los Angeles.
-- **Codice Fiscale Acquisition:** Guidance on obtaining your Italian tax code (the equivalent of a Social Security number), which is required for renting housing, setting up utilities, and signing any official contracts in Italy.
-- **Housing & Rental Logistics:** Advice on navigating Italian rental agreements (*contratto di locazione*), securing a landlord's signature, and ensuring the contract is registered with the local tax authority (*Agenzia delle Entrate*).
-- **Permesso di Soggiorno (Residency Permit) Preparation:** Get a detailed checklist and instruction packet for the essential steps you must complete within 8 days of your arrival in Italy to secure your residency permit.
-- **Bilingual Liaison Support:** Assistance with drafting formal inquiries or making phone calls to Italian government offices, local *Questure* (police headquarters), or registry offices (*Anagrafe*).
-- **Relocation Language Preparation:** Learn conversational Italian specifically tailored for daily life and bureaucracy (such as dealing with public utilities, grocery shopping, or opening a local bank account).
+If you are still exploring the move, gather a short description of your work, your intended destination, and your timeline. Independent counsel can assess the immigration route, while a tax professional reviews the implications for you and your employer or business.
 
----
+Build practical language skills through [adult Italian classes](/adults/) or [private lessons](/italian-private-classes/). We coordinate inquiries in writing so you can keep questions and next steps together.
 
-## Why Relocate With The Italian School? {#why-us}
+## Tell us about your move {#get-started}
 
-- **Local San Diego Guidance:** Work with us in person at our Kearny Mesa office or online to prepare your visa dossier.
-- **Direct Bureaucracy Experience:** Benefit from our team's first-hand experience with Italian public administration, local procedures, and document logistics.
-- **Trusted Partner Network:** Access referrals to legal and tax experts in Italy who specialize in U.S. expat taxation and international law.
+[Request relocation information](https://docs.google.com/forms/d/e/1FAIpQLSeFcvepRUx6equ80iNXxVZnKNVIMczvMtlBiwZaEqYxeiMQ1w/viewform). Start with a brief outline; sensitive records can follow through the appropriate professional's secure sharing process.
 
----
-
-## Plan Your Move to Italy {#get-started}
-
-To discuss your plans and assess your visa options, please contact us with details about your current remote work arrangement, your timeline, and your target destination in Italy.
-
-<div class="tc">
-<a href="/contact/" class="btn btn-cta">Request Nomad Visa Consulting</a>
-</div>
+The school provides coordination and language instruction. Independent professionals provide regulated advice under separate engagements, and the relevant authorities decide visa applications.
