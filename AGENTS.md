@@ -163,3 +163,10 @@ if __name__ == "__main__":
 - Global template changes in `site/layouts/_default/single.html` affect many pages.
 - Global typography/list rules in `site/assets/css/imports/` affect the whole site.
 - Keep global CSS changes minimal and targeted.
+
+## Cloudflare Web Analytics
+
+Before reading website traffic or changing analytics integration, read
+`docs/cloudflare-web-analytics.md`. It distinguishes the public browser token,
+API site tag, and private API token, documents safe vault access and sampling,
+and provides the tested read-only report command.

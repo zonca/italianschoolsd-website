@@ -17,3 +17,6 @@ status.txt
 .netlify
 .lighthouse/
 square_credentials.json
+
+# Python analytics tooling
+__pycache__/
