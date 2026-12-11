@@ -1,51 +1,59 @@
 ---
-title: "Digital Nomad Italy"
-subtitle: "Professional coordination for remote workers and freelancers relocating to Italy."
+title: "Moving to Italy as a digital nomad"
+subtitle: "Practical preparation for remote workers and freelancers moving to Italy"
 image: /img/digital-nomad-italy/tuscany-landscape.jpg
-description: "Expert assistance for remote workers and freelancers moving to Italy. We coordinate digital nomad visa applications, cross-border tax planning, registered lease acquisition, and logistics."
+description: "Plan your move to Italy as a remote worker or freelancer: visa preparation, tax questions, registered housing, healthcare, and Italian language support."
 date: 2026-07-06
-lastmod: 2026-07-06
+lastmod: 2026-12-11
 layout: "single"
-tags: ["digital nomad", "remote work", "italy", "residency", "visa", "taxation", "partita iba", "regime forfettario"]
+tags: ["digital nomad", "remote work", "italy", "residency", "visa", "taxation", "partita iva", "regime forfettario"]
+seo_title: "Italy digital nomad visa and relocation help"
 ---
 
-Moving to Italy as a digital nomad or remote worker involves navigating unique legal, tax, and logistical challenges. Our team provides professional guidance to streamline this process, ensuring your transition is clear, compliant, and efficient.
+Planning to live in Italy while working remotely? Start by connecting your work arrangement, visa eligibility, housing, and tax position. A good relocation plan answers these questions together before you commit to a lease or departure date.
 
-We replace the fragmentation of separate advisors with a fully coordinated approach, managing your visa, tax setup, and housing through a single point of contact.
+Italian school of San Diego LLC coordinates administrative preparation and introductions to independent specialists. We also help you prepare for everyday life through Italian language instruction, in San Diego or online. Legal and tax assessments are handled directly by the relevant professionals.
 
-<a href="https://docs.google.com/forms/d/e/1FAIpQLSeFcvepRUx6equ80iNXxVZnKNVIMczvMtlBiwZaEqYxeiMQ1w/viewform" class="btn">Schedule a Consultation</a>
+## Find the right guide for your move {#relocation-guides}
 
-## Core Services for Nomads
+- [Italy digital nomad visa and residency](/digital-nomad-italy/visa-and-residency/): understand the freelancer and employee categories, document preparation, consular review, and the residence permit after arrival.
+- [Taxes and business setup](/digital-nomad-italy/taxes-and-business/): prepare questions about Italian tax residence, Partita IVA, the regime forfettario, and working for a U.S. employer from Italy.
+- [Housing and registered rental contracts](/digital-nomad-italy/housing-contracts/): check the paperwork behind a rental offer and plan accommodation around your application.
+- [Healthcare and arrival logistics](/digital-nomad-italy/healthcare-logistics/): organize insurance, local registrations, banking, and a reliable remote work setup.
+- [Scouting trips and settling in](/digital-nomad-italy/travel-settling-in/): compare places to live and build practical Italian before moving.
+- [Our coordination team](/digital-nomad-italy/team/): understand each specialist's role and how professional engagements fit together.
 
-We provide comprehensive support across five critical pillars of relocation:
+## A sensible order for planning {#planning-sequence}
 
-- **Visa & Residency:** Direct assistance with the Digital Nomad and Remote Worker Visa application, including eligibility screening, document review, and consular preparation.
-- **Tax Planning & Compliance:** Optimizing your U.S. and Italian tax structure, including setup of the **Regime Forfettario (5% flat tax)** for freelancers or compliance coordination for W-2 remote employees.
-- **Housing & Leases:** Finding and securing a long-term rental contract (*Contratto di Locazione*) and completing the mandatory registration with the *Agenzia delle Entrate*.
-- **Logistics & Setup:** Administrative support for obtaining your *Codice Fiscale*, applying for your *Permesso di Soggiorno* within 8 days, and setting up local bank accounts.
-- **Integration:** Structured scouting trips, language learning, and community settling support.
+1. **Describe your work.** Gather your employment or client agreements, evidence of experience, and an outline of the work you intend to do from Italy.
+2. **Review feasibility.** Ask immigration counsel to assess the route and a tax professional to review the implications for you and, where relevant, your employer.
+3. **Match housing and documents to the application.** Work from the checklist of the consulate responsible for your legal residence. Confirm what must be signed, registered, translated, or authenticated.
+4. **Plan the move and arrival paperwork.** Keep copies of your application and identify the local offices responsible for your Italian address.
 
-## Our Coordinated Team
+This sequence helps identify dependencies early. A promising apartment, an employer's informal permission, or a projected tax saving should each be checked before it becomes a commitment.
 
-Our approach integrates distinct fields of expertise into a unified relocation strategy:
+## Who this service is for {#who-we-help}
 
-- **Project Coordinator:** Your dedicated point of contact for timeline management, dashboard tracking, and document organization.
-- **Legal Counsel — Roberta Gentili-Purcell:** U.S./Italy dual-licensed attorney advising on visa compliance, biometrics, and immigration law.
-- **Tax Strategy — Luigi Parente, CPA:** Dual-qualified (U.S./Italy) tax professional specializing in Partita IVA registration and cross-border tax treaties.
-- **Real Estate Liaison — Claudia Cencelli:** Expert in securing consulate-compliant registered leases and property acquisition.
-- **Logistics & Travel — Manuela Broccolini:** Specialist in planning scouting trips and navigating local administrative registration.
+We welcome inquiries from freelancers, consultants, and employees exploring a move from the United States to Italy, including people in San Diego and Southern California. You can start while comparing destinations or while preparing an application. Tell us what is already arranged so we can focus on the gaps.
 
-## Detailed Information
+### Can every remote worker use this visa? {#remote-worker-eligibility}
 
-Explore our detailed guides for digital nomads:
+Remote work alone does not establish eligibility. The immigration assessment needs to consider the nature of your work, qualifications, and supporting evidence. See the [visa preparation guide](/digital-nomad-italy/visa-and-residency/) before choosing a route.
 
-- <a href="{{< relref "visa-and-residency.md" >}}" class="btn">Visa & Residency</a> Requirements and consular process.
-- <a href="{{< relref "taxes-and-business.md" >}}" class="btn">Taxes & Business</a> Partita IVA, Regime Forfettario, and W-2 payroll.
-- <a href="{{< relref "housing-contracts.md" >}}" class="btn">Housing & Contracts</a> Registered leases and avoiding common visa blockers.
-- <a href="{{< relref "healthcare-logistics.md" >}}" class="btn">Healthcare & Logistics</a> Essential services registration and health insurance.
-- <a href="{{< relref "travel-settling-in.md" >}}" class="btn">Travel & Scouting</a> Targeted trips and settling support.
-- <a href="{{< relref "team.md" >}}" class="btn">Team Credentials</a> Meet our cross-border specialists.
+### Does the visa include a special tax rate? {#visa-and-taxes}
+
+Immigration permission and tax treatment require separate reviews. Read our [tax planning guide](/digital-nomad-italy/taxes-and-business/) for the questions to bring to a professional before budgeting your move.
+
+### Can I prepare my Italian before leaving? {#learn-italian}
+
+Yes. Explore [adult Italian classes](/adults/) or [private Italian lessons](/italian-private-classes/) to practice the language you will use with landlords, shops, and local offices.
+
+## Tell us about your relocation plans {#get-started}
+
+Use the inquiry form to share your work arrangement, country of legal residence, intended destination, and approximate timeline. Please start with a brief outline rather than passport scans, tax returns, or other sensitive records. We can identify which specialist should review your questions and clarify the scope before professional work begins.
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSeFcvepRUx6equ80iNXxVZnKNVIMczvMtlBiwZaEqYxeiMQ1w/viewform" class="btn btn-cta">Request relocation information</a>
 
 ---
 
-**Legal Notice:** The Italian School of San Diego LLC acts solely as a coordinator to facilitate connections between clients and independent legal, financial, and real estate professionals. We are not a law firm, financial advisory firm, or real estate agency and do not provide legal, tax, or investment advice. All professional services are provided directly by the independent experts, who are solely responsible for their advice and procedures.
+**Service and legal disclosure:** Italian school of San Diego LLC coordinates introductions and administrative support. Independent professionals provide legal, tax, financial, and real estate advice under their own engagements. The school does not provide those regulated services. Visa decisions belong to the competent authorities.

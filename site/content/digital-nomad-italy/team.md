@@ -1,59 +1,57 @@
 ---
-title: "Nomad Coordination Team"
-subtitle: "Integrated expertise across immigration law, cross-border tax, housing, and relocation logistics"
+title: "Our Italy relocation coordination team"
+subtitle: "Practical preparation for remote workers and freelancers moving to Italy"
 image: /img/digital-nomad-italy/team-background.jpg
-description: "Biographies and credentials for the integrated team guiding your relocation to Italy: immigration law, dual-country taxation, registered lease strategy, and travel logistics."
+description: "Understand the roles of our Italy relocation coordinator and independent immigration, tax, housing, and travel professionals before starting your move."
 date: 2026-07-06
-lastmod: 2026-07-06
+lastmod: 2026-12-11
+seo_title: "Italy relocation team: visa, tax and housing coordination"
 ---
 
-Relocating to Italy as a remote worker requires a multi-disciplinary approach. Our team collaborates on a single timeline, ensuring your visa application, tax setup, registered lease, and travel planning are fully aligned.
+A relocation plan crosses several professional boundaries. Our coordinator organizes the questions and administrative dependencies; independent specialists assess the legal, tax, and property matters within their own scope.
 
-## **Coordinator** – Italian school of San Diego Staff
-**Project Management & Timeline Tracking**
+Use the [relocation inquiry form](https://docs.google.com/forms/d/e/1FAIpQLSeFcvepRUx6equ80iNXxVZnKNVIMczvMtlBiwZaEqYxeiMQ1w/viewform) to describe your situation and the decisions you need help with. We can identify which professional should review each question before you begin an engagement.
 
-A coordinator from the Italian School of San Diego serves as your primary contact. The coordinator:
-*   Aligns all specialists (legal, tax, housing, travel) so there are no scheduling or document conflicts.
-*   Maintains your master project checklist.
-*   Provides access to your private dashboard to track relocation milestones in real-time.
+## School coordination and language preparation {#coordinator}
 
-## **Immigration & Citizenship Law** – External Counsel
-**Visa Pre-screening, Consular Applications & Residency Compliance**
+Italian school of San Diego LLC is the administrative point of contact. Coordination can help you keep a working document list, identify dependencies between housing and the application, and organize questions for the relevant adviser.
 
-Our external legal counsel is an Italian-American attorney with law degrees from both the U.S. and Italy. She provides:
-*   Eligibility screening to verify "highly qualified" credentials.
-*   Assistance formatting employment contracts and drafting employer declarations.
-*   Guidance on Prenot@mi bookings and fingerprinting requirements.
-*   Coordination for the post-arrival *Permesso di Soggiorno*.
-*   *Booking link:* [Book a consultation here](https://calendly.com/r-gentilipurcell)
+The school also provides [Italian language instruction](/adults/) and [private lessons](/italian-private-classes/). Ask about a program that fits your level and the daily tasks you want to prepare for. Language instruction is separate from any professional legal or tax engagement.
 
-## **Luigi Parente, CPA (US & Italy)** – Cross‑Border Taxation
-**Partita IVA Setup, Regime Forfettario & Corporate Payroll Compliance**
+## Independent immigration counsel {#immigration-counsel}
 
-Luigi is a dual-qualified Certified Public Accountant in both the U.S. (New York) and Italy, with over a decade of cross-border tax experience. For remote professionals, Luigi handles:
-*   Evaluation of tax residency implications (the 183-day rule).
-*   Setup of *Partita IVA* under the 5% flat-tax *Regime Forfettario* for freelancers.
-*   Coordination of payroll compliance and Employer of Record (EOR) options for corporate employees.
-*   Treaty application (FEIE, FTC) to eliminate double taxation.
+External counsel reviews immigration eligibility and application questions. Bring your work arrangement, qualifications, residence jurisdiction, intended dates, and household plans. The [visa guide](/digital-nomad-italy/visa-and-residency/) helps organize those topics.
 
-## **Claudia Cencelli** – Real Estate Strategy
-**Consulate-Compliant Leases & Property Search**
+Before engaging counsel, confirm the lawyer's current admissions, jurisdiction of practice, scope, fees, and who will handle any Italy-specific matters. A degree and a professional license are different credentials. The school does not make legal determinations or guarantee approval.
 
-Claudia is a licensed Realtor specializing in assisting Americans relocating to Italy. Born in Rome and practicing real estate in Southern California for 20 years, Claudia bridges expectations:
-*   Finding landlords willing to sign 12-month residential contracts remotely.
-*   Ensuring the lease is officially registered with the *Agenzia delle Entrate*.
-*   Securing the mandatory registration receipt required for your visa interview.
+## Luigi Parente: cross-border tax questions {#tax-specialist}
 
-## **Manuela Broccolini** – Travel & Relocation Planning
-**Scouting Trips & Settlement Logistics**
+Luigi Parente is the tax contact identified for the relocation program. A tax review should connect your current U.S. position with the work and residence arrangement you are considering in Italy. Topics may include Partita IVA, business structure, payroll, social security, and reporting in both countries.
 
-With over 12 years of experience in high-end Italian travel planning, Manuela designs custom trips that allow you to "try on" your new life:
-*   Coordinating scouting trips to evaluate internet speeds and co-working spaces.
-*   Managing local logistics for utilities activation, SIM cards, and pet travel.
+Confirm the professional registrations, services, and filing responsibilities that apply to your engagement. Ask for a written scope and a projection based on your circumstances. The [tax planning guide](/digital-nomad-italy/taxes-and-business/) lists information to gather and explains why a reduced tax rate should not be assumed.
 
----
-<a href="{{< relref "_index.md" >}}" class="btn">Back to Digital Nomad Italy</a>
+## Claudia Cencelli: housing coordination {#housing-specialist}
+
+Claudia Cencelli is the housing contact for the relocation program. Her role connects property-search questions with the documents and timing needed for a move. Use the [rental contract guide](/digital-nomad-italy/housing-contracts/) to identify the paperwork to discuss.
+
+Confirm the geographic coverage, any local agent's role, and who will provide legal contract review. Clarify fees and responsibilities before asking anyone to represent you in a property transaction. School coordination does not replace an agent's or lawyer's professional duties.
+
+## Manuela Broccolini: travel planning {#travel-specialist}
+
+Manuela Broccolini is the travel and scouting contact. Prepare a shortlist of destinations, the decisions you want a visit to resolve, and any work or household constraints. See the [scouting trip guide](/digital-nomad-italy/travel-settling-in/) for a practical comparison checklist.
+
+Confirm itinerary support, booking responsibilities, and cancellation terms directly. Travel arrangements should follow the immigration plan and leave room for changes in document readiness.
+
+## Agree the scope before work begins {#professional-engagements}
+
+For each service, ask who provides it, what the deliverables are, what is excluded, how fees are handled, and what information needs to be shared. Independent professional services are arranged directly with those professionals under their own terms.
+
+Start with a brief written inquiry. Once the appropriate professional and secure sharing method are identified, provide only the records needed for that review.
+
+## Plan your next step {#next-step}
+
+[Return to the relocation guides](/digital-nomad-italy/) or [tell us about your move](https://docs.google.com/forms/d/e/1FAIpQLSeFcvepRUx6equ80iNXxVZnKNVIMczvMtlBiwZaEqYxeiMQ1w/viewform).
 
 ---
 
-**Legal Notice:** The Italian School of San Diego LLC acts solely as a coordinator to facilitate connections between clients and independent legal, financial, and real estate professionals. We are not a law firm, financial advisory firm, or real estate agency and do not provide legal, tax, or investment advice. All professional services are provided directly by the independent experts, who are solely responsible for their advice and procedures.
+**Service and legal disclosure:** Italian school of San Diego LLC coordinates introductions and administrative support. Independent professionals provide legal, tax, financial, and real estate advice under their own engagements. The school does not provide those regulated services. Visa decisions belong to the competent authorities.

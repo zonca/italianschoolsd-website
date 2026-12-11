@@ -36,6 +36,11 @@ products2:
       title: "World languages for adults"
       text: "In-person beginner German and Spanish classes for adults on Tuesday evenings in Kearny Mesa, starting January 19, 2027. Private lessons online or in person."
       link: /world-languages/
+relocation:
+    heading: "Planning to work remotely from Italy?"
+    text: "Explore our guides to the digital nomad visa, tax planning questions, registered housing, and everyday preparation for moving to Italy."
+    buttonText: "Explore the Italy relocation guides"
+    buttonLink: /digital-nomad-italy/
 values:
     heading: About
     text: Our instructors are native Italian speakers who bring experience, warmth, and high standards to every class. Led by Director and CEO Maura D'Andrea (founder, 2021), we focus on an authentic, engaging learning experience for kids, teens, and adults.
