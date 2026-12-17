@@ -6,47 +6,49 @@ image: /img/latin-roman-inscription.webp
 subtitle: "One-on-one lessons tailored to middle and high school students"
 ---
 
-The Italian school of San Diego offers private Latin lessons tailored to **middle and high school students** in San Diego and beyond. The program is currently entirely online, with one-on-one lessons at every level on **Zoom or Google Meet**.
+We offer private Latin lessons for **middle and high school students** in San Diego and beyond. All lessons are one-on-one and currently take place online via **Zoom or Google Meet**.
 
-Middle school students can start with the basics or get support for a Latin class they’re already taking. High school students can strengthen their grammar, work through Roman prose and poetry, or prepare for the exam with [online Advanced Placement (AP) Latin tutoring](/ap-latin-prep/).
+Start Latin from scratch, get help with a school class, or read Roman prose and poetry. We also offer [Advanced Placement (AP) Latin tutoring](/ap-latin-prep/) for high school students preparing for the exam.
 
 <div class="tc">
 <a href="/contact/#contact-form" class="btn btn-cta">Ask about private Latin lessons</a>
 </div>
 
+## How we teach grammar {#wheelocks-latin}
+
+We use *Wheelock’s Latin* to teach and review grammar. The book introduces topics in a clear order and pairs explanations with exercises and short readings. Students can learn a rule, try it in a sentence, and see how it helps them understand a passage.
+
+For example, a lesson might start with noun endings, then use a short reading to practice telling who is doing the action. Beginners can build on one topic at a time. Students already taking Latin can use the chapters that address the grammar they need for class.
+
 ## Latin at every level {#levels}
 
 ### Beginning Latin {#beginning-latin}
 
-If you’re new to Latin, you can start with short, readable sentences while learning how nouns change their endings and how verbs tell you who is acting and when. As your vocabulary grows, you’ll put those pieces together in connected readings. The aim is to give you a routine you can use whenever you meet a sentence you haven’t seen before.
-
-If you’ve studied Latin in the past, you can start with what you remember. A lesson can revisit forms you once knew and give you practice using them again in context.
+Start with short sentences and learn how to spot who is doing what. As your vocabulary grows, you’ll move on to longer passages. If you’ve studied Latin before, we can start with what you remember and review the parts you need.
 
 ### Support for a school course {#school-support}
 
-Middle and high school students can bring their own textbook, class readings, or assignments. If a passage is giving you trouble, you can work through it with your teacher, identify exactly where the meaning became unclear, and try a similar example on your own. Lessons can also help you review for a test, catch up on a topic that went by too quickly, or build a plan for keeping up with weekly reading.
+Bring your textbook, class readings, or assignments. Your teacher can walk you through a difficult passage and give you a similar example to try on your own. Lessons can also help you review for a test or catch up on a topic that went by too quickly.
 
 ### Advanced reading and translation {#advanced-latin}
 
-Students with a foundation in grammar can spend more time reading sustained passages. In prose, you might examine how a speech is built or how an author moves between ideas in a long sentence. In poetry, you might work on how rhythm, imagery, and word placement shape the meaning of a line. Over time, you can compare translations and explain what makes one reading more convincing than another.
+Once you know the basics, you can work through longer passages. In prose, you might look at how a speaker builds an argument. In poetry, you can explore what the rhythm and word order bring to a line. Comparing translations gives you practice explaining how you arrived at your own reading.
 
 ## Teaching experience {#teaching-expertise}
 
-The teaching background behind the program includes doctoral training in Classics and more than two decades of experience teaching Latin. That experience spans individual tutoring for middle and high school students and university-level teaching, from introductory Latin to courses devoted to reading Latin literature.
+The program draws on doctoral training in Classics and more than two decades of Latin teaching experience. That includes tutoring middle and high school students and teaching university courses in introductory Latin and Latin literature.
 
-University teaching has included Latin lyric poetry, Vergil’s epic poetry and its influence, and Roman prose studied through speeches by Cicero. It has also included courses in Roman history, ancient Greek, mythology, and the Greek and Latin roots of English. Experience designing a high school course in Latin and English grammar helps inform explanations for students encountering terms like *case* or *agreement* for the first time.
-
-That range matters when a student moves from a textbook exercise to an original text. The same lesson can make room for the grammar of a difficult sentence and the historical context that gives it meaning.
+University courses have covered Vergil’s epic poetry, Latin lyric poetry, and Cicero’s speeches, as well as Roman history, ancient Greek, mythology, and the Greek and Latin roots of English. The program also draws on experience designing a high school course in Latin and English grammar.
 
 ## How a private online lesson works {#how-lessons-work}
 
-Each lesson starts from your goals and your current reading level. You might share a passage on screen, walk through your translation, and then use the same approach on a fresh sentence. For students working alongside a school course, the lesson can follow the material assigned that week. For independent learners, the readings can develop around an interest such as Roman history, poetry, or the origins of English words.
+Your teacher plans each lesson around what you’re ready to read and what you want to work on. You might share a passage on screen, talk through your translation, and try the same approach on a new sentence. Lessons can follow your school assignments or explore an interest such as Roman history, poetry, or the origins of English words.
 
 If you’re exploring the subject for the first time, read [why study Latin](/why-study-latin/) for examples of what you’ll notice in the language.
 
 ## Get started {#get-started}
 
-Use the contact form to share the student’s grade level, Latin experience, goals, and general availability. If you’re taking a class, include your course level and the topics or readings you’re covering. If you’re preparing for an exam, include your target date.
+Tell us the student’s grade, Latin experience, and general availability. If you’d like help with a class or exam, include the course level or exam date and what you’d like to work on.
 
 <div class="tc">
 <a href="/contact/#contact-form" class="btn btn-cta">Contact us about Latin lessons</a>

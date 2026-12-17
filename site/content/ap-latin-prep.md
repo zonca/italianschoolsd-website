@@ -6,7 +6,7 @@ image: /img/latin-roman-inscription.webp
 subtitle: "Private exam preparation for high school students on Zoom or Google Meet"
 ---
 
-We offer one-on-one Advanced Placement (AP) Latin tutoring for high school students in San Diego and elsewhere. All sessions take place online via **Zoom or Google Meet**. A tutor can help you keep pace with the readings in your current AP Latin course, strengthen specific skills before the exam, or put together a review plan based on how you’re doing.
+We offer private, one-on-one Advanced Placement (AP) Latin tutoring for high school students in San Diego and beyond. Lessons take place online via **Zoom or Google Meet**. Get help with your assigned readings or focus on the skills you want to improve before the exam.
 
 <div class="tc">
 <a href="/contact/#contact-form" class="btn btn-cta">Ask about AP Latin tutoring</a>
@@ -16,25 +16,25 @@ We offer one-on-one Advanced Placement (AP) Latin tutoring for high school stude
 
 ### Translate accurately from Latin into English {#translation}
 
-Bring a passage you’ve translated and look at the choices you made. Your tutor can help you find where a tense, clause, or word ending changed the meaning. You can then try the same construction in another sentence and explain how you reached your translation. This helps you identify recurring difficulties and gives you something specific to practice between lessons.
+Bring a passage you’ve translated. Your tutor can show you where a verb tense or word ending changes the meaning and give you another sentence to try. When you need a grammar refresher, we use selected exercises from [*Wheelock’s Latin*](/latin/#wheelocks-latin) before returning to the passage.
 
 ### Read unfamiliar prose and poetry {#sight-reading}
 
-The exam includes passages students haven’t previously studied. In a tutoring session, you can practice identifying the main action, finding what connects the clauses, and using context when a word is unfamiliar. With poetry, you can work on noticing which words belong together across a line before deciding how to interpret the whole passage.
+The exam includes passages you haven’t seen before. Practice finding the main verb, seeing how the parts of a sentence fit together, and using context to work out an unfamiliar word. In poetry, you’ll also practice spotting words that belong together even when they’re far apart.
 
 ### Write about the text with evidence {#literary-analysis}
 
-A strong interpretation starts with an observation you can support in the Latin. You might explain how an author contrasts two characters or how a repeated word changes the effect of a passage. A tutor can help you move from marking the relevant lines to writing a focused response that explains why those details matter.
+Learn to make a point about a passage and back it up with evidence from the Latin. You might explain how an author contrasts two characters or uses repetition, then practice turning that observation into a short written response.
 
 ### Practice under time limits {#timed-practice}
 
-You can work through representative multiple-choice or written questions, then review how you used your time and where your reasoning went off track. A timed exercise can show whether you need more practice recognizing a grammatical pattern, reading a passage at sight, or writing an answer that addresses every part of the question.
+Try timed multiple-choice or written questions and review them with your tutor. Then decide what to work on next, from recognizing a grammar pattern to answering every part of a question.
 
 See [College Board’s AP Latin exam guide](https://apstudents.collegeboard.org/courses/ap-latin/assessment) for the current exam format and question types.
 
 ## Fit tutoring around your course {#course-support}
 
-If you’re already in AP Latin, share the readings you’re covering and a recent translation or practice response. Your tutor can work with the material you have now and help you turn feedback from class into concrete practice. For a longer review period, you can alternate between assigned readings and unfamiliar passages, then use timed work to see which skills still need attention.
+If you’re already taking AP Latin, you can bring assigned readings, a recent translation, or feedback from your teacher. Use them to choose a focus for your next lesson. As the exam approaches, you can add unfamiliar passages and timed practice.
 
 If you’re working toward AP Latin from an earlier course, our [private Latin lessons](/latin/) can help you develop the grammar and reading skills you’ll need to take on longer texts.
 
