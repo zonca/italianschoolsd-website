@@ -14,6 +14,10 @@ The webhook creates one draft invoice for full payment, or five for installments
 
 Invoices begin with automatic advancement disabled until the amount has been verified. Customer invoice metadata plus Stripe idempotency keys let webhook retries resume partially completed scheduling without adding another tuition invoice or line. A void, uncollectible, duplicate, or amount-mismatched invoice requires review rather than another charge. Webhook errors use the existing school error alerts and Stripe retry delivery.
 
+The return page checks Stripe and confirms the enrollment once the invoices are scheduled. If the card was saved and scheduling is still in progress, the page gives the student a status link.
+
+For saved-card checkout, each class and checkout email can have one billable enrollment. A Netlify Blobs reservation uses an atomic write so two completed checkouts cannot create separate payment schedules for that enrollment. The app checks existing Stripe invoices when there is no reservation, including enrollments from before this guard was added. Students who need to change an enrollment or add another student under the same email can contact the school. A repeated checkout leaves the existing payment schedule in place.
+
 ## On or after the cutoff
 
 Tuition-only selections use the existing immediate-payment and five-payment subscription flows. Full tuition or the first installment is charged in Checkout; subsequent subscription payments follow the enrollment date. Legacy class checkout behavior is preserved.

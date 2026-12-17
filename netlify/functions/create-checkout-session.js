@@ -3,8 +3,9 @@ const { BOOKS, CLASSES } = require('../lib/checkout/catalog');
 const { sendErrorAlert } = require('../lib/checkout/alerts');
 const { chargeStart, quoteAmount } = require('../lib/checkout/deferred-billing');
 const { quoteBook } = require('../lib/checkout/book-tax');
+const { CONFIRMATION_PATH } = require('../lib/checkout/deferred-enrollment');
+const { stripeRequest } = require('../lib/checkout/stripe-request');
 
-const STRIPE_API_VERSION = '2026-02-25.clover';
 const CLASS_TAX_CODE = 'txcd_00000000';
 const BOOK_TAX_CODE = 'txcd_99999999';
 
@@ -92,23 +93,6 @@ function appendInlineLineItem(params, index, item) {
   }
 }
 
-async function stripeRequest(path, params) {
-  const response = await fetch(`https://api.stripe.com/v1${path}`, {
-    method: 'POST',
-    headers: {
-      Authorization: `Bearer ${process.env.STRIPE_SECRET_KEY}`,
-      'Stripe-Version': STRIPE_API_VERSION,
-      'Content-Type': 'application/x-www-form-urlencoded',
-    },
-    body: params,
-  });
-  const data = await response.json();
-  if (!response.ok) {
-    throw new Error(`Stripe ${path} failed: ${data.error?.message || JSON.stringify(data)}`);
-  }
-  return data;
-}
-
 function buildCheckoutParams({
   selectedClass,
   paymentType,
@@ -167,6 +151,7 @@ function buildCheckoutParams({
     }
     const count = paymentType === 'monthly' ? monthlyInstallments : 1;
     params.set('mode', 'setup');
+    params.set('success_url', `${origin}${CONFIRMATION_PATH}?session_id={CHECKOUT_SESSION_ID}`);
     params.set('currency', 'usd');
     params.set('customer_creation', 'always');
     params.set('payment_method_types[0]', 'card');

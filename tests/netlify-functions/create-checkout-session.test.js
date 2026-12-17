@@ -176,6 +176,7 @@ test('Winter 2027 Spanish Beginner has a valid checkout catalog entry', () => {
     paymentType: 'full',
     familyMemberCount: 1,
     origin: ORIGIN,
+    now: Date.parse('2027-01-02T00:00:00-08:00') / 1000,
   });
 
   assert.equal(

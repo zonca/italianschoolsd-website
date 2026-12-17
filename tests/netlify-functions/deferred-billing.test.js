@@ -2,7 +2,9 @@ const assert = require('node:assert/strict');
 const test = require('node:test');
 const { CLASSES } = require('../../netlify/lib/checkout/catalog');
 const { _test } = require('../../netlify/functions/create-checkout-session');
-const { schedulePayments, chargeStart } = require('../../netlify/lib/checkout/deferred-billing');
+const { schedulePayments: schedule, chargeStart } = require('../../netlify/lib/checkout/deferred-billing');
+
+const schedulePayments = (session, request, now) => schedule(session, request, now, async () => true);
 
 const start = Date.parse('2027-01-02T00:00:00-08:00') / 1000;
 const section = CLASSES['spring-2027-mon-adv'];
@@ -60,6 +62,7 @@ function fakeStripe() {
 test('early full/family enrollment saves a card and quotes one discounted full payment without charging', () => {
   const p = checkout('full', start - 1, 2);
   assert.equal(p.get('mode'), 'setup');
+  assert.equal(p.get('success_url'), 'https://www.italianschoolsd.com/.netlify/functions/enrollment-confirmation?session_id={CHECKOUT_SESSION_ID}');
   assert.equal(p.get('customer_creation'), 'always');
   assert.equal(p.has('setup_intent_data[usage]'), false);
   assert.equal(p.get('metadata[installments_total]'), '1');
@@ -163,7 +166,7 @@ test('the Checkout webhook schedules saved-card tuition through the Stripe HTTP 
     const enrollment = session();
     // Keep this transport test in the future after the real term has ended.
     enrollment.metadata.charge_not_before = String(Math.floor(Date.now() / 1000) + 86400);
-    await webhook.handleEvent({ type: 'checkout.session.completed', data: { object: enrollment } });
+    await webhook.handleEvent({ type: 'checkout.session.completed', data: { object: enrollment } }, async () => true);
     assert.equal(fake.invoices.length, 5);
     assert.equal(fake.calls.filter((c) => c.params?.has('automatically_finalizes_at')).length, 5);
   } finally {

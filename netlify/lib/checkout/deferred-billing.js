@@ -1,5 +1,6 @@
 const { BOOKS, CLASSES } = require('./catalog');
 const { addMonths } = require('./billing-dates');
+const { claimEnrollment, listEnrollmentInvoices } = require('./deferred-enrollment');
 
 function chargeStart(selectedClass) {
   return selectedClass.chargeNotBefore
@@ -13,7 +14,7 @@ function quoteAmount(selectedClass, paymentType, familyMemberCount = 1) {
 
 // The signed Checkout webhook is the only caller. Stripe owns the future
 // invoice finalization/payment attempts; no local timer or cron is required.
-async function schedulePayments(session, request, now = Math.floor(Date.now() / 1000)) {
+async function schedulePayments(session, request, now = Math.floor(Date.now() / 1000), claim = claimEnrollment) {
   const meta = session.metadata || {};
   if (session.mode !== 'setup' || meta.deferred_billing !== 'true') return;
   if (!session.customer || !session.setup_intent) throw new Error('Deferred enrollment is missing customer or SetupIntent');
@@ -44,27 +45,17 @@ async function schedulePayments(session, request, now = Math.floor(Date.now() / 
     throw new Error('Deferred payment method is not successfully saved for this customer');
   }
 
-  // Recover existing invoices even when Stripe retries a webhook after its
-  // 24-hour idempotency-key retention window. Each Setup Checkout creates its
-  // own customer, so invoices are never shared with another enrollment.
-  const existing = [];
-  let after;
-  do {
-    const query = new URLSearchParams({ customer: session.customer, limit: '100' });
-    if (after) query.set('starting_after', after);
-    const page = await request(`/invoices?${query}`, null, { method: 'GET' });
-    existing.push(...page.data);
-    after = page.has_more ? page.data.at(-1)?.id : null;
-    if (page.has_more && !after) throw new Error('Cannot paginate deferred invoices');
-  } while (after);
+  if (!await claim(session, request)) return;
+
+  // Recover existing invoices even after Stripe's idempotency keys expire.
+  const existing = await listEnrollmentInvoices(session, request);
 
   for (let installment = 1; installment <= count; installment += 1) {
     const includesBook = installment === 1 && bookQuantity > 0;
     const authorizedAmount = amount + (includesBook ? bookTotal : 0);
     const key = `enrollment-${session.id}-${installment}`;
     const due = addMonths(start, installment - 1);
-    const matches = existing.filter((invoice) => invoice.metadata?.checkout_session_id === session.id
-      && invoice.metadata?.installment_number === String(installment));
+    const matches = existing.filter((invoice) => invoice.metadata?.installment_number === String(installment));
     if (matches.length > 1) throw new Error(`Duplicate deferred invoices for ${key}`);
     let invoice = matches[0];
     if (!invoice) {
