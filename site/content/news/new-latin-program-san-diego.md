@@ -4,7 +4,7 @@ date: 2026-12-17
 weight: 1
 url: "/news/2026/12/new-latin-program-san-diego/"
 description: "A new private online Latin program for middle and high school students in San Diego and beyond, with school tutoring and AP Latin exam preparation."
-image: /img/colosseum.jpg
+image: /img/latin-roman-inscription.webp
 ---
 
 The Italian school of San Diego is launching a Latin program tailored to **middle and high school students**, with private, one-on-one lessons at every level. All lessons currently take place online via **Zoom or Google Meet**, so students in San Diego and elsewhere can work with a teacher from home.

@@ -2,7 +2,7 @@
 title: "Online AP Latin tutoring for San Diego students"
 seo_title: "Online AP Latin tutoring in San Diego"
 description: "Private online AP Latin tutoring for high school students in San Diego and beyond. Practice translation, reading, and written analysis for the exam."
-image: /img/colosseum.jpg
+image: /img/latin-roman-inscription.webp
 subtitle: "Private exam preparation for high school students on Zoom or Google Meet"
 ---
 

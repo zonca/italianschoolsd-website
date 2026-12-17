@@ -2,7 +2,7 @@
 title: "Online Latin lessons for San Diego students"
 seo_title: "Online Latin lessons in San Diego"
 description: "Private online Latin lessons tailored to middle and high school students in San Diego and beyond. Get help with school Latin or prepare for the AP exam."
-image: /img/colosseum.jpg
+image: /img/latin-roman-inscription.webp
 subtitle: "One-on-one lessons tailored to middle and high school students"
 ---
 

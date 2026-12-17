@@ -1,7 +1,7 @@
 ---
 title: "Why study Latin?"
 description: "See what learning Latin reveals about Roman literature, how sentences work, and the connections between English and the Romance languages."
-image: /img/colosseum.jpg
+image: /img/latin-roman-inscription.webp
 subtitle: "Language, literature, and the ancient world"
 ---
 
