@@ -34,7 +34,7 @@ products2:
       link: /italian-classes-encinitas/
     - image: /img/illustrations-tutorials.svg
       title: "World languages"
-      text: "In-person beginner German and Spanish classes for adults on Tuesday evenings in Kearny Mesa, starting January 19, 2027. Private German and Spanish lessons online or in person, plus private online Latin at every level."
+      text: "In-person beginner German and Spanish classes for adults on Tuesday evenings in Kearny Mesa, starting January 19, 2027. Private German and Spanish lessons online or in person, plus private online Latin for middle and high school students."
       link: /world-languages/
 relocation:
     heading: "Planning to work remotely from Italy?"

@@ -1,12 +1,12 @@
 ---
 title: "Online AP Latin tutoring for San Diego students"
 seo_title: "Online AP Latin tutoring in San Diego"
-description: "Prepare for the AP Latin exam with private online tutoring for San Diego students and learners anywhere. Practice translation, reading, and written analysis."
+description: "Private online AP Latin tutoring for high school students in San Diego and beyond. Practice translation, reading, and written analysis for the exam."
 image: /img/colosseum.jpg
-subtitle: "Private exam preparation on Zoom or Google Meet"
+subtitle: "Private exam preparation for high school students on Zoom or Google Meet"
 ---
 
-We offer one-on-one Advanced Placement (AP) Latin tutoring for students in San Diego and elsewhere. All sessions take place online via **Zoom or Google Meet**. A tutor can help you keep pace with the readings in your current AP Latin course, strengthen specific skills before the exam, or put together a review plan based on how you’re doing.
+We offer one-on-one Advanced Placement (AP) Latin tutoring for high school students in San Diego and elsewhere. All sessions take place online via **Zoom or Google Meet**. A tutor can help you keep pace with the readings in your current AP Latin course, strengthen specific skills before the exam, or put together a review plan based on how you’re doing.
 
 <div class="tc">
 <a href="/contact/#contact-form" class="btn btn-cta">Ask about AP Latin tutoring</a>

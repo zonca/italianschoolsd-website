@@ -3,11 +3,11 @@ title: "Introducing our Latin program for San Diego students"
 date: 2026-12-17
 weight: 1
 url: "/news/2026/12/new-latin-program-san-diego/"
-description: "The Italian school of San Diego is launching private online Latin lessons for every level, with school tutoring and AP Latin exam preparation."
+description: "A new private online Latin program for middle and high school students in San Diego and beyond, with school tutoring and AP Latin exam preparation."
 image: /img/colosseum.jpg
 ---
 
-The Italian school of San Diego is launching a Latin program with **private, one-on-one lessons at every level**. All lessons currently take place online via **Zoom or Google Meet**, so students in San Diego and elsewhere can work with a teacher from home.
+The Italian school of San Diego is launching a Latin program tailored to **middle and high school students**, with private, one-on-one lessons at every level. All lessons currently take place online via **Zoom or Google Meet**, so students in San Diego and elsewhere can work with a teacher from home.
 
 ## What you can study {#what-you-can-study}
 
@@ -15,7 +15,7 @@ If you’re new to Latin, you can learn how sentence endings work and begin read
 
 The teaching background behind the program includes doctoral training in Classics and more than two decades of experience teaching Latin, from tutoring middle and high school students to teaching university courses in Latin language and literature.
 
-Students preparing for the Advanced Placement exam can use [private AP Latin tutoring](/ap-latin-prep/) to practice translating, reading unfamiliar passages, and writing about a text with supporting evidence.
+High school students preparing for the Advanced Placement exam can use [private AP Latin tutoring](/ap-latin-prep/) to practice translating, reading unfamiliar passages, and writing about a text with supporting evidence.
 
 ## Explore the program {#explore-the-program}
 

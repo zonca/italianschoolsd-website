@@ -1,14 +1,14 @@
 ---
 title: "Online Latin lessons for San Diego students"
 seo_title: "Online Latin lessons in San Diego"
-description: "Private online Latin lessons for San Diego students and learners anywhere. Start Latin, get school tutoring, or study advanced texts on Zoom or Google Meet."
+description: "Private online Latin lessons tailored to middle and high school students in San Diego and beyond. Get help with school Latin or prepare for the AP exam."
 image: /img/colosseum.jpg
-subtitle: "Latin from the first sentence to advanced reading"
+subtitle: "One-on-one lessons tailored to middle and high school students"
 ---
 
-The Italian school of San Diego offers private online Latin lessons for students in San Diego and beyond. Our program is currently entirely online, with one-on-one lessons at every level on **Zoom or Google Meet**.
+The Italian school of San Diego offers private Latin lessons tailored to **middle and high school students** in San Diego and beyond. The program is currently entirely online, with one-on-one lessons at every level on **Zoom or Google Meet**.
 
-Start with the basics, get help with a Latin class you’re already taking, or work through Roman prose and poetry with a teacher. We also offer [online Advanced Placement (AP) Latin tutoring and exam preparation](/ap-latin-prep/).
+Middle school students can start with the basics or get support for a Latin class they’re already taking. High school students can strengthen their grammar, work through Roman prose and poetry, or prepare for the exam with [online Advanced Placement (AP) Latin tutoring](/ap-latin-prep/).
 
 <div class="tc">
 <a href="/contact/#contact-form" class="btn btn-cta">Ask about private Latin lessons</a>
@@ -24,7 +24,7 @@ If you’ve studied Latin in the past, you can start with what you remember. A l
 
 ### Support for a school course {#school-support}
 
-Students in middle school, high school, or college can bring their own textbook, class readings, or assignments. If a passage is giving you trouble, you can work through it with your teacher, identify exactly where the meaning became unclear, and try a similar example on your own. Lessons can also help you review for a test, catch up on a topic that went by too quickly, or build a plan for keeping up with weekly reading.
+Middle and high school students can bring their own textbook, class readings, or assignments. If a passage is giving you trouble, you can work through it with your teacher, identify exactly where the meaning became unclear, and try a similar example on your own. Lessons can also help you review for a test, catch up on a topic that went by too quickly, or build a plan for keeping up with weekly reading.
 
 ### Advanced reading and translation {#advanced-latin}
 
@@ -46,7 +46,7 @@ If you’re exploring the subject for the first time, read [why study Latin](/wh
 
 ## Get started {#get-started}
 
-Use the contact form to tell us about your Latin experience, what you’d like to work on, and your general availability. If you’re taking a class, include your course level and the topics or readings you’re covering. If you’re preparing for an exam, include your target date.
+Use the contact form to share the student’s grade level, Latin experience, goals, and general availability. If you’re taking a class, include your course level and the topics or readings you’re covering. If you’re preparing for an exam, include your target date.
 
 <div class="tc">
 <a href="/contact/#contact-form" class="btn btn-cta">Contact us about Latin lessons</a>

@@ -33,7 +33,7 @@ These questions give students several ways into Latin. Some are drawn first to t
 
 ## Start at your level {#start-at-your-level}
 
-Our [private Latin lessons](/latin/) are entirely online via Zoom or Google Meet. Tell us whether you’re starting from the beginning, studying Latin at school, or looking for support with a particular text or exam.
+Our [private Latin lessons](/latin/) are designed for middle and high school students and take place entirely online via Zoom or Google Meet. Tell us whether you’re starting from the beginning, studying Latin at school, or looking for support with a particular text or exam.
 
 <div class="tc">
 <a href="/contact/#contact-form" class="btn btn-cta">Ask about studying Latin</a>

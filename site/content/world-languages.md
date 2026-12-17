@@ -38,7 +38,7 @@ Un curso de inglés para adultos hispanohablantes principiantes, junto con otros
 
 ## Online Latin lessons {#latin}
 
-We offer [private online Latin lessons for San Diego students](/latin/) and learners elsewhere, from beginner Latin to advanced reading. Students preparing for the exam can get [one-on-one Advanced Placement (AP) Latin tutoring](/ap-latin-prep/).
+Our [private online Latin lessons](/latin/) are tailored to middle and high school students in San Diego and beyond. We support every level, from beginning Latin through advanced reading and [Advanced Placement (AP) Latin tutoring](/ap-latin-prep/).
 
 ## Private lessons in German, Spanish, and English {#private-classes}
 
