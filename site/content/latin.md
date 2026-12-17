@@ -11,7 +11,7 @@ The Italian school of San Diego offers private online Latin lessons for students
 Start with the basics, get help with a Latin class you’re already taking, or work through Roman prose and poetry with a teacher. We also offer [online Advanced Placement (AP) Latin tutoring and exam preparation](/ap-latin-prep/).
 
 <div class="tc">
-<a href="/contact/" class="btn btn-cta">Ask about private Latin lessons</a>
+<a href="/contact/#contact-form" class="btn btn-cta">Ask about private Latin lessons</a>
 </div>
 
 ## Latin at every level {#levels}
@@ -49,5 +49,5 @@ If you’re exploring the subject for the first time, read [why study Latin](/wh
 Use the contact form to tell us about your Latin experience, what you’d like to work on, and your general availability. If you’re taking a class, include your course level and the topics or readings you’re covering. If you’re preparing for an exam, include your target date.
 
 <div class="tc">
-<a href="/contact/" class="btn btn-cta">Contact us about Latin lessons</a>
+<a href="/contact/#contact-form" class="btn btn-cta">Contact us about Latin lessons</a>
 </div>

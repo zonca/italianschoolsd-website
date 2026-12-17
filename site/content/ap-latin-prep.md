@@ -9,7 +9,7 @@ subtitle: "Private exam preparation on Zoom or Google Meet"
 We offer one-on-one Advanced Placement (AP) Latin tutoring for students in San Diego and elsewhere. All sessions take place online via **Zoom or Google Meet**. A tutor can help you keep pace with the readings in your current AP Latin course, strengthen specific skills before the exam, or put together a review plan based on how you’re doing.
 
 <div class="tc">
-<a href="/contact/" class="btn btn-cta">Ask about AP Latin tutoring</a>
+<a href="/contact/#contact-form" class="btn btn-cta">Ask about AP Latin tutoring</a>
 </div>
 
 ## What you can work on {#what-to-practice}
@@ -43,5 +43,5 @@ If you’re working toward AP Latin from an earlier course, our [private Latin l
 Tell us what Latin courses you’ve taken, what you’re reading now, when you plan to take the exam, and what you’d like to work on first.
 
 <div class="tc">
-<a href="/contact/" class="btn btn-cta">Contact us about AP Latin</a>
+<a href="/contact/#contact-form" class="btn btn-cta">Contact us about AP Latin</a>
 </div>
