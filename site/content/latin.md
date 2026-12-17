@@ -1,13 +1,14 @@
 ---
-title: "Private online Latin lessons"
-description: "One-on-one Latin lessons on Zoom or Google Meet for students in San Diego and elsewhere. Study at any level, get support for a school course, or prepare for the AP Latin exam."
+title: "Online Latin lessons for San Diego students"
+seo_title: "Online Latin lessons in San Diego"
+description: "Private online Latin lessons for San Diego students and learners anywhere. Start Latin, get school tutoring, or study advanced texts on Zoom or Google Meet."
 image: /img/colosseum.jpg
 subtitle: "Latin from the first sentence to advanced reading"
 ---
 
-The Italian school of San Diego offers private Latin lessons for students at every level. The program is currently entirely online. All lessons are one-on-one and take place on **Zoom or Google Meet**, whether you live in San Diego or study with us from elsewhere.
+The Italian school of San Diego offers private online Latin lessons for students in San Diego and beyond. Our program is currently entirely online, with one-on-one lessons at every level on **Zoom or Google Meet**.
 
-Start with the basics, get help with a Latin class you’re already taking, or work through Roman prose and poetry with a teacher. We also offer [Advanced Placement (AP) Latin exam preparation](/ap-latin-prep/).
+Start with the basics, get help with a Latin class you’re already taking, or work through Roman prose and poetry with a teacher. We also offer [online Advanced Placement (AP) Latin tutoring and exam preparation](/ap-latin-prep/).
 
 <div class="tc">
 <a href="/contact/" class="btn btn-cta">Ask about private Latin lessons</a>
