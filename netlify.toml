@@ -55,3 +55,11 @@
   to = "/world-languages/"
   status = 301
   force = true
+
+[functions."stripe-webhook"]
+  node_bundler = "esbuild"
+  external_node_modules = ["@netlify/blobs"]
+
+[functions."enrollment-confirmation"]
+  node_bundler = "esbuild"
+  external_node_modules = ["@netlify/blobs"]

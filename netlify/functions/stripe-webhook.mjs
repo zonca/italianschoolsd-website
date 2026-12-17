@@ -1,4 +1,6 @@
+import { getStore } from '@netlify/blobs';
 import { sendErrorAlert } from '../lib/checkout/alerts.js';
+import { claimEnrollment, enrollmentStore } from '../lib/checkout/deferred-enrollment.js';
 import { handleEvent, verifyStripeSignature } from '../lib/checkout/stripe-webhook.js';
 
 export default async function stripeWebhook(request) {
@@ -10,7 +12,7 @@ export default async function stripeWebhook(request) {
 
     const payload = await request.text();
     verifyStripeSignature(payload, request.headers.get('stripe-signature'), process.env.STRIPE_WEBHOOK_SECRET);
-    await handleEvent(JSON.parse(payload));
+    await handleEvent(JSON.parse(payload), (session, stripe) => claimEnrollment(session, stripe, enrollmentStore(getStore)));
     return Response.json({ received: true });
   } catch (error) {
     console.error(error);

@@ -1,11 +1,10 @@
 const { createHash } = require('node:crypto');
-const { getStore } = require('@netlify/blobs');
 
 const CONFIRMATION_PATH = '/.netlify/functions/enrollment-confirmation';
 // Include the first production sessions created during the November 2026 rollout.
 const DEFERRED_BILLING_LAUNCH = Date.parse('2026-11-22T00:00:00Z') / 1000;
 
-function enrollmentStore() {
+function enrollmentStore(getStore) {
   return getStore({ name: 'deferred-class-enrollments', consistency: 'strong' });
 }
 
@@ -54,7 +53,7 @@ async function findExistingEnrollment(session, request) {
   return null;
 }
 
-async function claimEnrollment(session, request, store = enrollmentStore()) {
+async function claimEnrollment(session, request, store) {
   const key = enrollmentKey(session);
   let owner = await store.get(key);
   if (!owner) {

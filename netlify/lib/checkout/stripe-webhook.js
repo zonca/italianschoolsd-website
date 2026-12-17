@@ -1,7 +1,6 @@
 const crypto = require('crypto');
 const { schedulePayments } = require('./deferred-billing');
 const { addMonths } = require('./billing-dates');
-const { claimEnrollment } = require('./deferred-enrollment');
 const { stripeRequest } = require('./stripe-request');
 
 const TOLERANCE_SECONDS = 300;
@@ -43,7 +42,7 @@ function verifyStripeSignature(payload, signatureHeader, secret) {
   }
 }
 
-async function handleEvent(event, claim = claimEnrollment) {
+async function handleEvent(event, claim) {
   if (event.type === 'checkout.session.completed') {
     const session = event.data.object;
     await schedulePayments(session, stripeRequest, undefined, claim);

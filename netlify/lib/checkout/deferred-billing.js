@@ -1,6 +1,6 @@
 const { BOOKS, CLASSES } = require('./catalog');
 const { addMonths } = require('./billing-dates');
-const { claimEnrollment, listEnrollmentInvoices } = require('./deferred-enrollment');
+const { listEnrollmentInvoices } = require('./deferred-enrollment');
 
 function chargeStart(selectedClass) {
   return selectedClass.chargeNotBefore
@@ -14,7 +14,7 @@ function quoteAmount(selectedClass, paymentType, familyMemberCount = 1) {
 
 // The signed Checkout webhook is the only caller. Stripe owns the future
 // invoice finalization/payment attempts; no local timer or cron is required.
-async function schedulePayments(session, request, now = Math.floor(Date.now() / 1000), claim = claimEnrollment) {
+async function schedulePayments(session, request, now = Math.floor(Date.now() / 1000), claim) {
   const meta = session.metadata || {};
   if (session.mode !== 'setup' || meta.deferred_billing !== 'true') return;
   if (!session.customer || !session.setup_intent) throw new Error('Deferred enrollment is missing customer or SetupIntent');

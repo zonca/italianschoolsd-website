@@ -1,6 +1,6 @@
 const { CLASSES } = require('./catalog');
 const { addMonths } = require('./billing-dates');
-const { CONFIRMATION_PATH, enrollmentKey, enrollmentStore, listEnrollmentInvoices } = require('./deferred-enrollment');
+const { CONFIRMATION_PATH, enrollmentKey, listEnrollmentInvoices } = require('./deferred-enrollment');
 
 const date = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', dateStyle: 'long' });
 const dollars = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
@@ -33,7 +33,7 @@ a { color: #285840; }
   };
 }
 
-async function confirmation(sessionId, checked, request, getStore = enrollmentStore) {
+async function confirmation(sessionId, checked, request, getStore) {
   if (!/^cs_(live|test)_[A-Za-z0-9]{1,120}$/.test(sessionId)) {
     return page(400, 'Checkout link required', '<p>Open this page from your completed Stripe checkout.</p>');
   }
