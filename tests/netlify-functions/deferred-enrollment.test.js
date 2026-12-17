@@ -2,7 +2,7 @@ const assert = require('node:assert/strict');
 const test = require('node:test');
 const { claimEnrollment } = require('../../netlify/lib/checkout/deferred-enrollment');
 const { schedulePayments } = require('../../netlify/lib/checkout/deferred-billing');
-const { _test: { confirmation } } = require('../../netlify/functions/enrollment-confirmation');
+const { confirmation } = require('../../netlify/lib/checkout/enrollment-confirmation');
 
 const starts = Date.parse('2027-01-02T00:00:00-08:00') / 1000;
 

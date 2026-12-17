@@ -1,22 +1,14 @@
 const crypto = require('crypto');
-const { sendErrorAlert } = require('../lib/checkout/alerts');
-const { schedulePayments } = require('../lib/checkout/deferred-billing');
-const { addMonths } = require('../lib/checkout/billing-dates');
-const { connectLambda } = require('@netlify/blobs');
-const { claimEnrollment } = require('../lib/checkout/deferred-enrollment');
-const { stripeRequest } = require('../lib/checkout/stripe-request');
+const { schedulePayments } = require('./deferred-billing');
+const { addMonths } = require('./billing-dates');
+const { claimEnrollment } = require('./deferred-enrollment');
+const { stripeRequest } = require('./stripe-request');
 
 const TOLERANCE_SECONDS = 300;
 
 function installmentCount(value) {
   const count = Number.parseInt(value || '5', 10);
   return Number.isInteger(count) && count > 0 && count <= 24 ? count : 5;
-}
-
-function rawBody(event) {
-  return event.isBase64Encoded
-    ? Buffer.from(event.body || '', 'base64').toString('utf8')
-    : (event.body || '');
 }
 
 function verifyStripeSignature(payload, signatureHeader, secret) {
@@ -70,38 +62,4 @@ async function handleEvent(event, claim = claimEnrollment) {
   }
 }
 
-exports.handler = async function handler(event) {
-  try {
-    if (event.httpMethod !== 'POST') {
-      return { statusCode: 405, body: 'Method not allowed' };
-    }
-    if (!process.env.STRIPE_WEBHOOK_SECRET) {
-      throw new Error('STRIPE_WEBHOOK_SECRET is not configured');
-    }
-    if (!process.env.STRIPE_SECRET_KEY) {
-      throw new Error('STRIPE_SECRET_KEY is not configured');
-    }
-
-    const payload = rawBody(event);
-    verifyStripeSignature(payload, event.headers['stripe-signature'], process.env.STRIPE_WEBHOOK_SECRET);
-    if (event.blobs) connectLambda(event);
-    await handleEvent(JSON.parse(payload));
-
-    return { statusCode: 200, body: JSON.stringify({ received: true }) };
-  } catch (error) {
-    console.error(error);
-    await sendErrorAlert('Italian School Stripe webhook error', {
-      message: error.message,
-      stack: error.stack,
-      requestId: event.headers['x-nf-request-id'],
-    });
-    return { statusCode: 400, body: 'Webhook error' };
-  }
-};
-
-exports._test = {
-  addMonths,
-  handleEvent,
-  installmentCount,
-  verifyStripeSignature,
-};
+module.exports = { addMonths, handleEvent, installmentCount, verifyStripeSignature };

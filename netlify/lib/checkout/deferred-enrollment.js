@@ -59,8 +59,8 @@ async function claimEnrollment(session, request, store = enrollmentStore()) {
   let owner = await store.get(key);
   if (!owner) {
     const candidate = await findExistingEnrollment(session, request) || session.id;
-    const result = await store.set(key, candidate, { onlyIfNew: true });
-    owner = result.modified ? candidate : await store.get(key);
+    await store.set(key, candidate, { onlyIfNew: true });
+    owner = await store.get(key);
     if (!owner) throw new Error('Could not read the deferred enrollment reservation');
   }
   return owner === session.id;

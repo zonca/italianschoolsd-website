@@ -1,8 +1,6 @@
-const { connectLambda } = require('@netlify/blobs');
-const { CLASSES } = require('../lib/checkout/catalog');
-const { addMonths } = require('../lib/checkout/billing-dates');
-const { CONFIRMATION_PATH, enrollmentKey, enrollmentStore, listEnrollmentInvoices } = require('../lib/checkout/deferred-enrollment');
-const { stripeRequest } = require('../lib/checkout/stripe-request');
+const { CLASSES } = require('./catalog');
+const { addMonths } = require('./billing-dates');
+const { CONFIRMATION_PATH, enrollmentKey, enrollmentStore, listEnrollmentInvoices } = require('./deferred-enrollment');
 
 const date = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', dateStyle: 'long' });
 const dollars = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
@@ -80,18 +78,4 @@ async function confirmation(sessionId, checked, request, getStore = enrollmentSt
     checked ? '' : checkLink);
 }
 
-exports.handler = async (event) => {
-  if (event.httpMethod !== 'GET') return { statusCode: 405, headers: { Allow: 'GET' }, body: 'Method not allowed' };
-
-  try {
-    if (event.blobs) connectLambda(event);
-    const query = event.queryStringParameters || {};
-    return await confirmation(query.session_id || '', query.checked === '1', stripeRequest);
-  } catch (error) {
-    console.error('Unable to read the Stripe enrollment status:', error.name);
-    return page(503, 'Enrollment status is temporarily unavailable',
-      '<p>Refresh this page in a moment or email <a href="mailto:info@italianschoolsd.com">info@italianschoolsd.com</a> for help.</p>');
-  }
-};
-
-exports._test = { confirmation };
+module.exports = { confirmation, page };

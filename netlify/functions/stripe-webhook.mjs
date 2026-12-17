@@ -1,0 +1,24 @@
+import { sendErrorAlert } from '../lib/checkout/alerts.js';
+import { handleEvent, verifyStripeSignature } from '../lib/checkout/stripe-webhook.js';
+
+export default async function stripeWebhook(request) {
+  if (request.method !== 'POST') return new Response('Method not allowed', { status: 405 });
+
+  try {
+    if (!process.env.STRIPE_WEBHOOK_SECRET) throw new Error('STRIPE_WEBHOOK_SECRET is not configured');
+    if (!process.env.STRIPE_SECRET_KEY) throw new Error('STRIPE_SECRET_KEY is not configured');
+
+    const payload = await request.text();
+    verifyStripeSignature(payload, request.headers.get('stripe-signature'), process.env.STRIPE_WEBHOOK_SECRET);
+    await handleEvent(JSON.parse(payload));
+    return Response.json({ received: true });
+  } catch (error) {
+    console.error(error);
+    await sendErrorAlert('Italian School Stripe webhook error', {
+      message: error.message,
+      stack: error.stack,
+      requestId: request.headers.get('x-nf-request-id'),
+    });
+    return new Response('Webhook error', { status: 400 });
+  }
+}

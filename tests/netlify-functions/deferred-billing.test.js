@@ -153,7 +153,7 @@ test('mismatched invoice amounts fail closed without adding another line or coll
 });
 
 test('the Checkout webhook schedules saved-card tuition through the Stripe HTTP transport', async() => {
-  const { _test: webhook } = require('../../netlify/functions/stripe-webhook');
+  const webhook = require('../../netlify/lib/checkout/stripe-webhook');
   const fake = fakeStripe();
   const originalFetch = global.fetch;
   global.fetch = async(url, options) => {
