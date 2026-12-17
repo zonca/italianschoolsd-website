@@ -33,8 +33,8 @@ products2:
       text: "New for 2026-2027. In-person classes in Encinitas: NEW one-hour TK-2nd class Mondays 4-5pm, grades 3-5 Mondays 4-6pm, and adult classes Fridays 6-7:30pm. Beginners welcome."
       link: /italian-classes-encinitas/
     - image: /img/illustrations-tutorials.svg
-      title: "World languages for adults"
-      text: "In-person beginner German and Spanish classes for adults on Tuesday evenings in Kearny Mesa, starting January 19, 2027. Private lessons online or in person."
+      title: "World languages"
+      text: "In-person beginner German and Spanish classes for adults on Tuesday evenings in Kearny Mesa, starting January 19, 2027. Private German and Spanish lessons online or in person, plus private online Latin at every level."
       link: /world-languages/
 relocation:
     heading: "Planning to work remotely from Italy?"

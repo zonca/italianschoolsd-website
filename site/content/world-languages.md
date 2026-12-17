@@ -16,7 +16,7 @@ The Italian school of San Diego has taught Italian to children, teens, and adult
 - **Beginner level**, no prior knowledge of the language needed
 - **Taught mostly in your own language at first**: German and Spanish classes are taught mostly in English, gradually adding more German or Spanish; the English class is taught mostly in Spanish, gradually adding more English
 - **New classes three times a year**, in September, January, and June
-- **Private lessons** in every language, online or in person (see [below](#private-classes))
+- **Private lessons** in German, Spanish, and English, online or in person (see [below](#private-classes))
 
 Our next classes start on Tuesday, January 19, 2027. Dates, tuition, and enrollment are on each class page:
 
@@ -36,7 +36,11 @@ A beginner course for adults who want to speak Spanish in everyday situations, t
 
 Un curso de inglés para adultos hispanohablantes principiantes, junto con otros adultos que hablan español. La clase se imparte principalmente en español, y el inglés se va incorporando gradualmente. [Más información sobre las clases de inglés](/clases-de-ingles-para-adultos-san-diego/).
 
-## Private lessons {#private-classes}
+## Online Latin lessons {#latin}
+
+We offer [private online Latin lessons](/latin/) for students at every level, including school tutoring and Advanced Placement (AP) Latin exam preparation.
+
+## Private lessons in German, Spanish, and English {#private-classes}
 
 We also offer private lessons in German, Spanish, and English, scheduled around your goals and availability:
 
