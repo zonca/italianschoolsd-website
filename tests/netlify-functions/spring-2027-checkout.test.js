@@ -4,17 +4,17 @@ const session = require('../../site/data/adult_january_may_2027.json');
 const { CLASSES } = require('../../netlify/lib/checkout/catalog');
 const { _test } = require('../../netlify/functions/create-checkout-session');
 
-const expectedCounts = [15, 15, 15, 18, 18, 18, 18, 18, 17, 17, 18, 17, 18];
-const expectedTotals = [55500, 51000, 55500, 61200, 66600, 61200, 66600, 66600, 62900, 62900, 66600, 57800, 66600];
+const expectedCounts = [15, 15, 15, 18, 18, 18, 18, 18, 17, 17, 18, 17, 18, 18];
+const expectedTotals = [55500, 51000, 55500, 61200, 66600, 61200, 66600, 66600, 62900, 62900, 66600, 57800, 66600, 66600];
 const expectedGroups = ['advanced', 'intermediate', 'intermediate', 'intermediate', 'intermediate',
-  'intermediate', 'intermediate', 'advanced', 'intermediate', 'beginner', 'intermediate', 'beginner', 'beginner'];
+  'intermediate', 'intermediate', 'advanced', 'intermediate', 'beginner', 'intermediate', 'beginner', 'beginner', 'beginner'];
 const weekdays = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 const exclusions = new Set(['2027-01-18', '2027-02-12', '2027-02-15', '2027-03-08',
   '2027-03-29', '2027-03-30', '2027-03-31', '2027-04-01', '2027-04-02', '2027-04-03']);
 
-test('all 13 sections match the agreed dates, weekdays, holidays and final week', () => {
-  assert.equal(session.classes.length, 13);
-  assert.equal(session.classes.reduce((n, c) => n + c.dates.length, 0), 222);
+test('all 14 sections match the agreed dates, weekdays, holidays and final week', () => {
+  assert.equal(session.classes.length, 14);
+  assert.equal(session.classes.reduce((n, c) => n + c.dates.length, 0), 240);
   session.classes.forEach((section, i) => {
     assert.equal(section.dates.length, expectedCounts[i]);
     assert.equal(new Set(section.dates).size, section.dates.length);
@@ -27,10 +27,10 @@ test('all 13 sections match the agreed dates, weekdays, holidays and final week'
   });
 });
 
-test('all three beginner formats offer full and monthly enrollment with complete schedules', () => {
+test('all four beginner sections offer full and monthly enrollment with complete schedules', () => {
   const beginners = session.classes.filter((section) => section.level === 'Beginner');
-  assert.equal(beginners.length, 3);
-  assert.deepEqual(beginners.map((section) => section.location).sort(), ['Encinitas', 'Kearny Mesa', 'Online via Zoom']);
+  assert.equal(beginners.length, 4);
+  assert.deepEqual(beginners.map((section) => section.location).sort(), ['Encinitas', 'Kearny Mesa', 'Kearny Mesa', 'Online via Zoom']);
   const encinitas = session.classes.filter((section) => section.location === 'Encinitas');
   assert.deepEqual(encinitas.map((section) => [section.teacher, section.level]),
     [['Laura', 'Beginner-Intermediate'], ['Daniela', 'Beginner']]);
@@ -48,6 +48,18 @@ test('all three beginner formats offer full and monthly enrollment with complete
         paymentType === 'full' ? selection.selectedClass.fullAmount : selection.selectedClass.monthlyAmount);
       assert.equal(params.get('metadata[installments_total]'), paymentType === 'full' ? '1' : '5');
     }
+  }
+});
+
+test('the Saturday beginner section matches the beginner-intermediate schedule and tuition', () => {
+  const beginner = session.classes.find((section) => section.id === 'spring-2027-sat-beg');
+  const beginnerIntermediate = session.classes.find((section) => section.id === 'spring-2027-sat-beg-int');
+  for (const key of ['day', 'startTime', 'endTime', 'format', 'location', 'dates']) {
+    assert.deepEqual(beginner[key], beginnerIntermediate[key]);
+  }
+  assert.equal(beginner.teacher, undefined);
+  for (const key of ['fullAmount', 'monthlyAmount', 'monthlyInstallments', 'chargeNotBefore']) {
+    assert.equal(CLASSES[beginner.id][key], CLASSES[beginnerIntermediate.id][key]);
   }
 });
 

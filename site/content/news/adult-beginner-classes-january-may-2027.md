@@ -12,7 +12,7 @@ class_descriptions:
     Build practical conversation skills for everyday situations, along with vocabulary, pronunciation, and core grammar, in a supportive and interactive class.
 ---
 
-No prior Italian needed. Choose Thursday evenings in Kearny Mesa, or Friday evenings in Encinitas or online.
+No prior Italian needed. Choose Thursday evenings or Saturday mornings in Kearny Mesa, or Friday evenings in Encinitas or online.
 
 {{< adult-january-may-2027-facts >}}
 
