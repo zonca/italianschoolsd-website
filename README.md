@@ -14,7 +14,7 @@ Class enrollment uses Netlify Functions and Stripe Checkout. See the [deferred b
 
 Required Netlify environment variables:
 
-- `STRIPE_SECRET_KEY` (server API key with permission to create Checkout Sessions and update Subscriptions)
+- `STRIPE_SECRET_KEY` (server API key for Checkout Sessions, SetupIntents, invoices, invoice items, subscriptions, and Stripe Tax calculations for book add-ons)
 - `STRIPE_WEBHOOK_SECRET`
 - `RESEND_API_KEY`
 - `CHECKOUT_ALERT_FROM` (default: `Italian School Alerts <alerts@sandiegodata.science>`)
@@ -31,7 +31,7 @@ Subscribe it to at least:
 
 - `checkout.session.completed`
 
-The checkout function keeps the class catalog server-side in `netlify/lib/checkout/catalog.js`. Page content should call the `stripe-checkout` shortcode with the class ID and display prices; do not put Stripe secret keys or editable checkout amounts in Markdown.
+The [checkout function](netlify/functions/create-checkout-session.js) uses the [server-side class catalog](netlify/lib/checkout/catalog.js). The [Stripe webhook](netlify/functions/stripe-webhook.mjs) schedules deferred invoices and sends the [enrollment confirmation email](netlify/lib/checkout/enrollment-email.js). The [checkout and billing tests](tests/netlify-functions) run with `npm run test:functions`. Page content uses the `stripe-checkout` shortcode with the class ID and display prices. Keep Stripe credentials in Netlify and authoritative checkout amounts in the catalog and term data.
 
 Monthly checkout is for one student at a time. The catalog determines the amount and installment count, and students accept the monthly commitment on the website form. Immediate monthly checkout creates a Stripe subscription that the webhook ends after the configured installments. Deferred enrollment uses scheduled invoices.
 
