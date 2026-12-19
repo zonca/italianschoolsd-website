@@ -50,6 +50,7 @@ async function schedulePayments(session, request, now = Math.floor(Date.now() / 
   // Recover existing invoices even after Stripe's idempotency keys expire.
   const existing = await listEnrollmentInvoices(session, request);
 
+  let firstScheduled;
   for (let installment = 1; installment <= count; installment += 1) {
     const includesBook = installment === 1 && bookQuantity > 0;
     const authorizedAmount = amount + (includesBook ? bookTotal : 0);
@@ -109,9 +110,16 @@ async function schedulePayments(session, request, now = Math.floor(Date.now() / 
       throw new Error(`Deferred invoice ${invoice.id} does not match the authorized amount`);
     }
     if (invoice.status === 'paid') continue;
+    if (invoice.auto_advance && invoice.collection_method === 'charge_automatically'
+        && (invoice.status === 'open' || invoice.automatically_finalizes_at === due)) {
+      if (installment === 1 && due > now && invoice.status === 'draft') firstScheduled = invoice;
+      continue;
+    }
     if (due > now && invoice.status === 'draft') {
-      await request(`/invoices/${invoice.id}`, new URLSearchParams({ auto_advance: 'true', automatically_finalizes_at: String(due) }),
+      const scheduled = await request(`/invoices/${invoice.id}`, new URLSearchParams({ auto_advance: 'true', automatically_finalizes_at: String(due) }),
         { idempotencyKey: `${key}-schedule` });
+      if (installment === 1 && scheduled.auto_advance && scheduled.collection_method === 'charge_automatically'
+          && scheduled.automatically_finalizes_at === due) firstScheduled = scheduled;
     } else if (due <= now) {
       if (invoice.status === 'draft') {
         await request(`/invoices/${invoice.id}/finalize`, new URLSearchParams({ auto_advance: 'false' }),
@@ -123,6 +131,7 @@ async function schedulePayments(session, request, now = Math.floor(Date.now() / 
       throw new Error(`Unexpected deferred invoice state: ${invoice.status}`);
     }
   }
+  return firstScheduled;
 }
 
 module.exports = { chargeStart, quoteAmount, schedulePayments };

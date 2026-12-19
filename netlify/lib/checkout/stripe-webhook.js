@@ -42,10 +42,11 @@ function verifyStripeSignature(payload, signatureHeader, secret) {
   }
 }
 
-async function handleEvent(event, claim) {
+async function handleEvent(event, claim, confirm) {
   if (event.type === 'checkout.session.completed') {
     const session = event.data.object;
-    await schedulePayments(session, stripeRequest, undefined, claim);
+    const firstScheduled = await schedulePayments(session, stripeRequest, undefined, claim);
+    if (firstScheduled && confirm) await confirm(session, firstScheduled);
     if (session.mode === 'subscription' && session.metadata?.payment_type === 'monthly' && !session.subscription) {
       throw new Error(`Completed monthly Checkout Session has no subscription: ${session.id}`);
     }

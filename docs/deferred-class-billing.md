@@ -18,6 +18,8 @@ The return page checks Stripe and confirms the enrollment once the invoices are 
 
 For saved-card checkout, each class and checkout email can have one billable enrollment. A Netlify Blobs reservation uses an atomic write so two completed checkouts cannot create separate payment schedules for that enrollment. The app checks existing Stripe invoices when there is no reservation, including enrollments from before this guard was added. Students who need to change an enrollment or add another student under the same email can contact the school. A repeated checkout leaves the existing payment schedule in place.
 
+The optional enrollment confirmation email is sent through Resend after the webhook schedules all invoices and verifies the first charge date. Set `ENROLLMENT_CONFIRMATION_EMAIL=true` to enable it. The email uses the checkout address, names the class, and gives the first charge amount and date. A record in the enrollment store and Resend's idempotency key prevent repeat sends. Existing enrollments receive any one-time confirmation separately.
+
 ## On or after the cutoff
 
 Tuition-only selections use the existing immediate-payment and five-payment subscription flows. Full tuition or the first installment is charged in Checkout; subsequent subscription payments follow the enrollment date. Legacy class checkout behavior is preserved.
