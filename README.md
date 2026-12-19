@@ -10,7 +10,7 @@ Classes are online and in-person in Kearny Mesa, San Diego
 
 ## Stripe Checkout
 
-Fall 2026 class enrollment uses Netlify Functions and Stripe Checkout.
+Class enrollment uses Netlify Functions and Stripe Checkout. See the [deferred billing runbook](docs/deferred-class-billing.md) to verify saved-card enrollments and set up a new term.
 
 Required Netlify environment variables:
 
@@ -33,7 +33,7 @@ Subscribe it to at least:
 
 The checkout function keeps the class catalog server-side in `netlify/lib/checkout/catalog.js`. Page content should call the `stripe-checkout` shortcode with the class ID and display prices; do not put Stripe secret keys or editable checkout amounts in Markdown.
 
-Monthly class payments are for one student at a time, include a 10% administrative fee, and are created as Stripe subscriptions through Checkout. The website form requires students to accept the commitment to all five payments before creating a monthly Checkout Session. The webhook sets `cancel_at` on each monthly subscription so it stops after five monthly payments.
+Monthly checkout is for one student at a time. The catalog determines the amount and installment count, and students accept the monthly commitment on the website form. Immediate monthly checkout creates a Stripe subscription that the webhook ends after the configured installments. Deferred enrollment uses scheduled invoices.
 
 Pay-in-full same-class family enrollment is selected on the website checkout form: the first student is the main line item, and additional students from the same family are charged at 90% tuition. Eligible classes show book quantity on the website checkout form, then Stripe Checkout shows the final line items. Monthly checkout is limited to one student and at most one book.
 
