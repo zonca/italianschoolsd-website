@@ -3,7 +3,7 @@ const dollars = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'U
 
 function buildConfirmation({ email, className, amount, chargeAt }) {
   return {
-    from: 'Italian school of San Diego <classes@sandiegodata.science>',
+    from: 'Italian school of San Diego <italianschoolsd@sandiegodata.science>',
     to: email,
     reply_to: 'info@italianschoolsd.com',
     subject: 'Your January class enrollment is confirmed',

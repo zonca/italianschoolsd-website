@@ -18,6 +18,7 @@ test('scheduled enrollment confirmation contains the real first invoice amount a
     assert.equal(url, 'https://api.resend.com/emails');
     assert.equal(options.headers['Idempotency-Key'], 'confirmation/cs_test_test');
     const message = JSON.parse(options.body);
+    assert.equal(message.from, 'Italian school of San Diego <italianschoolsd@sandiegodata.science>');
     assert.equal(message.to, 'student@example.com');
     assert.equal(message.reply_to, 'info@italianschoolsd.com');
     assert.equal(message.cc, undefined);
