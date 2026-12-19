@@ -1,11 +1,11 @@
 import { getStore } from '@netlify/blobs';
-import { sendConfirmation } from '../lib/checkout/enrollment-email.js';
+import { sendConfirmation, shouldConfirm } from '../lib/checkout/enrollment-email.js';
 import { sendErrorAlert } from '../lib/checkout/alerts.js';
 import { claimEnrollment, enrollmentStore } from '../lib/checkout/deferred-enrollment.js';
 import { handleEvent, verifyStripeSignature } from '../lib/checkout/stripe-webhook.js';
 
 export default async function stripeWebhook(request) {
-  if (request.method !== 'POST') return new Response('Method not allowed', { status: 405 });
+  if (request.method !== 'POST') return new Response('Method not allowed', { status: 405, headers: { Allow: 'POST' } });
 
   try {
     if (!process.env.STRIPE_WEBHOOK_SECRET) throw new Error('STRIPE_WEBHOOK_SECRET is not configured');
@@ -14,9 +14,10 @@ export default async function stripeWebhook(request) {
     const payload = await request.text();
     verifyStripeSignature(payload, request.headers.get('stripe-signature'), process.env.STRIPE_WEBHOOK_SECRET);
     const claim = (session, stripe) => claimEnrollment(session, stripe, enrollmentStore(getStore));
-    const confirm = process.env.ENROLLMENT_CONFIRMATION_EMAIL === 'true'
+    const event = JSON.parse(payload);
+    const confirm = shouldConfirm(event, process.env.ENROLLMENT_CONFIRMATION_EMAIL)
       ? (session, invoice) => sendConfirmation(session, invoice, enrollmentStore(getStore)) : undefined;
-    await handleEvent(JSON.parse(payload), claim, confirm);
+    await handleEvent(event, claim, confirm);
     return Response.json({ received: true });
   } catch (error) {
     console.error(error);

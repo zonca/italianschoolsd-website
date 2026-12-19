@@ -1,3 +1,15 @@
+const { chargeNotBefore } = require('../../../site/data/adult_january_may_2027.json');
+
+// Earlier enrollments received a separate confirmation on December 19.
+const confirmationStart = Date.parse('2026-12-19T16:34:28Z') / 1000;
+const januaryCharge = Date.parse(chargeNotBefore) / 1000;
+
+function shouldConfirm(event, setting) {
+  if (event.type !== 'checkout.session.completed' || setting === 'false') return false;
+  if (Number(event.data.object.metadata?.charge_not_before) !== januaryCharge) return false;
+  return event.livemode ? event.created >= confirmationStart : setting === 'true';
+}
+
 const date = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', dateStyle: 'long' });
 const dollars = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
 
@@ -45,4 +57,4 @@ async function sendConfirmation(session, invoice, store) {
   await store.set(key, id);
 }
 
-module.exports = { buildConfirmation, sendConfirmation };
+module.exports = { buildConfirmation, sendConfirmation, shouldConfirm };

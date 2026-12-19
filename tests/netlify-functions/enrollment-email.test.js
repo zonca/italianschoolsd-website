@@ -1,6 +1,6 @@
 const assert = require('node:assert/strict');
 const test = require('node:test');
-const { sendConfirmation } = require('../../netlify/lib/checkout/enrollment-email');
+const { sendConfirmation, shouldConfirm } = require('../../netlify/lib/checkout/enrollment-email');
 
 test('scheduled enrollment confirmation contains the real first invoice amount and sends once on retry', async (t) => {
   const sent = new Map();
@@ -33,4 +33,19 @@ test('scheduled enrollment confirmation contains the real first invoice amount a
   await sendConfirmation(session, invoice, store);
   await sendConfirmation(session, invoice, store);
   assert.equal(fetch.mock.callCount(), 1);
+});
+
+
+test('the live January email is enabled for new checkouts and skips older, sandbox, and other billing dates', () => {
+  const event = { type: 'checkout.session.completed', livemode: true,
+    created: Date.parse('2026-12-19T16:34:28Z') / 1000,
+    data: { object: { metadata: { charge_not_before: '1798876800' } } } };
+  assert.equal(shouldConfirm(event), true);
+  assert.equal(shouldConfirm(event, 'false'), false);
+  assert.equal(shouldConfirm({ ...event, created: event.created - 1 }), false);
+  assert.equal(shouldConfirm({ ...event, livemode: false }), false);
+  assert.equal(shouldConfirm({ ...event, livemode: false }, 'true'), true);
+  assert.equal(shouldConfirm({ ...event, type: 'invoice.paid' }), false);
+  event.data.object.metadata.charge_not_before = '1798880400';
+  assert.equal(shouldConfirm(event), false);
 });
