@@ -20,7 +20,7 @@ Two Kearny Mesa classes for confident speakers: Daniela's advanced course on Mon
 
 {{< adult-january-may-2027-rates group="advanced" >}} Pay in full, or in five monthly payments that include a 10% administrative fee.
 
-<p class="session-billing-note"><strong>Billing starts January 2.</strong> Enroll before then and your card is charged on January 2; from January 2 on, you are charged when you enroll. <a href='{{< relref "news/adult-advanced-classes-january-may-2027.md" >}}#payment-timing'>Payment details</a></p>
+<p class="session-billing-note"><strong>Billing starts January 2.</strong> Enroll before then and your card is charged on January 2; from January 2 on, you are charged when you enroll. <a href='{{< relref "news/adult-advanced-classes-january-may-2027.md" >}}#payment-timing'>Payment details</a> If you enroll before January 2, we’ll email you a confirmation with your class, first charge amount, and payment date.</p>
 
 <h2 class="sr-only" id="schedule">Schedule and enrollment</h2>
 
