@@ -17,6 +17,7 @@ function buildConfirmation({ email, className, amount, chargeAt }) {
   return {
     from: 'Italian school of San Diego <italianschoolsd@sandiegodata.science>',
     to: email,
+    cc: ['andrea@italianschoolsd.com'],
     reply_to: 'info@italianschoolsd.com',
     subject: 'Your January class enrollment is confirmed',
     text: [
@@ -25,6 +26,10 @@ function buildConfirmation({ email, className, amount, chargeAt }) {
       `Your enrollment is confirmed for ${className}.`,
       '',
       `We saved your card. Stripe is scheduled to automatically charge ${dollars.format(amount / 100)} on ${date.format(chargeAt * 1000)} (Pacific Time). Your enrollment is complete and there’s nothing else you need to do.`,
+      '',
+      'One week before your class starts, we’ll email you to confirm the class and share the class details and full calendar.',
+      '',
+      'If we need to cancel your class, we’ll offer you an alternative class or a full refund.',
       '',
       'If you have any questions, please reply to this email.',
       '',

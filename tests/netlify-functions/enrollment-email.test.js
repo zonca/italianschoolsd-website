@@ -21,10 +21,24 @@ test('scheduled enrollment confirmation contains the real first invoice amount a
     assert.equal(message.from, 'Italian school of San Diego <italianschoolsd@sandiegodata.science>');
     assert.equal(message.to, 'student@example.com');
     assert.equal(message.reply_to, 'info@italianschoolsd.com');
-    assert.equal(message.cc, undefined);
+    assert.deepEqual(message.cc, ['andrea@italianschoolsd.com']);
     assert.equal(message.bcc, undefined);
-    assert.match(message.text, /Advanced Monday/);
-    assert.match(message.text, /automatically charge \$138\.38 on January 2, 2027 \(Pacific Time\)/);
+    assert.equal(message.text, [
+      'Hello,',
+      '',
+      'Your enrollment is confirmed for Italian Class - Advanced Monday (Kearny Mesa, Daniela).',
+      '',
+      'We saved your card. Stripe is scheduled to automatically charge $138.38 on January 2, 2027 (Pacific Time). Your enrollment is complete and there’s nothing else you need to do.',
+      '',
+      'One week before your class starts, we’ll email you to confirm the class and share the class details and full calendar.',
+      '',
+      'If we need to cancel your class, we’ll offer you an alternative class or a full refund.',
+      '',
+      'If you have any questions, please reply to this email.',
+      '',
+      'Italian school of San Diego LLC',
+      'italianschoolsd.com',
+    ].join('\n'));
     return Response.json({ id: 'test-message' });
   });
   const session = { id: 'cs_test_test', customer_details: { email: 'student@example.com' },
