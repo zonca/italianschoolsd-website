@@ -2,7 +2,7 @@ const assert = require('node:assert/strict');
 const test = require('node:test');
 const { sendConfirmation, shouldConfirm } = require('../../netlify/lib/checkout/enrollment-email');
 
-test('scheduled enrollment confirmation contains the real first invoice amount and sends once on retry', async (t) => {
+test('scheduled enrollment confirmation has a unique subject per checkout and sends once on retry', async (t) => {
   const sent = new Map();
   const store = {
     get: async (key) => sent.get(key),
@@ -16,7 +16,6 @@ test('scheduled enrollment confirmation contains the real first invoice amount a
   });
   const fetch = t.mock.method(globalThis, 'fetch', async (url, options) => {
     assert.equal(url, 'https://api.resend.com/emails');
-    assert.equal(options.headers['Idempotency-Key'], 'confirmation/cs_test_test');
     const message = JSON.parse(options.body);
     assert.equal(message.from, 'Italian school of San Diego <italianschoolsd@sandiegodata.science>');
     assert.equal(message.to, 'student@example.com');
@@ -47,6 +46,21 @@ test('scheduled enrollment confirmation contains the real first invoice amount a
   await sendConfirmation(session, invoice, store);
   await sendConfirmation(session, invoice, store);
   assert.equal(fetch.mock.callCount(), 1);
+
+  await sendConfirmation({ ...session, id: 'cs_test_second' }, invoice, store);
+  assert.deepEqual(fetch.mock.calls.map(({ arguments: [, options] }) => ({
+    key: options.headers['Idempotency-Key'],
+    subject: JSON.parse(options.body).subject,
+  })), [
+    {
+      key: 'confirmation/cs_test_test',
+      subject: 'January enrollment confirmed for Italian Class - Advanced Monday (Kearny Mesa, Daniela) (ref. 997F321706ABA10A)',
+    },
+    {
+      key: 'confirmation/cs_test_second',
+      subject: 'January enrollment confirmed for Italian Class - Advanced Monday (Kearny Mesa, Daniela) (ref. DD957EB83794DAB3)',
+    },
+  ]);
 });
 
 

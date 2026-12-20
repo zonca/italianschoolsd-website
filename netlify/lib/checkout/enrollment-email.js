@@ -1,3 +1,4 @@
+const { createHash } = require('node:crypto');
 const { chargeNotBefore } = require('../../../site/data/adult_january_may_2027.json');
 
 // Earlier enrollments received a separate confirmation on December 19.
@@ -13,13 +14,14 @@ function shouldConfirm(event, setting) {
 const date = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', dateStyle: 'long' });
 const dollars = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
 
-function buildConfirmation({ email, className, amount, chargeAt }) {
+function buildConfirmation({ email, className, amount, chargeAt, sessionId }) {
+  const reference = createHash('sha256').update(sessionId).digest('hex').slice(0, 16).toUpperCase();
   return {
     from: 'Italian school of San Diego <italianschoolsd@sandiegodata.science>',
     to: email,
     cc: ['andrea@italianschoolsd.com'],
     reply_to: 'info@italianschoolsd.com',
-    subject: 'Your January class enrollment is confirmed',
+    subject: `January enrollment confirmed for ${className} (ref. ${reference})`,
     text: [
       'Hello,',
       '',
@@ -46,7 +48,7 @@ async function sendConfirmation(session, invoice, store) {
   if (await store.get(key)) return;
   if (!process.env.RESEND_API_KEY) throw new Error('RESEND_API_KEY is not configured');
   const message = buildConfirmation({ email, className: session.metadata.enrollment_name,
-    amount: invoice.amount_due, chargeAt: invoice.automatically_finalizes_at });
+    amount: invoice.amount_due, chargeAt: invoice.automatically_finalizes_at, sessionId: session.id });
   const response = await fetch('https://api.resend.com/emails', {
     method: 'POST',
     headers: {
