@@ -11,6 +11,118 @@
   padding: 1.75rem 1rem 4rem;
 }
 
+.adult-reminder {
+  background: var(--primary);
+  border-radius: 0.7rem;
+  color: white;
+  display: grid;
+  gap: 1rem 2rem;
+  margin-bottom: 1.75rem;
+  padding: 1.25rem;
+}
+
+.adult-reminder h2 {
+  color: white;
+  font-size: 1.45rem;
+  line-height: 1.2;
+  margin: 0 0 0.4rem;
+}
+
+.adult-reminder p {
+  font-size: 1rem;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.adult-reminder,
+.adult-reminder * { box-sizing: border-box; }
+
+.adult-reminder > * { min-width: 0; }
+
+// Undo the site-wide floating label: this one stays visible above the field.
+.adult-reminder-form label {
+  background: none;
+  display: block;
+  font-size: 0.88rem;
+  margin-bottom: 0.3rem;
+  opacity: 1;
+  padding: 0;
+  position: static;
+  transform: none;
+}
+
+.adult-reminder-row {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.adult-reminder-row input {
+  background: white;
+  border: 0;
+  border-radius: 0.4rem;
+  color: var(--black);
+  flex: 1 1 auto;
+  font: inherit;
+  min-height: 3rem;
+  min-width: 0;
+  padding: 0.6rem 0.8rem;
+}
+
+.adult-reminder-row button {
+  background: #003f70;
+  border: 0;
+  border-radius: 0.4rem;
+  color: white;
+  cursor: pointer;
+  flex: 0 0 auto;
+  font: inherit;
+  font-weight: 800;
+  min-height: 3rem;
+  padding: 0.6rem 1.1rem;
+}
+
+.adult-reminder-row button:hover { background: #002c50; }
+.adult-reminder-row button:disabled { cursor: wait; opacity: 0.75; }
+
+.adult-reminder-row input:focus-visible,
+.adult-reminder-row button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 2px;
+}
+
+.adult-reminder .adult-reminder-note {
+  font-size: 0.85rem;
+  margin-top: 0.45rem;
+}
+
+.adult-reminder .adult-reminder-error {
+  background: white;
+  border-radius: 0.4rem;
+  color: #a41824;
+  font-size: 0.92rem;
+  font-weight: 700;
+  margin-top: 0.6rem;
+  padding: 0.5rem 0.75rem;
+}
+
+.adult-reminder-honeypot {
+  height: 1px;
+  left: -10000px;
+  overflow: hidden;
+  position: absolute;
+  width: 1px;
+}
+
+.adult-reminder [hidden] { display: none; }
+
+@media (min-width: 48rem) {
+  .adult-reminder {
+    align-items: center;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 1.5rem;
+  }
+}
+
 .session-page-header {
   margin-bottom: 1.4rem;
 }

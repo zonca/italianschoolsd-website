@@ -1,6 +1,7 @@
 {{ define "main" }}
 <div class="adult-session">
   <div class="session-shell">
+    {{ if .Params.email_reminder }}{{ partial "adult-reminder.html" . }}{{ end }}
     <header class="session-page-header">
       {{ if .Params.session_group }}<a class="session-back" href="{{ relref . "adults.md" }}">&larr; Adult Italian classes</a>{{ end }}
       <p class="adult-eyebrow">{{ site.Data.adult_january_may_2027.term }}</p>

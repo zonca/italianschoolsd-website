@@ -1,0 +1,63 @@
+<section class="adult-reminder" aria-labelledby="adult-reminder-title">
+  <div class="adult-reminder-copy">
+    <h2 id="adult-reminder-title">Not ready to enroll? Send yourself a reminder</h2>
+    <p>Get the {{ site.Data.adult_january_may_2027.term }} class schedule and enrollment links in your inbox.</p>
+  </div>
+
+  <form id="adult-reminder-form" class="adult-reminder-form" method="post" novalidate>
+    <label for="adult-reminder-email">Email address</label>
+    <div class="adult-reminder-row">
+      <input id="adult-reminder-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required>
+      <button type="submit">Email me</button>
+    </div>
+    <div class="adult-reminder-honeypot" aria-hidden="true">
+      <label for="adult-reminder-website">Website</label>
+      <input id="adult-reminder-website" name="website" type="text" tabindex="-1" autocomplete="off">
+    </div>
+    <p class="adult-reminder-note">Just one email. This does not add you to a mailing list.</p>
+    <p id="adult-reminder-error" class="adult-reminder-error" role="alert" hidden></p>
+  </form>
+
+  <p id="adult-reminder-success" class="adult-reminder-success" role="status" tabindex="-1" hidden><strong>Sent!</strong> Check your inbox for the class schedule and enrollment links.</p>
+</section>
+
+<script>
+  (function () {
+    var form = document.getElementById('adult-reminder-form');
+    var button = form.querySelector('button[type="submit"]');
+    var label = button.textContent;
+    var error = document.getElementById('adult-reminder-error');
+    var success = document.getElementById('adult-reminder-success');
+
+    form.addEventListener('submit', async function (event) {
+      event.preventDefault();
+      error.hidden = true;
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+
+      button.disabled = true;
+      button.textContent = 'Sending...';
+      try {
+        var response = await fetch(window.location.origin + '/.netlify/functions/send-adult-classes-reminder', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            email: form.elements.email.value,
+            website: form.elements.website.value
+          })
+        });
+        if (!response.ok) throw new Error('Unable to send the email.');
+        form.hidden = true;
+        success.hidden = false;
+        success.focus();
+      } catch (requestError) {
+        error.textContent = 'We could not send the email. Please try again or write to info@italianschoolsd.com.';
+        error.hidden = false;
+        button.disabled = false;
+        button.textContent = label;
+      }
+    });
+  }());
+</script>

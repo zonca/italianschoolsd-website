@@ -2,6 +2,7 @@
 title: Adult classes
 seo_title: "Italian classes for adults in San Diego"
 layout: adult-session
+email_reminder: true
 display_title: Adult Italian classes
 aliases:
     - /enroll-adults
