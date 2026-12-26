@@ -14,11 +14,16 @@
       <label for="adult-reminder-website">Website</label>
       <input id="adult-reminder-website" name="website" type="text" tabindex="-1" autocomplete="off">
     </div>
-    <p class="adult-reminder-note">Just one email. This does not add you to a mailing list.</p>
+    <label class="adult-reminder-check" for="adult-reminder-subscribe">
+      <input id="adult-reminder-subscribe" name="subscribe" type="checkbox">
+      <span>Also tell me about future adult classes (about one email a month)</span>
+    </label>
+    <p class="adult-reminder-note">You will get just one email unless you tick the box.</p>
+    <p class="adult-reminder-text"><a href="sms:+16198000797?&amp;body=Please%20send%20me%20the%20adult%20class%20schedule">Text us instead: (619) 800-0797</a></p>
     <p id="adult-reminder-error" class="adult-reminder-error" role="alert" hidden></p>
   </form>
 
-  <p id="adult-reminder-success" class="adult-reminder-success" role="status" tabindex="-1" hidden><strong>Sent!</strong> Check your inbox for the class schedule and enrollment links.</p>
+  <p id="adult-reminder-success" class="adult-reminder-success" role="status" tabindex="-1" hidden><strong>Sent!</strong> Check your inbox for the class schedule and enrollment links. <span id="adult-reminder-subscribed" hidden>You are also on our adult classes mailing list.</span><span id="adult-reminder-not-subscribed" hidden>We could not add you to the mailing list. Please <a href="/subscribe/">subscribe here</a>.</span></p>
 </section>
 
 <script>
@@ -45,10 +50,15 @@
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
             email: form.elements.email.value,
+            subscribe: form.elements.subscribe.checked,
             website: form.elements.website.value
           })
         });
         if (!response.ok) throw new Error('Unable to send the email.');
+        var result = await response.json();
+        if (form.elements.subscribe.checked) {
+          document.getElementById(result.subscribed ? 'adult-reminder-subscribed' : 'adult-reminder-not-subscribed').hidden = false;
+        }
         form.hidden = true;
         success.hidden = false;
         success.focus();

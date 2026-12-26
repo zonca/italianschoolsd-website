@@ -47,6 +47,7 @@
   margin-bottom: 0.3rem;
   opacity: 1;
   padding: 0;
+  pointer-events: auto;
   position: static;
   transform: none;
 }
@@ -90,10 +91,37 @@
   outline-offset: 2px;
 }
 
+.adult-reminder-form .adult-reminder-check {
+  align-items: flex-start;
+  cursor: pointer;
+  display: flex;
+  font-size: 0.95rem;
+  font-weight: 400;
+  gap: 0.55rem;
+  line-height: 1.4;
+  margin: 0.75rem 0 0;
+}
+
+.adult-reminder-check input {
+  accent-color: #003f70;
+  flex: 0 0 auto;
+  height: 1.2rem;
+  margin: 0.05rem 0 0;
+  width: 1.2rem;
+}
+
 .adult-reminder .adult-reminder-note {
   font-size: 0.85rem;
   margin-top: 0.45rem;
 }
+
+.adult-reminder .adult-reminder-text {
+  font-size: 0.95rem;
+  font-weight: 800;
+  margin-top: 0.75rem;
+}
+
+.adult-reminder a { color: white; text-decoration: underline; }
 
 .adult-reminder .adult-reminder-error {
   background: white;

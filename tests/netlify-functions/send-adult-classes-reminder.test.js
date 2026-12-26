@@ -44,3 +44,27 @@ test('reports a failed delivery', async (t) => {
   mockFetch(t, { ok: false, status: 500, text: async () => 'error' });
   assert.equal((await post({ email: 'person@example.com' })).statusCode, 502);
 });
+
+test('joins the adult mailing list only when the box is ticked', async (t) => {
+  const fetchMock = mockFetch(t, { ok: true, status: 200, text: async () => '' });
+  assert.equal(JSON.parse((await post({ email: 'person@example.com', subscribe: false })).body).subscribed, false);
+  assert.equal(fetchMock.mock.callCount(), 1);
+
+  assert.equal(JSON.parse((await post({ email: 'person@example.com', subscribe: true })).body).subscribed, true);
+  assert.equal(fetchMock.mock.callCount(), 3);
+  const [url, request] = fetchMock.mock.calls[2].arguments;
+  assert.equal(url, 'https://list.italysd.com/api/public/subscription');
+  assert.deepEqual(JSON.parse(request.body), {
+    email: 'person@example.com',
+    list_uuids: ['b922e26c-691b-4148-8d2c-609030a66ebc'],
+  });
+});
+
+test('still confirms the reminder when the mailing list is unavailable', async (t) => {
+  process.env.RESEND_API_KEY = 'test-key';
+  t.mock.method(console, 'error', () => {});
+  t.mock.method(global, 'fetch', async (url) => ({ ok: url.includes('resend'), status: 500, text: async () => '' }));
+  const response = await post({ email: 'person@example.com', subscribe: true });
+  assert.equal(response.statusCode, 200);
+  assert.equal(JSON.parse(response.body).subscribed, false);
+});

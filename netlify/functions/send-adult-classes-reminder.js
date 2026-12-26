@@ -4,6 +4,9 @@ const RESEND_URL = 'https://api.resend.com/emails';
 const SITE_URL = 'https://www.italianschoolsd.com';
 const PAGE_URL = `${SITE_URL}/adults/`;
 const LANGUAGES_URL = `${SITE_URL}/world-languages/`;
+// Public subscription endpoint of our newsletter, list "Italian school of San Diego programs for adults".
+const SUBSCRIBE_URL = 'https://list.italysd.com/api/public/subscription';
+const ADULT_LIST_UUID = 'b922e26c-691b-4148-8d2c-609030a66ebc';
 const DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
 
 function jsonResponse(statusCode, payload) {
@@ -129,6 +132,23 @@ async function sendReminder(email) {
   }
 }
 
+// The reminder is already sent at this point, so a failure here is reported, not thrown.
+async function subscribeToAdultList(email) {
+  try {
+    const response = await fetch(SUBSCRIBE_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email, list_uuids: [ADULT_LIST_UUID] }),
+      signal: AbortSignal.timeout(5000),
+    });
+    if (!response.ok) throw new Error(`Listmonk request failed: ${response.status}`);
+    return true;
+  } catch (error) {
+    console.error('Adult classes mailing list subscription failed', error);
+    return false;
+  }
+}
+
 exports.handler = async function handler(event) {
   if (event.httpMethod !== 'POST') {
     return jsonResponse(405, { error: 'Method not allowed.' });
@@ -158,11 +178,13 @@ exports.handler = async function handler(event) {
 
   try {
     await sendReminder(email);
-    return jsonResponse(200, { ok: true });
   } catch (error) {
     console.error('Adult classes reminder failed', error);
     return jsonResponse(502, { error: 'Unable to send the email.' });
   }
+
+  const subscribed = body.subscribe === true && await subscribeToAdultList(email);
+  return jsonResponse(200, { ok: true, subscribed });
 };
 
 exports._test = { buildMessage, classGroups };
