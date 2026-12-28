@@ -21,3 +21,7 @@ whatsapp
 # Official Italian government digital nomad guidance returns HTTP 403 to automated clients (2026-12-28).
 # Keep the link for readers; exclude only this target.
 ^https://integrazionemigranti\.gov\.it/en-gb/Ricerca-news/Dettaglio-news/id/3835/t/30/Who-are-the-digital-nomads-How-can-they-enter-Italy-$
+
+# Italian Parliament (Camera dei Deputati) IRPEF reference returns HTTP 503 to CI runners (2026-12-28).
+# Verified HTTP 200 locally; keep the link for readers.
+^https://temi\.camera\.it/temi/19_tl18_irpef\.html$
