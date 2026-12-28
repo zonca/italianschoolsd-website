@@ -43,7 +43,9 @@ Operational guide for AI/code agents working on `italianschoolsd-website`.
 Every task MUST be verified before finality. Do not assume success based on successful commands.
 
 1.  **Visual Verification:** If you create or modify visual assets (PDFs, flyers, complex CSS), convert them to images (e.g., using `pdftoppm` or screenshots) and inspect them.
-2.  **Link Integrity:** If you add or modify links (including anchors), test them. Use `curl`, `wget --spider`, or automated browser tools to ensure they resolve to the expected content.
+2.  **Link Integrity:**
+    - **Check Excluded Links Locally Before Any Edits:** Before making any changes (especially when touching `.lycheeignore`, `.github/workflows/main.yml`, or pages containing excluded URLs), locally check all links that are not automatically checked by GitHub Actions (listed in `.lycheeignore` and `--exclude` in `.github/workflows/main.yml`) using `curl -sIL` or a real browser when a site blocks bots. Only keep an exclusion if the URL is confirmed live for human readers; if a link is genuinely broken or moved, fix or remove it instead of excluding it.
+    - **Verify Added or Modified Links:** If you add or modify links (including anchors), test them locally (`curl`, `wget --spider`, or automated browser tools) before committing to ensure they resolve to the expected content.
 3.  **Functional Testing:** For website modifications, use `curl -s | grep` to verify rendered HTML structure. For complex interactions, use Playwright or similar tools if available in the environment to confirm the UX works as intended.
 4.  **Local Build Check:** Always run `npm run build:hugo` and inspect the `dist/` output for the specific page changed. Verify that the generated HTML matches your expectations.
 
