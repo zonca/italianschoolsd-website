@@ -11,10 +11,12 @@ test('normalizes and validates email addresses', () => {
 
 test('builds the reminder from the shared Encinitas class data', () => {
   const message = _test.buildMessage();
-  assert.match(message.text, /September 14, 2026/);
-  assert.match(message.text, /September 18, 2026/);
-  assert.match(message.text, /October 9, 2026/);
-  assert.match(message.text, /Enrollment remains open through each class's first day/);
+  assert.match(message.text, /January 15 to May 21, 2027/);
+  assert.match(message.text, /Beginner and beginner-intermediate/);
+  assert.match(message.text, /May 24, 2027/);
+  assert.doesNotMatch(message.text, /undefined/);
+  assert.doesNotMatch(message.html, /undefined/);
+  assert.match(message.text, /remains open through the first class/);
   assert.match(message.text, /encinitas-info/);
   assert.match(message.html, /Italian classes in Encinitas/);
 });

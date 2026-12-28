@@ -1,7 +1,7 @@
 {{ define "header" }}<!-- Focused landing page: primary navigation intentionally omitted. -->{{ end }}
 
 {{ define "main" }}
-{{ $details := .Site.Data.encinitas_fall_2026 }}
+{{ $details := .Site.Data.encinitas_classes }}
 <div class="encinitas-lead">
   <div class="encinitas-lead__flag" aria-hidden="true"><i></i><i></i><i></i></div>
 
@@ -33,6 +33,7 @@
         <input id="encinitas-website" name="website" type="text" tabindex="-1" autocomplete="off">
       </div>
       <p class="encinitas-lead__privacy">One useful email. This does not subscribe you to a mailing list.</p>
+      <p class="encinitas-lead__text"><a href="sms:+16198000797?&amp;body=Please%20send%20me%20the%20Encinitas%20class%20schedule">Text us instead: (619) 800-0797</a></p>
       <p id="encinitas-form-error" class="encinitas-lead__error" role="alert" hidden></p>
     </form>
 
@@ -46,14 +47,14 @@
     <article class="encinitas-lead__program encinitas-lead__program--kids">
       <p class="encinitas-lead__eyebrow">Kids</p>
       <h2>{{ $details.kids.title }}</h2>
-      <p><strong>{{ $details.kids.levels }}</strong><br>{{ $details.kids.schedule }}<br>Starts {{ $details.kids.start }}</p>
+      <p><strong>{{ $details.kids.levels }}</strong><br>{{ $details.kids.schedule }}<br>{{ $details.kids.dates }}</p>
       <a href="{{ $details.kids.url }}" class="encinitas-lead__link">View kids classes</a>
     </article>
 
     <article class="encinitas-lead__program encinitas-lead__program--adults">
       <p class="encinitas-lead__eyebrow">Adults</p>
       <h2>{{ $details.adults.title }}</h2>
-      <p><strong>{{ $details.adults.levels }}</strong><br>{{ $details.adults.schedule }}<br>Starts {{ $details.adults.start }}</p>
+      <p><strong>{{ $details.adults.levels }}</strong><br>{{ $details.adults.schedule }}<br>{{ $details.adults.dates }}</p>
       <a href="{{ $details.adults.url }}" class="encinitas-lead__link">View adult classes</a>
     </article>
   </section>
@@ -125,6 +126,8 @@
   .encinitas-lead__form button:hover, .encinitas-lead__form button:focus { background: var(--enc-blue-dark); }
   .encinitas-lead__form button:disabled { cursor: wait; opacity: .7; }
   .encinitas-lead__privacy { margin: .55rem 0 0; color: var(--enc-muted); font-size: .83rem; }
+  .encinitas-lead__text { margin: .7rem 0 0; }
+  .encinitas-lead__text a { color: var(--enc-blue); font-weight: 800; }
   .encinitas-lead__honeypot { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
   .encinitas-lead__error { margin: .75rem 0 0; color: #a41824; font-weight: 700; }
   .encinitas-lead__success { margin-top: 1rem; padding: 1rem; border-left: 5px solid var(--enc-green); background: #edf8f2; color: #164b2f; }

@@ -1,4 +1,4 @@
-const details = require('../../site/data/encinitas_fall_2026.json');
+const details = require('../../site/data/encinitas_classes.json');
 
 const RESEND_URL = 'https://api.resend.com/emails';
 
@@ -32,13 +32,13 @@ function buildMessage() {
     `${details.kids.title}:`,
     details.kids.levels,
     details.kids.schedule,
-    `First class: ${details.kids.start}`,
-    `Schedule and pre-enrollment: ${details.kids.url}`,
+    details.kids.dates,
+    `Kids classes: ${details.kids.url}`,
     '',
     `${details.adults.title}:`,
     details.adults.levels,
     details.adults.schedule,
-    `First class: ${details.adults.start}`,
+    details.adults.dates,
     `Schedule and enrollment: ${details.adults.url}`,
     '',
     `${details.location.name}`,
@@ -63,10 +63,10 @@ function buildMessage() {
         <p>You asked us to send you the Encinitas Italian class information so you can return when you are ready.</p>
         <p><strong>${details.enrollment_note}</strong></p>
         <h2 style="color:#003f70;font-family:Georgia,serif;margin-bottom:6px">${details.kids.title}</h2>
-        <p style="margin-top:0"><strong>${details.kids.levels}</strong><br>${details.kids.schedule}<br>First class: ${details.kids.start}</p>
-        <p><a href="${details.kids.url}" style="color:#0064aa;font-weight:bold">View the kids schedule and pre-enroll</a></p>
+        <p style="margin-top:0"><strong>${details.kids.levels}</strong><br>${details.kids.schedule}<br>${details.kids.dates}</p>
+        <p><a href="${details.kids.url}" style="color:#0064aa;font-weight:bold">View the kids classes</a></p>
         <h2 style="color:#003f70;font-family:Georgia,serif;margin-bottom:6px">${details.adults.title}</h2>
-        <p style="margin-top:0"><strong>${details.adults.levels}</strong><br>${details.adults.schedule}<br>First class: ${details.adults.start}</p>
+        <p style="margin-top:0"><strong>${details.adults.levels}</strong><br>${details.adults.schedule}<br>${details.adults.dates}</p>
         <p><a href="${details.adults.url}" style="color:#0064aa;font-weight:bold">View the adult schedule and enroll</a></p>
         <div style="background:#eef6fc;border-left:5px solid #ce2b37;padding:12px 15px;margin:20px 0">
           <strong>${details.location.address}</strong><br>${details.location.name}<br>${details.location.note}
