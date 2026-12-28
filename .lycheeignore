@@ -17,3 +17,7 @@ whatsapp
 # The off-campus course page is still search-indexed; retain the official references.
 # Recheck these two URLs manually when the district site is reachable again.
 ^https://www\.sduhsd\.net/Departments/Educational-Services/Specialized-Programs/Off-Campus-Courses/(?:Off-Campus-World-Language-Courses/)?index\.html$
+
+# Official Italian government digital nomad guidance returns HTTP 403 to automated clients (2026-12-28).
+# Keep the link for readers; exclude only this target.
+^https://integrazionemigranti\.gov\.it/en-gb/Ricerca-news/Dettaglio-news/id/3835/t/30/Who-are-the-digital-nomads-How-can-they-enter-Italy-$
