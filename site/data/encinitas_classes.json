@@ -1,19 +1,19 @@
 {
   "page_url": "https://www.italianschoolsd.com/encinitas-info/",
-  "enrollment_note": "Enrollment remains open through each class's first day, subject to availability.",
+  "enrollment_note": "Enrollment for the adult classes remains open through the first class, subject to availability.",
   "kids": {
     "title": "Italian classes for kids",
     "levels": "TK-2nd and 3rd-5th grade",
-    "schedule": "NEW one-hour TK-2nd class: Mondays, 4:00-5:00 PM. Grades 3-5: Mondays, 4:00-6:00 PM.",
-    "start": "September 14, 2026",
-    "url": "https://www.italianschoolsd.com/italian-classes-encinitas/#enroll"
+    "schedule": "TK-2nd grade: Mondays, 4:00-5:00 PM. Grades 3-5: Mondays, 4:00-6:00 PM.",
+    "dates": "Classes resume January 11 and run through May 24, 2027. Write to us to ask about joining mid-year.",
+    "url": "https://www.italianschoolsd.com/italian-classes-encinitas/"
   },
   "adults": {
     "title": "Italian classes for adults",
-    "levels": "Beginner",
-    "schedule": "Fridays, 6:00-7:30 PM. The section starting September 18, 2026 is full; a second beginner section with Daniela starts October 9, 2026.",
-    "start": "October 9, 2026",
-    "url": "https://www.italianschoolsd.com/news/2026/09/second-beginner-italian-class-adults-encinitas-october-2026/"
+    "levels": "Beginner and beginner-intermediate",
+    "schedule": "Fridays, 6:00-7:30 PM (two separate classes at the same time).",
+    "dates": "January 15 to May 21, 2027, 17 lessons.",
+    "url": "https://www.italianschoolsd.com/italian-classes-encinitas/#adults"
   },
   "location": {
     "name": "San Dieguito United Methodist Church",
